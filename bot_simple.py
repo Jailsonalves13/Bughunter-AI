@@ -16,18 +16,17 @@ from datetime import datetime
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 
-# Avisos automáticos no formato Wolf Ofertas / juao-cupons, que o usuário mandou como modelo.
-# Formato produto: 🔥 Nome - R$ preço + cupom + link
+# Avisos automáticos no formato Wolf Ofertas / juao-cupons / Nerd Ofertas, que o usuário mandou COMO MODELO.
+# Os produtos/cupons dos prints NÃO são para postar — são só o formato.
+# Formato produto: 🔥 Nome - R$ preço + cupom da categoria + link específico do produto
 # Formato cupom: 🔥 Cupom Loja em Selecionados + 🏷️ % OFF + código + 🔗 Lista
-# Preços e cupons abaixo são os do modelo que o usuário mandou (08/12/2026).
-# Links curtos meli.la / link.amazon são links de afiliado do canal de origem —
-# para ter os nossos, falta criar conta de afiliado. Por enquanto uso o link da loja.
+# Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização + 🛒 link específico
+# Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 OFERTAS_MODELO = [
-    "🔥Controle Sem Fio Sony DualSense para PlayStation - R$ 269\n\n-Cupom da categoria: MELIIY\n\nhttps://meli.la/2wicg7p",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF em R$ 199, Limite de R$ 200 OFF: OFERTAS\n\n🔗 Lista: https://meli.la/1coXwJj",
-    "🔥Barbeador Philips Oneblade Verde Limão Qp1424 - R$ 92\n\n1. https://meli.la/1LTx2ue\n2. https://link.amazon/B09GPzpJM",
-    "🔥Cupons Amazon em Selecionados\n\n🏷️ 15% OFF em R$ 200, Limite de R$ 60 OFF: MELIIS\n\n🔗 Lista: https://meli.la/1yS8YQJ",
-    "➡️ Caixa de Som Bluetooth Jbl Boombox 4 Preta\n\n✅ R$ 1.944 😱😱\n🏷 Desconto na finalização\n\n🛒 https://s.shopee.com.br/6fjAgeTK1r",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF: MELIPROMOJA\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF: CUPOMPARAVOCE\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40 OFF em compras acima de R$ 199: MELIXY\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 10 OFF em compras acima de R$ 99: OFERTA10\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
 ]
 
 LOJAS = {
