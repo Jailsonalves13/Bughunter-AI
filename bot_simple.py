@@ -50,7 +50,17 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 15:14) — 40%+ OFF, verificados em posts de hoje
     ("caixinha-som-al006", "🔥 Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006 - R$ 32,96\n\nhttps://s.shopee.com.br/BVyimLiLL"),
     ("casa-barbie-sonhos", "🔥 Casa dos Sonhos da Barbie - R$ 829,00\n\nhttps://link.amazon/B0ecNl7WF"),
-]
+
+    ("protetor-solar-fps70", "🔥 Protetor Solar Facial FPS 70 Antissinais Toque Seco 50g - R$ 35,00\n\nhttps://shopee.com.br/Protetor-Solar-Facial-FPS-70-Antissinais-Clareia-a-pele-Toque-Seco-50g-i.1755668890.58271891685"),
+    ("ima-pesca-neodimio", "🚨 BUG DE PREÇO 🔥 Ímã de Pesca Esportiva de Neodímio Tração 200kg com Corda - R$ 54,99\n\nhttps://shopee.com.br/Ímã-de-Pesca-Esportiva-de-Neodímio-com-Tração-de-200-kg-e-Corda-Resistente-i.1741565525.58270421298"),
+    ("protetor-timmi-50fps", "🔥 Protetor Solar TIMMI Beauty 50 FPS Aloe Vera 50g - R$ 66,99\n\nhttps://shopee.com.br/Protetor-Solar-TIMMI-Beauty-50-FPS-PA-Aloe-Vera-50g-Proteção-UVB-UVA-i.1926409865.58270521939"),
+    ("mascara-cilios-sace", "🔥 Máscara para Cílios SACE LADY Efeito Volumizador à Prova d'Água - R$ 56,99\n\nhttps://shopee.com.br/Máscara-para-Cílios-SACE-LADY-Efeito-Volumizador-e-à-Prova-d'Água-i.1926409865.58268887861"),
+    ("lapis-sobrancelha-sace", "🔥 Lápis de Sobrancelhas em Gel SACE LADY à Prova d'Água - R$ 66,99\n\nhttps://shopee.com.br/Lápis-de-Sobrancelhas-em-Gel-SACE-LADY-À-Prova-d’Água-e-de-Longa-Duração-i.1926409865.58268896683"),
+    ("kit-pneu-westlake", "🔥 Kit 4 Pneu 175/75r14 Westlake Aro 14 - R$ 1.090,11\n\nhttps://shopee.com.br/Kit-4-Pneu-175-75r14-87t-Z-108-Westlake-Aro-14-i.1311725041.58265313478"),
+    ("chinelo-havaianas", "🔥 Chinelo Havaianas Brasil Bandeira Original - R$ 39,00\n\nhttps://produto.mercadolivre.com.br/MLB-5300504104-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-_JM"),
+    ("patinete-honeywhale", "🔥 Patinete Elétrico Honeywhale M1 Lite 500W - R$ 1.007,00\n\nhttps://www.mercadolivre.com.br/honeywhale-m1-lite-patinete-eletrico-adulto-500w-25kmh-16km-120kg-scooter-eletrica-velocidade-juvenil-dobravel-autonomia-de-aplicativo-bluetooth-carge-pneus-solidos-de-85-polegadas-preto-vermelho/p/MLB56689122"),
+    ("piscina-inflavel-mor", "🔥 Piscina Inflável Fun Redonda 1400L com Kit Reparo Mor - R$ 125,28\n\nhttps://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645"),
+    ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
