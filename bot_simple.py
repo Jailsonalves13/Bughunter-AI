@@ -117,6 +117,8 @@ PRODUTOS = [
     ("jogo-death-stranding-2-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Death Stranding 2: On The Beach, PS5 - R$ 106,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/726389/jogo-death-stranding-2-on-the-beach-ps5-1000047637"),
     ("jogo-pacman-world-2-repac-ps5", "🔥 Jogo PAC-MAN WORLD 2 Re-PAC, PS5 - R$ 95,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/947294/jogo-pac-man-world-2-re-pac-ps5-nb000259ps5"),
     ("jogo-final-fantasy-ix-switch", "🔥 Jogo Final Fantasy IX, Nintendo Switch - R$ 158,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/1017068/jogo-final-fantasy-ix-nintendo-switch-se000294nsw"),
+    # Novo 08/12/2026 (busca rápida 16:48) — JOGONAMAO 50% OFF verificado AO VIVO na página KaBuM às 16:47 (R$ 205,90 → R$ 102,95 no PIX c/ cupom, válido 08/12–15/12, 500 unid.); Nerd Ofertas anunciou R$ 84, mas o preço real ao vivo é R$ 102,95 — usado o valor verificado
+    ("jogo-horizon-zero-dawn-remastered-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Horizon Zero Dawn Remastered, PS5 - R$ 102,95\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/644468/jogo-horizon-zero-dawn-remastered-ps5-3005776"),
     # Novos 08/12/2026 (busca rápida 16:28) — 40%+ OFF, preços conferidos AO VIVO nas páginas ML às 16:29–16:32 (anúncios ativos, sem indicação de esgotado; página do produto exigiu login p/ confirmar estoque)
     ("vestido-longo-soltinho", "🔥 Vestido Longo Feminino Soltinho Com Alças Verão Moda Casual - R$ 56,42\n\nhttps://meli.la/2ofn42q"),
     ("racao-colosso-gatos-10kg", "🔥 Ração Seca para Gatos Castrados Frango Arroz 10,1 Kg Premium Colosso - R$ 104,31\n\nhttps://meli.la/32BrB95"),
