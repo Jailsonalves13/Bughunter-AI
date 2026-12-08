@@ -105,7 +105,9 @@ PRODUTOS = [
     ("creatina-darklab-1kg", "🔥 Creatina Monohidratada 1kg 100% Pura - Dark Lab - R$ 63,00\n-Cupom: MELISUPERCLUB\n\nhttps://meli.la/1BrnAsR"),
     ("caixa-som-basike-boombox", "🔥 Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 - R$ 285,00\n\nhttps://meli.la/2Pry8xX"),
     ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://meli.la/1xirSrN"),
-    ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://meli.la/1Hxgccv"),]
+    ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://meli.la/1Hxgccv"),
+    # Novos 08/12/2026 (busca rápida 15:43) — 40%+ OFF, preço conferido hoje no ComprarHD (-59,3% na Amazon BR)
+    ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -147,6 +149,8 @@ CUPONS = [
     ("OFERTAS35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAS35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("OFFPRAVC30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFFPRAVC30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 29,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 08/12/2026 (busca rápida 15:43) — confirmado hoje pelo Tecnoblog (atualizado 08/12) e Seletronic (válido até 28/12/2026)
+    ("PEGAESSA30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PEGAESSA30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
