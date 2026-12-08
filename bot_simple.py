@@ -34,19 +34,29 @@ PRODUTOS = [
     ("maquina-brastemp", "🔥 Máquina de Lavar Brastemp 14kg BWJ14A9 220v - R$ 1.691,00\n\nhttps://www.amazon.com.br/s?k=maquina+lavar+brastemp+14kg+bwj14a9"),
     ("ar-electrolux", "🔥 Ar-condicionado Split Electrolux MaxComfort 12.000 BTUs - R$ 1.898,00\n\nhttps://www.amazon.com.br/s?k=ar+condicionado+electrolux+12000+btus"),
     ("calca-legging", "🔥 Calça Legging Yoga Flare Wide Leg Treino - R$ 52,99\n\nhttps://shopee.com.br/search?keyword=calca%20legging%20yoga%20flare"),
+    # Novos 08/12/2026 (busca rápida 13:53) — todos com 40%+ OFF, verificados em posts de hoje
+    ("mop-centrifuga", "🔥 Mop c/ Cabo 140cm + 2 Refis - Balde Centrífuga Inox - R$ 59,90\n\nhttps://s.shopee.com.br/9zzv0HYQ3U"),
+    ("kit-mantas-bebe", "🔥 Kit 2 Mantas Bebê Cobertor Macia Quentinha Enxoval - R$ 29,99\n\nhttps://s.shopee.com.br/3VmQck3FYe"),
+    ("percarbonato-sodio", "🔥 Percarbonato de Sódio Oxy Power Limpeza Remove Manchas - R$ 7,99\n\nhttps://s.shopee.com.br/9zzvFKMIib"),
+    ("mop-spray-rodo", "🔥 Mop Spray Rodo Mágico Esfregão c/ Reservatório + Refis - R$ 39,90\n\nhttps://s.shopee.com.br/5LE5VvlXpx"),
+    ("extensao-filtro-linha", "🔥 Extensão Filtro de Linha Segurança 5 Tomadas - R$ 31,99\n\nhttps://s.shopee.com.br/3qPHnpgB0X"),
+    ("mouse-vertical", "🔥 Mouse Vertical Sem Fio Bluetooth 2.4G Ergonômico Recarregável - R$ 34,95\n\nhttps://s.shopee.com.br/4VexhRArJf"),
+    ("caixa-organizadora-94l", "🔥 Caixa Organizadora 94L p/ Roupas c/ Tampa Anti-Poeira - R$ 22,47\n\nhttps://s.shopee.com.br/70MIhU0fJL"),
+    ("caixinha-som-bluetooth", "🔥 Caixinha de Som Bluetooth Portátil Speaker MP3 AL-006 - R$ 32,96\n\nhttps://s.shopee.com.br/BVyimLiLL"),
+    ("kit-lego-pokemon", "🔥 Kit LEGO Pokémon - R$ 839,00\n-Cupom: NATALFELIZ (40% OFF no APP)\n\nhttps://link.amazon/B0g038xl8"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
-    ("DEZESPORTE15OFF", "🔥 Cupom Shopee Esportes e Lazer\n\nR$ 15 OFF em R$ 89 em Vendedores nacionais: DEZESPORTE15OFF\n\nResgate aqui\nhttps://s.shopee.com.br/70AlZWfj1A"),
-    ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\nR$ 15 OFF em R$ 89: DEZEMBROSH0AF\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
-    ("CASANATAL40", "🔥 Cupom Amazon\n\n40% OFF Casa/Natal: CASANATAL40\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
-    ("ACELERA45", "🔥 Cupom Amazon\n\n45% OFF Presenteáveis de Natal: ACELERA45\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
-    ("SHOPEE30-299", "🔥 Cupom Shopee\n\nR$ 30 OFF em R$ 299: SHOPEE30-299\n\nResgate aqui\nhttps://shopee.com.br/"),
-    ("TDP3", "🔥 Cupom AliExpress\n\nR$ 45 OFF em R$ 350: TDP3\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
-    ("TDP1", "🔥 Cupom AliExpress\n\nR$ 12 OFF em R$ 95: TDP1\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("DEZESPORTE15OFF", "🔥 Cupom Shopee Esportes e Lazer\n\n🏷️ R$ 15 OFF em R$ 89 em Vendedores nacionais\n\nCupom para copiar:\n`DEZESPORTE15OFF`\n\nResgate aqui\nhttps://s.shopee.com.br/70AlZWfj1A"),
+    ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\n🏷️ R$ 15 OFF em R$ 89\n\nCupom para copiar:\n`DEZEMBROSH0AF`\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
+    ("CASANATAL40", "🔥 Cupom Amazon\n\n🏷️ 40% OFF Casa/Natal\n\nCupom para copiar:\n`CASANATAL40`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("ACELERA45", "🔥 Cupom Amazon\n\n🏷️ 45% OFF Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("SHOPEE30-299", "🔥 Cupom Shopee\n\n🏷️ R$ 30 OFF em R$ 299\n\nCupom para copiar:\n`SHOPEE30-299`\n\nResgate aqui\nhttps://shopee.com.br/"),
+    ("TDP3", "🔥 Cupom AliExpress\n\n🏷️ R$ 45 OFF em R$ 350\n\nCupom para copiar:\n`TDP3`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP1", "🔥 Cupom AliExpress\n\n🏷️ R$ 12 OFF em R$ 95\n\nCupom para copiar:\n`TDP1`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
