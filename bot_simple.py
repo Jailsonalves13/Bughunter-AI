@@ -152,6 +152,21 @@ def marcar_produto_enviado(pid):
     con.commit()
     con.close()
 
+# Foto da plataforma para cada cupom: logo da loja, via Clearbit
+FOTOS_LOJA = {
+    "Shopee": "https://logo.clearbit.com/shopee.com.br",
+    "Mercado Livre": "https://logo.clearbit.com/mercadolivre.com.br",
+    "Amazon": "https://logo.clearbit.com/amazon.com.br",
+    "AliExpress": "https://logo.clearbit.com/aliexpress.com",
+    "Magalu": "https://logo.clearbit.com/magazineluiza.com.br",
+}
+
+def loja_do_cupom(texto):
+    for loja in FOTOS_LOJA:
+        if loja in texto:
+            return loja
+    return None
+
 def proximo_aviso(idx_produto):
     """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None) ou (None, idx, None, None) se tudo já foi enviado.
     NADA repete: produto e cupom, uma vez só."""
@@ -189,7 +204,14 @@ def auto_poster(tg):
                     print(f"Produto enviado uma vez só: {pid_produto} - não vai repetir", flush=True)
                 for user_id in inscritos:
                     try:
-                        ok = tg.send(user_id, texto)
+                        loja = loja_do_cupom(texto) if codigo_cupom else None
+                        if loja:
+                            try:
+                                ok = tg.send_photo(user_id, FOTOS_LOJA[loja], texto)
+                            except Exception:
+                                ok = tg.send(user_id, texto)
+                        else:
+                            ok = tg.send(user_id, texto)
                         print(f"Aviso automático enviado para {user_id}: ok={ok}", flush=True)
                     except Exception as e:
                         print(f"Erro ao enviar aviso automático para {user_id}: {e}", flush=True)
@@ -264,6 +286,11 @@ class Telegram:
     def send(self, chat_id, text):
         result = self._post("sendMessage", {"chat_id": chat_id, "text": text, "parse_mode": "Markdown"})
         print(f"Resposta enviada para {chat_id}: ok={result.get('ok')}", flush=True)
+        return result
+
+    def send_photo(self, chat_id, photo_url, caption):
+        result = self._post("sendPhoto", {"chat_id": chat_id, "photo": photo_url, "caption": caption, "parse_mode": "Markdown"})
+        print(f"Foto enviada para {chat_id}: ok={result.get('ok')}", flush=True)
         return result
 
     def delete_webhook(self):
