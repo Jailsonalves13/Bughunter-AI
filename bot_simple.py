@@ -161,6 +161,12 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 18:20) — 40%+ OFF, preços conferidos hoje em fontes públicas: Echo Dot R$ 389, de R$ 649 (Tekimobile 18:12, JornalBits 16:51, AdoroCinema 16:30); power bank i2go R$ 89,91 no Pix, de R$ 199,90, -55% (Aplicativos Android, conferido 18:17); links dp/ limpos, sem tag de afiliado
     ("echo-dot-5-azul-radar", "🔥 Echo Dot 5ª geração com Alexa Azul Radar - R$ 389,00\n\nhttps://www.amazon.com.br/dp/B09B8QFYZ2"),
     ("powerbank-i2go-pro-10000", "🔥 Power Bank i2GO Pro 10000mAh 20W USB-C - R$ 89,91\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B094YV31R9"),
+    # Novos 08/12/2026 (busca rápida 18:25) — 40%+ OFF, preços conferidos AO VIVO nas páginas Magalu às 18:27–18:28 (em estoque; "De" exibido na página; preço anunciado no Nerd Ofertas confere = Pix − cupom); Lenovo Ideapad Slim 3i descartado (só 20,5% OFF); Monitor TCL 25G64 e RAM Silicon Power 32GB descartados (Amazon bloqueou a verificação ao vivo)
+    ("notebook-asus-vivobook-15-m1502ya", "🔥 Notebook ASUS Vivobook 15 M1502YA Ryzen 7 5825U 16GB RAM 512GB SSD Linux KeepOS 15,6\" FHD - R$ 3.354,15\n-Cupom: 300PAYDAY\n-à vista no Pix\n\nhttps://www.magazineluiza.com.br/notebook-asus-vivobook-15-m1502ya-amd-ryzen-7-5825u-16gb-ram-512gb-ssd-linux-keepos-156-fhd-cool-silver-nj612/p/gkd48kae3c/in/nass/"),
+    ("smart-tv-philips-65-ambilight", "🔥 Smart TV 65\" Philips 4K Ambilight 65PUG8100/78 Titan OS HDR10+ Dolby Atmos - R$ 2.698,28\n-Cupom: 300PAYDAY\n-à vista no Pix\n\nhttps://www.magazineluiza.com.br/smart-tv-65-polegadas-philips-4k-ambilight-65pug8100-78-titan-os-hdr10-dolby-atmos/p/dj0f1e1358/et/elit/"),
+    ("smart-tv-tcl-65-qled-65p7l", "🔥 Smart TV 65\" TCL 4K UHD QLED 65P7L Google TV 2026 - R$ 2.843,70\n-Cupom: 300PAYDAY\n-à vista no Pix\n\nhttps://www.magazineluiza.com.br/smart-tv-65-tcl-4k-uhd-qled-65p7l-google-tv-2026/p/241502900/et/elit/"),
+    # Novo 08/12/2026 (busca rápida 18:25) — 50% OFF; preço conferido hoje no Honest Price (R$ 65,00 às 18:19) e na vitrine do ML ao vivo às 18:29 (R$ 65,76, de R$ 133, frete grátis, ativo); página do anúncio exige login p/ confirmar estoque — padrão aceito nas rodadas anteriores. Link com os parâmetros de afiliado do Jailson (matt_tool/matt_word), NÃO o meli.la do Honest Price
+    ("nex-gard-spectra-36-75kg", "🔥 Nex Gard Spectra Cães 3,6-7,5kg Antipulgas e Carrapatos 1 Tablete Mastigável - R$ 65,76\n\nhttps://www.mercadolivre.com.br/nex-gard-spectra-caes-36-75kg-antipulgas-e-carrapatos-1-tablete-mastigavel/p/MLB27839020?matt_tool=62475151&matt_word=alvesjailson56"),
 ]
 
 
