@@ -23,11 +23,22 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 OFERTAS_MODELO = [
-    "🔥Ofertas em destaque nas lojas — Mercado Livre, Shopee, Amazon e AliExpress\n\nConfira os produtos em promoção agora, com preço, cupom da categoria e link específico do produto.\n\nShopee: https://shopee.com.br/flash_sale\nMercado Livre: https://www.mercadolivre.com.br/ofertas\nAmazon: https://www.amazon.com.br/gp/goldbox\nAliExpress: https://pt.aliexpress.com/",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Mop Spray Rodo Mágico com Reservatório - R$ 39,90\n\nDe R$ 95,00 por R$ 39,90 - 58% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mop%20spray%20rodo%20magico",
+    "🔥Lixeira Suspensa 9 Litros com Tampa - R$ 30,99\n\nDe R$ 91,15 por R$ 30,99 - 66% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=lixeira%20suspensa%209%20litros",
+    "🔥Mini Chapinha Prancha de Cabelo Portátil - R$ 13,99\n\nDe R$ 53,81 por R$ 13,99 - 74% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mini%20chapinha%20prancha%20cabelo",
+    "🔥Mochila Grande Unissex Impermeável para Notebook - R$ 59,90\n\nDe R$ 199,67 por R$ 59,90 - 70% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mochila%20grande%20impermeavel%20notebook",
+    "🔥Liquidificador Philco 1200W 3L PH900 - R$ 108,90\n\nDe R$ 160,15 por R$ 108,90 - 32% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=liquidificador%20philco%201200w%20ph900",
+    "🔥Escorredor de Louça 19 Pratos 2 Andares - R$ 59,94\n\nDe R$ 108,98 por R$ 59,94 - 45% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=escorredor%20louca%2019%20pratos",
+    "🔥Caixinha de Som Bluetooth Portátil Speaker - R$ 32,96\n\nDe R$ 55,86 por R$ 32,96 - 41% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=caixinha%20som%20bluetooth%20portatil",
+    "🔥NIVEA Hidratante Labial Amora Shine 4,8g - R$ 16,99\n\nDe R$ 27,85 por R$ 16,99 - 39% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=nivea%20hidratante%20labial%20amora",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIOFF35`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
     "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMPARAVOCE`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40 OFF em compras acima de R$ 199\n\nCupom para copiar:\n`MELIXY`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 10 OFF em compras acima de R$ 99\n\nCupom para copiar:\n`OFERTA10`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Amazon em Selecionados\n\n🏷️ 40% OFF em Casa e Natal\n\nCupom para copiar:\n`CASANATAL40`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox",
+    "🔥Cupom Amazon em Selecionados\n\n🏷️ 45% OFF em Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox",
+    "🔥Cupom Shopee em Selecionados\n\n🏷️ R$ 30 OFF em compras acima de R$ 299\n\n🔗 Resgatar: https://shopee.com.br/",
+    "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 45 OFF em compras acima de R$ 350\n\nCupom para copiar:\n`TDP3`\n\n🔗 Lista: https://pt.aliexpress.com/",
+    "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 12 OFF em compras acima de R$ 95\n\nCupom para copiar:\n`TDP1`\n\n🔗 Lista: https://pt.aliexpress.com/",
 ]
 
 LOJAS = {
