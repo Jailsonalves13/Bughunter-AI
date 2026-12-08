@@ -26,6 +26,7 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
+    # Links Mercado Livre com a etiqueta de afiliado do Jailson (matt_tool=62475151, matt_word=alvesjailson56) — trocados em 08/12/2026; links meli.la antigos eram de outros afiliados.
     ("laikou-sakura", "🔥 LAIKOU Sakura Skin Care Set 4pcs - R$ 33,99\n\nhttps://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
     ("kit-organizador-banheiro", "🔥 Kit Organizador Banheiro Pia Bandeja Porta Escova - R$ 39,90\n\nhttps://s.shopee.com.br/qlfzqfxga"),
     ("creme-tododia", "🔥 Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml - R$ 48,69\n\nhttps://shopee.com.br/search?keyword=creme%20tododia%20ameixa%20baunilha"),
@@ -66,50 +67,40 @@ PRODUTOS = [
     ("mascara-cilios-sace", "🔥 Máscara para Cílios SACE LADY Efeito Volumizador à Prova d'Água - R$ 56,99\n\nhttps://shopee.com.br/Máscara-para-Cílios-SACE-LADY-Efeito-Volumizador-e-à-Prova-d'Água-i.1926409865.58268887861"),
     ("lapis-sobrancelha-sace", "🔥 Lápis de Sobrancelhas em Gel SACE LADY à Prova d'Água - R$ 66,99\n\nhttps://shopee.com.br/Lápis-de-Sobrancelhas-em-Gel-SACE-LADY-À-Prova-d’Água-e-de-Longa-Duração-i.1926409865.58268896683"),
     ("kit-pneu-westlake", "🔥 Kit 4 Pneu 175/75r14 Westlake Aro 14 - R$ 1.090,11\n\nhttps://shopee.com.br/Kit-4-Pneu-175-75r14-87t-Z-108-Westlake-Aro-14-i.1311725041.58265313478"),
-    ("chinelo-havaianas", "🔥 Chinelo Havaianas Brasil Bandeira Original - R$ 39,00\n\nhttps://produto.mercadolivre.com.br/MLB-5300504104-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-_JM"),
-    ("patinete-honeywhale", "🔥 Patinete Elétrico Honeywhale M1 Lite 500W - R$ 1.007,00\n\nhttps://www.mercadolivre.com.br/honeywhale-m1-lite-patinete-eletrico-adulto-500w-25kmh-16km-120kg-scooter-eletrica-velocidade-juvenil-dobravel-autonomia-de-aplicativo-bluetooth-carge-pneus-solidos-de-85-polegadas-preto-vermelho/p/MLB56689122"),
-    ("piscina-inflavel-mor", "🔥 Piscina Inflável Fun Redonda 1400L com Kit Reparo Mor - R$ 125,28\n\nhttps://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645"),
-    ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM"),
+    ("chinelo-havaianas", "🔥 Chinelo Havaianas Brasil Bandeira Original - R$ 39,00\n\nhttps://produto.mercadolivre.com.br/MLB-5300504104-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("patinete-honeywhale", "🔥 Patinete Elétrico Honeywhale M1 Lite 500W - R$ 1.007,00\n\nhttps://www.mercadolivre.com.br/honeywhale-m1-lite-patinete-eletrico-adulto-500w-25kmh-16km-120kg-scooter-eletrica-velocidade-juvenil-dobravel-autonomia-de-aplicativo-bluetooth-carge-pneus-solidos-de-85-polegadas-preto-vermelho/p/MLB56689122?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("piscina-inflavel-mor", "🔥 Piscina Inflável Fun Redonda 1400L com Kit Reparo Mor - R$ 125,28\n\nhttps://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 15:18) — 40%+ OFF, preços conferidos hoje no Honest Price / Bluesky
-    ("gloss-lip-bunny-fran", "🚨 BUG DE PREÇO 🔥 Gloss Lip Bunny Triple Fran By Franciny - R$ 16,00\n\nhttps://meli.la/1MQgqLT"),
-    ("fone-dapon-h02d", "🔥 Fone de Ouvido Bluetooth Dapon H02D - R$ 75,00\n\nhttps://meli.la/2LVm5YR"),
-    ("whey-core-70", "🔥 Whey Core 70% Proteína Concentrada Chocolate 900g - 30 Doses - R$ 72,00\n\nhttps://meli.la/18sfkn1"),
-    ("tormented-souls-2-ps5", "🔥 Tormented Souls 2 PS5 Mídia Física - R$ 189,97\n\nhttps://meli.la/2H3U3q9"),
-    ("pre-treino-evolution", "🔥 Pré-treino Evolution 300G Termogênico Melancia - Soldiers Nutrition - R$ 44,90\n\nhttps://meli.la/2tFXTXS"),
-    ("calca-legging-leg-zero", "🔥 Calça Legging Leg Zero Transparência Cintura Alta Academia - R$ 19,00\n\nhttps://meli.la/1et18w2"),
+    ("fone-dapon-h02d", "🔥 Fone de Ouvido Bluetooth Dapon H02D - R$ 75,00\n\nhttps://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-dapon-h02d-bluetooth-51-modo-sem-fio-e-p2-35mm-dobravel-almofadas-maciasmicrofone-integrado-controle-no-fone-carregamento-tipo-c-preto/p/MLB24117280?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("whey-core-70", "🔥 Whey Core 70% Proteína Concentrada Chocolate 900g - 30 Doses - R$ 72,90\n\nhttps://www.mercadolivre.com.br/whey-core-70-proteina-concentrada-chocolate-900g-30-doses/p/MLB74125006?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("tormented-souls-2-ps5", "🔥 Tormented Souls 2 PS5 Mídia Física - R$ 149,99\n\nhttps://www.mercadolivre.com.br/tormented-souls-2-ps5-midia-fisica/p/MLB57477793?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("pre-treino-evolution", "🔥 Pré-treino Evolution 300G Termogênico Melancia - Soldiers Nutrition - R$ 44,90\n\nhttps://www.mercadolivre.com.br/pre-treino-evolution-300g-termogenico-melancia-soldiers-nutrition/p/MLB29149224?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 15:22) — 40%+ OFF, preços conferidos hoje no Honest Price
-    ("tenis-fila-maxxi-lite", "🔥 Tênis Masculino Fila Maxxi Lite Preto Corrida Leve - R$ 160,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1dbKKGs"),
-    ("camiseta-termica-puma", "🔥 Camiseta Térmica Feminina UV50+ Puma Manga Curta Original - R$ 69,00\n\nhttps://meli.la/1Dqj7tD"),
-    ("kit-camisetas-academia-dryfit", "🔥 Kit 3 Camisetas Masculina Academia Dry Fit UV+ Anti Suor - R$ 105,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1G67eFv"),
+    ("tenis-fila-maxxi-lite", "🔥 Tênis Masculino Fila Maxxi Lite Preto Corrida Leve - R$ 178,49\n-Cupom: LOOKDODIA\n\nhttps://produto.mercadolivre.com.br/MLB-4208176193-tenis-masculino-fila-maxxi-lite-preto-corrida-leve-corrida-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("camiseta-termica-puma", "🔥 Camiseta Térmica Feminina UV50+ Puma Manga Curta Original - R$ 69,00\n\nhttps://produto.mercadolivre.com.br/MLB-3734948407-camiseta-termica-feminina-uv50-puma-manga-curta-original-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("kit-camisetas-academia-dryfit", "🔥 Kit 3 Camisetas Masculina Academia Dry Fit UV+ Anti Suor - R$ 105,00\n-Cupom: LOOKDODIA\n\nhttps://produto.mercadolivre.com.br/MLB-2659327084-kit-3-camisetas-masculina-academia-dry-fit-uv-anti-suor-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
     ("kit-cronograma-lola", "🔥 Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee 3 Produtos - R$ 36,18\n-Cupom: PORTO15OFF\n\nhttps://www.amazon.com.br/dp/B0DKVJ1HWB"),
-    ("racao-origens-gatos-10kg", "🔥 Ração Origens Class Gatos Castrados Salmão e Frango 10 Kg - R$ 149,98\n\nhttps://meli.la/1Sw5rS7"),
+    ("racao-origens-gatos-10kg", "🔥 Ração Origens Class Gatos Castrados Salmão e Frango 10 Kg - R$ 149,98\n\nhttps://www.mercadolivre.com.br/racao-origens-class-gatos-castrados-salmao-e-frango-10-kg/p/MLB50362749?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 15:28) — todos com 40%+ OFF, preços conferidos hoje no Honest Price
-    ("tenis-fila-racer-speedzone", "🔥 Tênis Fila Racer Speedzone Feminino Corrida - R$ 288,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1ry1Sxr"),
-    ("kit-camisetas-gola-v-polo", "🔥 Kit 3 Camisetas Gola V Polo Wear - R$ 80,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/24mFsdo"),
-    ("deo-parfum-natura-homem-absoluto", "🔥 Deo Parfum Natura Homem Absoluto Masculino 100ml - R$ 139,00\n\nhttps://meli.la/1Ndj7nP"),
-    ("kit-shorts-dryfit-2em1", "🔥 Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino - R$ 69,00\n\nhttps://meli.la/2fLwaQK"),
-    ("perfume-polo-blue-125ml", "🔥 Perfume Masculino Ralph Lauren Polo Blue 125ml - R$ 487,00\n\nhttps://meli.la/16YpWZ1"),
-    ("tenis-puma-flyer-lite-3", "🔥 Tênis Puma Flyer Lite 3 All Black - R$ 179,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1KmsxKG"),
-    ("rechaud-inox-3-cubas", "🔥 Rechaud Inox Retangular 3 Cubas 11L - R$ 179,90\n\nhttps://meli.la/2Kv1zsZ"),
-    ("camisa-gola-polo-pique", "🔥 Camisa Gola Polo Masculina Pique Premium Algodão - R$ 31,00\n\nhttps://meli.la/2FrXkMG"),
-    ("sache-gran-plus-caes", "🔥 Sachê Gran Plus Carne Cães Adultos 18 Sachês 100g - R$ 42,00\n\nhttps://meli.la/1J2L7K5"),
-    ("relogio-dumont-berlim", "🔥 Relógio Masculino Dumont Berlim Analógico Aço Dourado e Preto - R$ 119,00\n\nhttps://meli.la/2zXAvg4"),
-    ("moschino-toy-boy-30ml", "🔥 Moschino Toy Boy Eau De Parfum Masculino 30ml - R$ 239,00\n-Cupom: MELI4J\n\nhttps://meli.la/1VbMNXo"),
-    ("espelho-organico-70x30", "🔥 Espelho Orgânico 70x30cm Moldura de Couro Café - R$ 75,00\n\nhttps://meli.la/1dxzsXS"),
+    ("tenis-fila-racer-speedzone", "🔥 Tênis Fila Racer Speedzone Feminino Corrida - R$ 340,00\n-Cupom: LOOKDODIA\n\nhttps://produto.mercadolivre.com.br/MLB-5813023234-tnis-fila-racer-speedzone-feminino-corrida-e-maratona-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("kit-camisetas-gola-v-polo", "🔥 Kit 3 Camisetas Gola V Polo Wear - R$ 89,00\n-Cupom: LOOKDODIA\n\nhttps://produto.mercadolivre.com.br/MLB-7589458214-kit-3-camisetas-gola-v-polo-wear-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("perfume-polo-blue-125ml", "🔥 Perfume Masculino Ralph Lauren Polo Blue 125ml - R$ 487,00\n\nhttps://www.mercadolivre.com.br/perfume-masculino-eau-de-toilette-ralph-lauren-polo-blue-125-ml/p/MLB6093095?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("rechaud-inox-3-cubas", "🔥 Rechaud Inox Retangular 3 Cubas 11L - R$ 179,90\n\nhttps://www.mercadolivre.com.br/rechaud-inox-retangular-3-cubas-13-11l-quente-frio-tampa-removivel-banho-maria-profissional-buffet-restaurante-self-service-evento-aniversario/p/MLB76494799?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("sache-gran-plus-caes", "🔥 Sachê Gran Plus Carne Cães Adultos 18 Sachês 100g - R$ 42,00\n\nhttps://www.mercadolivre.com.br/sache-gran-plus-carne-caes-adultos-caixa-com-18-saches-100g-cada/p/MLB22610009?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("espelho-organico-70x30", "🔥 Espelho Orgânico 70x30cm Moldura de Couro Café - R$ 75,00\n\nhttps://www.mercadolivre.com.br/espelho-organico-70x30cm-moldura-de-couro-cafe-decorativos-sala-premium-luxo-closet-corpo-inteiro-para-quarto-sala-camarim-hall-moderno-reforcado-prime-vmex/p/MLB68590004?matt_tool=62475151&matt_word=alvesjailson56"),
     ("mascara-matrix-food-soft", "🔥 Matrix Food For Soft Máscara Capilar Hidratante - R$ 99,00\n\nhttps://www.amazon.com.br/dp/B0C8BLTX28"),
     ("secador-gama-eleganza-plus", "🔥 Secador de Cabelo GA.MA Italy Eleganza Plus Ceramic Ion 2100W 220v - R$ 118,73\n\nhttps://www.amazon.com.br/dp/B0C9G9KG7N"),
     # Novos 08/12/2026 (busca rápida 15:40) — 40%+ OFF, preços conferidos hoje no Honest Price, links verificados no navegador
-    ("fechadura-yale-ybl410b", "🔥 Fechadura Digital Yale YBL 410b Sobrepor Biometria Aplicativo Bluetooth - R$ 247,00\n-Cupom: CANTONOVO\n\nhttps://meli.la/2Rt9yr2"),
-    ("eudora-club6-cassino", "🔥 Eudora Club 6 Cassino Deo-colônia 95ml - R$ 76,00\n\nhttps://meli.la/159grkv"),
-    ("headset-fallen-morcego-pro", "🔥 Headset Gamer Fallen Morcego Pro Bluetooth e Wireless 2.4ghz 7.1 Branco e Preto - R$ 393,22\n\nhttps://meli.la/1KwAVCh"),
-    ("creatina-darklab-1kg", "🔥 Creatina Monohidratada 1kg 100% Pura - Dark Lab - R$ 63,00\n-Cupom: MELISUPERCLUB\n\nhttps://meli.la/1BrnAsR"),
-    ("caixa-som-basike-boombox", "🔥 Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 - R$ 285,00\n\nhttps://meli.la/2Pry8xX"),
-    ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://meli.la/1xirSrN"),
-    ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://meli.la/1Hxgccv"),
+    ("headset-fallen-morcego-pro", "🔥 Headset Gamer Fallen Morcego Pro Bluetooth e Wireless 2.4ghz 7.1 Branco e Preto - R$ 393,22\n\nhttps://www.mercadolivre.com.br/headset-gamer-fallen-morcego-pro-bluetooth-e-wireless-24ghz-71-branco-e-preto/p/MLB45123097?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("creatina-darklab-1kg", "🔥 Creatina Monohidratada 1kg 100% Pura - Dark Lab - R$ 63,00\n-Cupom: MELISUPERCLUB\n\nhttps://www.mercadolivre.com.br/creatina-monohidratada-1kg-100-pura-dark-lab/p/MLB25929487?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("caixa-som-basike-boombox", "🔥 Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 - R$ 285,00\n\nhttps://www.mercadolivre.com.br/caixa-de-som-portatil-bluetooth-potente-60w-basike-boombox-sem-fio-8000mah-led-rgb-ipx6-tws-radio-fm-hifi-para-churrasco-festa-praia-camuflagem/p/MLB81218032?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://www.mercadolivre.com.br/vetnil-regenerador-articular-para-caes-condroton-500mg-60-cp/p/MLB21622250?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/MLB19373961?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 15:43) — 40%+ OFF, preço conferido hoje no ComprarHD (-59,3% na Amazon BR)
     ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),
     # Novos 08/12/2026 (busca rápida 16:04) — BUG DE PREÇO verificado AO VIVO no navegador às 16:05 (R$ 97,72, 72% OFF, "Antes: R$ 349", sem cupom), confirmado por 3 contas independentes no Bluesky hoje
-    ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://meli.la/1aJf8cb"),
+    ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://produto.mercadolivre.com.br/MLB-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novo 08/12/2026 (busca rápida 16:08) — 45% OFF, preço conferido AO VIVO no navegador às 16:10 (R$ 59,94, de R$ 109,90, selo -45% na página)
     # Novos 08/12/2026 (busca rápida 16:13) — jogos KaBuM com cupom JOGONAMAO (50% OFF em jogos selecionados), preços conferidos AO VIVO nas páginas KaBuM às 16:18–16:19; links diretos kabum.com.br/produto (sem afiliado)
     ("jogo-wwe-2k25-ps5", "🚨 BUG DE PREÇO 🔥 Jogo WWE 2K25, PS5 - R$ 72,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/714258/jogo-wwe-2k25-ps5-tt000263ps5"),
@@ -120,22 +111,22 @@ PRODUTOS = [
     # Novo 08/12/2026 (busca rápida 16:48) — JOGONAMAO 50% OFF verificado AO VIVO na página KaBuM às 16:47 (R$ 205,90 → R$ 102,95 no PIX c/ cupom, válido 08/12–15/12, 500 unid.); Nerd Ofertas anunciou R$ 84, mas o preço real ao vivo é R$ 102,95 — usado o valor verificado
     ("jogo-horizon-zero-dawn-remastered-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Horizon Zero Dawn Remastered, PS5 - R$ 102,95\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/644468/jogo-horizon-zero-dawn-remastered-ps5-3005776"),
     # Novos 08/12/2026 (busca rápida 16:28) — 40%+ OFF, preços conferidos AO VIVO nas páginas ML às 16:29–16:32 (anúncios ativos, sem indicação de esgotado; página do produto exigiu login p/ confirmar estoque)
-    ("vestido-longo-soltinho", "🔥 Vestido Longo Feminino Soltinho Com Alças Verão Moda Casual - R$ 56,42\n\nhttps://meli.la/2ofn42q"),
-    ("racao-colosso-gatos-10kg", "🔥 Ração Seca para Gatos Castrados Frango Arroz 10,1 Kg Premium Colosso - R$ 104,31\n\nhttps://meli.la/32BrB95"),
-    ("moedor-cafe-inox", "🔥 Moedor De Café Grãos Manual Compacto em Inox Ajuste De Moagem - R$ 46,99\n\nhttps://meli.la/1aCL6hf"),
-    ("mala-bordo-sweet-studio-bege", "🔥 Mala de Bordo Rígida Sweet Studio Bege para Viagem 55 cm com Rodas Duplas e Cadeado - R$ 176,70\n\nhttps://meli.la/1QkpK3e"),
-    ("mochila-jiesipote-expansivel", "🔥 Mochila Jiesipote À Prova D'água Reforçada Expansível Preta - R$ 84,59\n\nhttps://meli.la/1Dcst22"),
-    ("relogio-casio-aq230a", "🔥 Relógio Casio Unissex Vintage Prata AQ-230A - R$ 97,81\n\nhttps://meli.la/2oFk6Xr"),
+    ("vestido-longo-soltinho", "🔥 Vestido Longo Feminino Soltinho Com Alças Verão Moda Casual - R$ 56,42\n\nhttps://produto.mercadolivre.com.br/MLB-5237277476-vestido-longo-feminino-soltinho-com-alcas-vero-moda-casual-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("racao-colosso-gatos-10kg", "🔥 Ração Seca para Gatos Castrados Frango Arroz 10,1 Kg Premium Colosso - R$ 104,31\n\nhttps://www.mercadolivre.com.br/racao-seca-para-gatos-castrados-frango-arroz-101-kg-premium-colosso/p/MLB48014859?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("moedor-cafe-inox", "🔥 Moedor De Café Grãos Manual Compacto em Inox Ajuste De Moagem - R$ 46,99\n\nhttps://www.mercadolivre.com.br/moedor-de-cafe-graos-manual-compacto-em-inox-ajuste-de-moagem-inox-facil-limpeza-encaixe-marca-logda/p/MLB79139403?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("mala-bordo-sweet-studio-bege", "🔥 Mala de Bordo Rígida Sweet Studio Bege para Viagem 55 cm com Rodas Duplas e Cadeado - R$ 176,70\n\nhttps://www.mercadolivre.com.br/mala-de-bordo-rigida-sweet-studio-bege-para-viagem-55-cm-com-rodas-duplas-e-cadeado-bege-2080/p/MLB50127419?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("mochila-jiesipote-expansivel", "🔥 Mochila Jiesipote À Prova D'água Reforçada Expansível Preta - R$ 84,59\n\nhttps://www.mercadolivre.com.br/mochila-jiesipote-9242-prova-dagua-reforcada-expansivel-cor-preto/p/MLB74678961?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("relogio-casio-aq230a", "🔥 Relógio Casio Unissex Vintage Prata AQ-230A - R$ 97,81\n\nhttps://www.mercadolivre.com.br/relogio-casio-unissex-vintage-prata-aq-230a-1dmq/p/MLB19721946?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 16:41) — verificados AO VIVO no navegador às 16:35–16:41
     ("robo-aspirador-kabum-k800", "🔥 Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, APP, Recarga Automática, Preto KSAR800PT - R$ 599,99\n-Cupom: LASTCHANCE (20% OFF)\n\nhttps://www.kabum.com.br/produto/1007404/robo-aspirador-e-passa-pano-kabum-smart-k800-mapeia-a-laser-5-modos-de-limpeza-5000pa-app-recarga-automatica-preto-ksar800pt"),
     ("kit-ventoinhas-acegeek-rw12", "🔥 Kit Ventoinhas Acegeek RW12 5x1, Rainbow, 5x120mm, Preto, AG-RW12-5X1-BK - R$ 62,90\n\nhttps://shopee.com.br/product/627750190/22299280606"),
-    ("carregador-bateria-woosh", "🔥 Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh - R$ 36,53\n\nhttps://meli.la/2kvvTLm"),
+    ("carregador-bateria-woosh", "🔥 Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh - R$ 36,53\n\nhttps://www.mercadolivre.com.br/carregador-inteligente-bateria-automotiva-12v-6a-bivolt-recupera-baterias-4ah-a-100ah-todos-veiculos-moto-carro-caminhao-barco-woosh/p/MLB65770538?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novo 08/12/2026 (busca rápida 16:58) — 41% OFF, preço conferido hoje pelo Tekimobile às 16:52 (R$ 949,05 à vista no Pix / R$ 999 no cartão, vendido pela Amazon, em estoque; loja oficial Samsung R$ 1.599)
     ("galaxy-buds-4", "🔥 Samsung Galaxy Buds 4 com ANC - R$ 949,05\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0GMKWQPH1"),
     # Novo 08/12/2026 (busca rápida 17:07) — BUG DE PREÇO verificado AO VIVO no navegador às 17:09 (R$ 32,99, de R$ 169, -80%, botão Comprar + entrega digital); cupom NUUGOTY NÃO existe no site (busca retornou "Sem resultados") — produto adicionado sem cupom
     ("resident-evil-4-remake-pc", "🚨 BUG DE PREÇO 🔥 Resident Evil 4 Remake (PC, Steam) - R$ 32,99\n\nhttps://www.nuuvem.com/br-pt/item/resident-evil-4-remake"),
     # Novo 08/12/2026 (busca rápida 17:19) — 44% OFF, preço conferido hoje pelo Tecnoblog (artigo 12:33, cartão da oferta R$ 1.287,08, de R$ 2.299, 44% OFF, lido no navegador às 17:15–17:19); link direto ML p/MLB77744875 obtido ao vivo seguindo o link do artigo; a página do ML exige login p/ ver o preço, então o valor é o do cartão do Tecnoblog
-    ("huawei-watch-gt-7-41mm", "🔥 Huawei Watch GT 7 41mm Smartwatch - R$ 1.287,08\n-Cupom: OFERTAS\n\nhttps://www.mercadolivre.com.br/huawei-watch-gt-7-41mm-smartwatch-com-modos-de-esqui-e-ciclismo-smartwatch-com-pulseira-easycross-ate-14-dias-de-bateria-indice-de-prontidao-fisica-monitoramento-de-frequencia-cardiaca-branco/p/MLB77744875"),
+    ("huawei-watch-gt-7-41mm", "🔥 Huawei Watch GT 7 41mm Smartwatch - R$ 1.287,08\n-Cupom: OFERTAS\n\nhttps://www.mercadolivre.com.br/huawei-watch-gt-7-41mm-smartwatch-com-modos-de-esqui-e-ciclismo-smartwatch-com-pulseira-easycross-ate-14-dias-de-bateria-indice-de-prontidao-fisica-monitoramento-de-frequencia-cardiaca-branco/p/MLB77744875?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novo 08/12/2026 (busca rápida 17:33) — BUG DE PREÇO verificado AO VIVO no navegador às 17:35 (R$ 92,91 no Pix, de R$ 399,00, 77% OFF, vendido por Negociun Oficial, entregue por Magalu); post novo do Nerd Ofertas às 17:22 (20:22 UTC), link ofertou.ai resolvido p/ página direta Magalu
     ("fechadura-digital-positivo", "🚨 BUG DE PREÇO 🔥 Fechadura Digital de Sobrepor Positivo Casa Inteligente Preto - R$ 92,91\n-à vista no Pix\n\nhttps://www.magazineluiza.com.br/fechadura-digital-de-sobrepor-positivo-casa-inteligente-preto/p/dg19k9f6hg/ci/fdrd/"),
     # Novos 08/12/2026 (busca rápida 17:47) — Amazon bloqueou a verificação ao vivo (bot wall, erro "Desculpe! Algo deu errado" em todas as páginas, 17:39–17:46); preços conferidos em fontes públicas de hoje: Mousse R$ 25 no Nerd Ofertas (19:38 UTC), ref. ~R$ 70 (modices) = ~64% OFF; Melitta R$ 9 no Nerd Ofertas (20:03 UTC) + promosnafaixa 07/12, ref. R$ 14,99 Amazon / R$ 22,90 oficial Melitta = 40–61% OFF, com cupom do anúncio. Links dp/ resolvidos e conferidos no navegador (sem tag de afiliado do Nerd)
@@ -146,17 +137,16 @@ PRODUTOS = [
     ("kit-meias-soquete", "🚨 BUG DE PREÇO 🔥 Kit 3/6/12/18 Pares de Meias Soquete Cano Curto Masculina Feminina Unissex - R$ 11,99\n\nhttps://s.shopee.com.br/gSGS2rLiP"),
     ("robo-varredora-3em1", "🔥 Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica - R$ 49,98\n\nhttps://s.shopee.com.br/1CZit6U9x"),
     # Novos 08/12/2026 (busca rápida 18:13) — 40%+ OFF, preços conferidos hoje no Honest Price (18:09); links específicos resolvidos a partir da página (meli.la do produto; dp/ limpo, sem tag de afiliado de terceiros)
-    ("fone-tws-gancho-esportivo", "🔥 Fone de Ouvido Bluetooth TWS Gancho Esportivo Academia - R$ 38,00\n\nhttps://meli.la/2AECRBk"),
+    ("fone-tws-gancho-esportivo", "🔥 Fone de Ouvido Bluetooth TWS Gancho Esportivo Academia - R$ 38,00\n\nhttps://www.mercadolivre.com.br/fone-de-ouvido-bluetooth-sem-fio-wireless-tws-antirruido-tipo-gancho-esportivo-academia-bike-ciclismo-corrida-compativel-ios-iphone-android-samsumg-xiaomi-motorola-preto-hardline/p/MLB83379427?matt_tool=62475151&matt_word=alvesjailson56"),
     ("smart-tv-lg-ua75-55", "🔥 Smart TV LG UHD AI UA75 55 polegadas HDR10 Pro webOS 25 - R$ 2.231,00\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0F8KQ2QXV"),
     # Novos 08/12/2026 (busca rápida 18:13) — 40%+ OFF, preços conferidos hoje no Honest Price (18:09); links meli.la específicos resolvidos no navegador às 21:15–21:17 UTC; combo Magalu verificado AO VIVO na página (R$ 3.309,87 no Pix, De R$ 8.798; R$ 3.009 = 3.309,87 − 300 do cupom 300PAYDAY, já no bot)
-    ("jogo-panelas-vitrex", "🚨 BUG DE PREÇO 🔥 Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças - R$ 206,15\n-Cupom: CANTONOVO\n\nhttps://meli.la/2WM4ARJ"),
-    ("areia-kadi-gatos-4kg", "🔥 Areia Higiênica Fina Biodegradável Para Gatos Kadi 4kg - R$ 34,00\n\nhttps://meli.la/2jLDJJo"),
-    ("versace-crystal-noir-50ml", "🔥 Versace Crystal Noir Parfum - Perfume Feminino 50ml - R$ 370,00\n-Cupom: PELEILUMINADA\n\nhttps://meli.la/1KBTT5a"),
-    ("escrivaninha-maxi-home-office", "🔥 Escrivaninha Maxi Para Computador/notebook Home Office - R$ 184,00\n\nhttps://meli.la/1d4Nj5a"),
-    ("kit-toalhas-banho-gigante", "🔥 Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm - R$ 73,00\n\nhttps://meli.la/12sgGLQ"),
-    ("racao-formula-natural-life-25kg", "🔥 Ração Fórmula Natural Life Super Premium para Cães Filhotes Minis e Pequenos 2,5 kg - R$ 69,00\n\nhttps://meli.la/1wrSJRS"),
-    ("whey-growth-100-900g", "🔥 Whey Protein Growth Supplements 100% Concentrado 900g Chocolate - R$ 146,00\n\nhttps://meli.la/2zAm8ze"),
-    ("shaker-academia-600ml", "🔥 Coqueteleira / Shaker Academia BPA Free - 600ml - R$ 19,00\n\nhttps://meli.la/2ZfhCWB"),
+    ("areia-kadi-gatos-4kg", "🔥 Areia Higiênica Fina Biodegradável Para Gatos Kadi 4kg - R$ 34,00\n\nhttps://www.mercadolivre.com.br/areia-higienica-fina-biodegradavel-para-gatos-kadi-4kg/p/MLB51858893?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("versace-crystal-noir-50ml", "🔥 Versace Crystal Noir Parfum - Perfume Feminino 50ml - R$ 370,00\n-Cupom: PELEILUMINADA\n\nhttps://www.mercadolivre.com.br/versace-crystal-noir-parfum-perfume-feminino-50ml/p/MLB66694850?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("escrivaninha-maxi-home-office", "🔥 Escrivaninha Maxi Para Computador/notebook Home Office - R$ 184,00\n\nhttps://www.mercadolivre.com.br/escrivaninha-maxi-para-computadornotebook-home-office-com-porta-e-nicho-mesa-de-escritorio-compacta-para-estudo-cor-preto-canela/p/MLB65007277?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("kit-toalhas-banho-gigante", "🔥 Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm - R$ 73,00\n\nhttps://www.mercadolivre.com.br/kit-c-4-toalha-de-banho-gigante-80-x-150-cm-atacado-softmax/p/MLB29561684?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("racao-formula-natural-life-25kg", "🔥 Ração Fórmula Natural Life Super Premium para Cães Filhotes Minis e Pequenos 2,5 kg - R$ 69,00\n\nhttps://www.mercadolivre.com.br/racao-formula-natural-life-super-premium-para-caes-filhotes-minis-e-pequenos-25-kg/p/MLB19465044?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("whey-growth-100-900g", "🔥 Whey Protein Growth Supplements 100% Concentrado 900g Chocolate - R$ 156,65\n\nhttps://www.mercadolivre.com.br/whey-protein-growth-supplements-100-concentrado-900g-em-po-sabor-chocolate-x-900g/p/MLB70371193?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("shaker-academia-600ml", "🔥 Coqueteleira / Shaker Academia BPA Free - 600ml - R$ 19,00\n\nhttps://www.mercadolivre.com.br/coqueteleira-shaker-academia-bpa-free-600ml/p/MLB37809946?matt_tool=62475151&matt_word=alvesjailson56"),
     ("combo-a57-watch-ultra2", "🔥 A57 5G (128GB) Cinza + Watch Ultra2 47mm LTE Titânio Preto Samsung - R$ 3.009,00\n-Cupom: 300PAYDAY\n\nhttps://www.magazineluiza.com.br/a57-5g-128gb-cinza-watch-ultra2-47mm-lte-titanio-preto-samsung/p/kae21754gj/te/ga57/"),
     # Novos 08/12/2026 (busca rápida 18:20) — 40%+ OFF, preços conferidos hoje em fontes públicas: Echo Dot R$ 389, de R$ 649 (Tekimobile 18:12, JornalBits 16:51, AdoroCinema 16:30); power bank i2go R$ 89,91 no Pix, de R$ 199,90, -55% (Aplicativos Android, conferido 18:17); links dp/ limpos, sem tag de afiliado
     ("echo-dot-5-azul-radar", "🔥 Echo Dot 5ª geração com Alexa Azul Radar - R$ 389,00\n\nhttps://www.amazon.com.br/dp/B09B8QFYZ2"),
@@ -164,6 +154,12 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 18:25) — CORREÇÃO: Notebook ASUS Vivobook 15, Smart TV Philips 65" e Smart TV TCL 65" foram REMOVIDOS às 18:32 — o "De" da Magalu (R$ 7.699 / R$ 4.999 / R$ 5.899) está inflado; o desconto real vs. preços de mercado é ~27% / ~23% / ~27%, abaixo dos 40% exigidos, como já avaliado nas rodadas 18:06/18:11/18:13/18:20. Monitor TCL 25G64 e RAM Silicon Power 32GB descartados (Amazon bloqueou a verificação ao vivo)
     # Novo 08/12/2026 (busca rápida 18:25) — 50% OFF; preço conferido hoje no Honest Price (R$ 65,00 às 18:19) e na vitrine do ML ao vivo às 18:29 (R$ 65,76, de R$ 133, frete grátis, ativo); página do anúncio exige login p/ confirmar estoque — padrão aceito nas rodadas anteriores. Link com os parâmetros de afiliado do Jailson (matt_tool/matt_word), NÃO o meli.la do Honest Price
     ("nex-gard-spectra-36-75kg", "🔥 Nex Gard Spectra Cães 3,6-7,5kg Antipulgas e Carrapatos 1 Tablete Mastigável - R$ 65,76\n\nhttps://www.mercadolivre.com.br/nex-gard-spectra-caes-36-75kg-antipulgas-e-carrapatos-1-tablete-mastigavel/p/MLB27839020?matt_tool=62475151&matt_word=alvesjailson56"),
+    # Novos 08/12/2026 (busca rápida 18:33) — 40%+ OFF, preços conferidos hoje em fontes públicas: Liquidificador R$ 80,59 −49% (POD, verificado 17:11, menor preço dos últimos 30 dias; Amazon bloqueou a verificação ao vivo — bot wall); Teclado Fire Phoenix R$ 252,99, de R$ 505,98, −50% (Pingtech, conferido ao vivo 18:35)
+    ("liquidificador-multi-turbo-lq1211", "🔥 Liquidificador Multi Turbo 2,6L 1200W 8 Velocidades - LQ1211 - R$ 80,59\n\nhttps://www.amazon.com.br/dp/B0CHSGSJ2C"),
+    ("teclado-fire-phoenix-rapid-trigger", "🔥 Teclado Sem Fio Magnético Rapid Trigger 0,01mm 8000Hz RGB Fire Phoenix - R$ 252,99\n-Cupom: M512\n\nhttps://s.shopee.com.br/2BH2z0BC1U"),
+    # Novos 08/12/2026 (busca rápida 18:33) — Pingtech, conferidos hoje: JOOAN R$ 113,40 no Pix (de R$ 229, −50%; Pingtech anunciava R$ 106,19, mas o preço visto ao vivo no ML foi R$ 113,40 no Pix / R$ 126 — usado o valor verificado); eufy C20 R$ 2.854 (de R$ 5.999, −52%; R$ 2.754 no Pix). Links diretos ML resolvidos dos meli.la + parâmetros de afiliado do Jailson; página do produto exigiu login p/ confirmar estoque (padrão aceito nas rodadas anteriores)
+    ("camera-jooan-12mp-dupla-lente", "🔥 Câmera de Segurança JOOAN 12MP Dupla Lente Wi-Fi Visão Noturna - R$ 113,40\n-à vista no Pix\n-Cupom: M515\n\nhttps://www.mercadolivre.com.br/camera-de-seguranca-jooan-w3u-12mp-com-dupla-lente-wi-fi-245-ghz-cabo-rj45-rotacao-355-visao-noturna-audio-bidirecional-ip66-onvif-e-alexa/p/MLB47349266?matt_tool=62475151&matt_word=alvesjailson56"),
+    ("robo-aspirador-anker-eufy-c20", "🔥 Robô Aspirador e Passa Pano Anker eufy C20 Autolimpante Base 3 em 1 - R$ 2.854,00\n-Cupom: M524\n\nhttps://www.mercadolivre.com.br/robo-aspirador-e-passa-pano-anker-eufy-c20-autolimpante-base-3-em-1-lava-e-seca-o-mop-mop-giratorio-mapeamento-laser-multinivel-succao-7000pa-antiembaraco-ideal-pets-silencioso-app-alexa-220v/p/MLB45873105?matt_tool=62475151&matt_word=alvesjailson56"),
 ]
 
 
@@ -244,6 +240,8 @@ CUPONS = [
     ("SUPER15NATAL", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 199,00 (limite R$ 40 OFF)\n\nCupom para copiar:\n`SUPER15NATAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("SEUNATAL", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`SEUNATAL`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://meli.la/1ykx5ou"),
+    # Novo 08/12/2026 (busca rápida 18:33) — 35% OFF confirmado hoje por 3 fontes públicas (Seletronic, válido até 23/12/2026, limite R$ 500; Honest Price; Bluesky cupomepromocao)
+    ("OFERTAJA35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAJA35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
