@@ -23,13 +23,11 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 OFERTAS_MODELO = [
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF: MELIPROMOJA\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF: CUPOMPARAVOCE\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40 OFF em compras acima de R$ 199: MELIXY\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 10 OFF em compras acima de R$ 99: OFERTA10\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Controle Sem Fio Sony DualSense para PlayStation 5 - R$ 271,32\n\nDe R$ 519,90 por R$ 271,32 - 47% OFF com cupom da loja e Pix\n\nhttps://lista.mercadolivre.com.br/controle-sony-dualsense-ps5",
-    "🔥Samsung Galaxy A57 + Galaxy Watch Ultra 2 - R$ 3.068 no Pix\n\nCupom da categoria: OFERTATECHCASA\n\nhttps://lista.mercadolivre.com.br/samsung-galaxy-a57",
-    "🔥Aparador Philips OneBlade QP1424/10 - R$ 99,74\n\nDe R$ 226,53 por R$ 99,74\n\nhttps://lista.mercadolivre.com.br/philips-oneblade-qp1424",
+    "🔥Ofertas em destaque nas lojas — Mercado Livre, Shopee, Amazon e AliExpress\n\nConfira os produtos em promoção agora, com preço, cupom da categoria e link específico do produto.\n\nShopee: https://shopee.com.br/flash_sale\nMercado Livre: https://www.mercadolivre.com.br/ofertas\nAmazon: https://www.amazon.com.br/gp/goldbox\nAliExpress: https://pt.aliexpress.com/",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMPARAVOCE`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40 OFF em compras acima de R$ 199\n\nCupom para copiar:\n`MELIXY`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 10 OFF em compras acima de R$ 99\n\nCupom para copiar:\n`OFERTA10`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
 ]
 
 LOJAS = {
