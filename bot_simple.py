@@ -208,6 +208,10 @@ CUPONS = [
     ("INFLU100", "🔥 Cupom Magalu\n\n🏷️ R$ 100 OFF em R$ 1.000\n\nCupom para copiar:\n`INFLU100`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("INFLU200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em R$ 2.000\n\nCupom para copiar:\n`INFLU200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("INFLU300", "🔥 Cupom Magalu\n\n🏷️ R$ 300 OFF em R$ 3.000\n\nCupom para copiar:\n`INFLU300`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    # Novos 08/12/2026 (busca rápida 18:09) — cupons novos no Nerd Ofertas (18:07) e confirmados hoje por 2ª fonte pública (ofertasclt no Bluesky, 21:07 UTC); válidos em vendedores terceiros no app Magalu
+    ("PAYDAY100OFF", "🔥 Cupom Magalu\n\n🏷️ R$ 100 OFF em R$ 1.200 (vendedores terceiros)\n\nCupom para copiar:\n`PAYDAY100OFF`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    ("PAYDAY200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em R$ 2.200 (vendedores terceiros)\n\nCupom para copiar:\n`PAYDAY200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    ("300PAYDAY", "🔥 Cupom Magalu\n\n🏷️ R$ 300 OFF em R$ 3.200 (vendedores terceiros)\n\nCupom para copiar:\n`300PAYDAY`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://meli.la/1KaDzpQ"),
     # Novo 08/12/2026 (busca rápida 16:41) — cupom novo no Nerd Ofertas (16:03); 20% OFF confirmado AO VIVO na página KaBuM do robô K800 às 16:35 (válido 08/12–11/12, 100 unidades); R$ 749,99 × 0,8 = R$ 599,99 confere com o anunciado
     ("LASTCHANCE", "🔥 Cupom KaBuM!\n\n🏷️ 20% OFF em selecionados\n\nCupom para copiar:\n`LASTCHANCE`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
