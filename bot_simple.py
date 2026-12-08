@@ -134,6 +134,8 @@ PRODUTOS = [
     ("galaxy-buds-4", "🔥 Samsung Galaxy Buds 4 com ANC - R$ 949,05\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0GMKWQPH1"),
     # Novo 08/12/2026 (busca rápida 17:07) — BUG DE PREÇO verificado AO VIVO no navegador às 17:09 (R$ 32,99, de R$ 169, -80%, botão Comprar + entrega digital); cupom NUUGOTY NÃO existe no site (busca retornou "Sem resultados") — produto adicionado sem cupom
     ("resident-evil-4-remake-pc", "🚨 BUG DE PREÇO 🔥 Resident Evil 4 Remake (PC, Steam) - R$ 32,99\n\nhttps://www.nuuvem.com/br-pt/item/resident-evil-4-remake"),
+    # Novo 08/12/2026 (busca rápida 17:19) — 44% OFF, preço conferido hoje pelo Tecnoblog (artigo 12:33, cartão da oferta R$ 1.287,08, de R$ 2.299, 44% OFF, lido no navegador às 17:15–17:19); link direto ML p/MLB77744875 obtido ao vivo seguindo o link do artigo; a página do ML exige login p/ ver o preço, então o valor é o do cartão do Tecnoblog
+    ("huawei-watch-gt-7-41mm", "🔥 Huawei Watch GT 7 41mm Smartwatch - R$ 1.287,08\n-Cupom: OFERTAS\n\nhttps://www.mercadolivre.com.br/huawei-watch-gt-7-41mm-smartwatch-com-modos-de-esqui-e-ciclismo-smartwatch-com-pulseira-easycross-ate-14-dias-de-bateria-indice-de-prontidao-fisica-monitoramento-de-frequencia-cardiaca-branco/p/MLB77744875"),
 ]
 
 
