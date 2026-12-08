@@ -16,15 +16,19 @@ from datetime import datetime
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 
-# Produtos que o bot vigia sozinho, em rodízio, para os avisos automáticos.
-# O usuário pode mudar a lista depois — é só editar aqui e redeployar.
-PRODUTOS_AUTO = [
-    "fone bluetooth",
-    "air fryer",
-    "smart tv 50 polegadas",
-    "notebook",
-    "tênis masculino",
-    "caixa de som bluetooth",
+# Avisos automáticos no formato Wolf Ofertas / juao-cupons, que o usuário mandou como modelo.
+# Formato produto: 🔥 Nome - R$ preço + cupom + link
+# Formato cupom: 🔥 Cupom Loja em Selecionados + 🏷️ % OFF + código + 🔗 Lista
+# Preços e cupons abaixo são os do modelo que o usuário mandou (08/12/2026).
+# Links curtos meli.la / link.amazon são links de afiliado do canal de origem —
+# para ter os nossos, falta criar conta de afiliado. Por enquanto uso o link da loja.
+OFERTAS_MODELO = [
+    "🔥Controle Sem Fio Sony DualSense para PlayStation - R$ 269\n\n-Cupom: MELIIY\n\nhttps://lista.mercadolivre.com.br/controle-dualsense-ps5",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF em R$ 199, Limite de R$ 200 OFF: OFERTAS\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Barbeador Philips Oneblade Verde Limão Qp1424 - R$ 92\n\n1. https://lista.mercadolivre.com.br/barbeador-philips-oneblade-qp1424\n2. https://www.amazon.com.br/s?k=barbeador+philips+oneblade+qp1424",
+    "🔥Cupons Amazon em Selecionados\n\n🏷️ 15% OFF em R$ 200, Limite de R$ 60 OFF: MELIIS\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Fone Bluetooth - R$ 99\n\nhttps://shopee.com.br/search?keyword=fone+bluetooth\nhttps://www.amazon.com.br/s?k=fone+bluetooth",
+    "🔥Cupom Shopee em Selecionados\n\n🏷️ Cupons na Shopee, confira na central de cupons\n\n🔗 Lista: https://shopee.com.br/m/coupon-club",
 ]
 
 LOJAS = {
@@ -72,30 +76,11 @@ def listar_inscritos():
     con.close()
     return rows
 
-def texto_aviso_automatico(produto):
-    q = urllib.parse.quote(produto)
-    linhas = [
-        "🔥 Bughunter AI — Aviso automático de promoções e cupons",
-        "",
-        f"Produto em destaque agora: {produto}",
-        f"Shopee: https://shopee.com.br/search?keyword={q}",
-        f"Mercado Livre: https://lista.mercadolivre.com.br/{q}",
-        f"Amazon: https://www.amazon.com.br/s?k={q}",
-        f"AliExpress: https://pt.aliexpress.com/wholesale?SearchText={q}",
-        "",
-        "🎟️ Cupons oficiais:",
-        "Shopee: https://shopee.com.br/m/coupon-club",
-        "Mercado Livre: https://www.mercadolivre.com.br/cupons",
-        "Amazon: https://www.amazon.com.br/gp/goldbox",
-        "AliExpress: https://pt.aliexpress.com/p/coupon-center/index.html",
-        "",
-        "Quer vigiar um produto com preço-alvo? Manda: /alerta fone 99",
-        "Para buscar na hora: /buscar fone",
-    ]
-    return "\n".join(linhas)
+def texto_aviso_automatico(idx):
+    return OFERTAS_MODELO[idx % len(OFERTAS_MODELO)]
 
 def auto_poster(tg):
-    """Thread que manda avisos automáticos de promoções/cupons 24h.
+    """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
     Primeiro aviso 1 minuto depois de ligar, depois 1x a cada 5 minutos, em rodízio."""
     print("Avisos automáticos ligados: primeiro em 1 min, depois a cada 5 min", flush=True)
     time.sleep(60)
@@ -104,9 +89,8 @@ def auto_poster(tg):
         try:
             inscritos = listar_inscritos()
             if inscritos:
-                produto = PRODUTOS_AUTO[idx % len(PRODUTOS_AUTO)]
+                texto = texto_aviso_automatico(idx)
                 idx += 1
-                texto = texto_aviso_automatico(produto)
                 for user_id in inscritos:
                     try:
                         ok = tg.send(user_id, texto)
