@@ -76,7 +76,13 @@ PRODUTOS = [
     ("whey-core-70", "🔥 Whey Core 70% Proteína Concentrada Chocolate 900g - 30 Doses - R$ 72,00\n\nhttps://meli.la/18sfkn1"),
     ("tormented-souls-2-ps5", "🔥 Tormented Souls 2 PS5 Mídia Física - R$ 189,97\n\nhttps://meli.la/2H3U3q9"),
     ("pre-treino-evolution", "🔥 Pré-treino Evolution 300G Termogênico Melancia - Soldiers Nutrition - R$ 44,90\n\nhttps://meli.la/2tFXTXS"),
-    ("calca-legging-leg-zero", "🔥 Calça Legging Leg Zero Transparência Cintura Alta Academia - R$ 19,00\n\nhttps://meli.la/1et18w2"),]
+    ("calca-legging-leg-zero", "🔥 Calça Legging Leg Zero Transparência Cintura Alta Academia - R$ 19,00\n\nhttps://meli.la/1et18w2"),
+    # Novos 08/12/2026 (busca rápida 15:22) — 40%+ OFF, preços conferidos hoje no Honest Price
+    ("tenis-fila-maxxi-lite", "🔥 Tênis Masculino Fila Maxxi Lite Preto Corrida Leve - R$ 160,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1dbKKGs"),
+    ("camiseta-termica-puma", "🔥 Camiseta Térmica Feminina UV50+ Puma Manga Curta Original - R$ 69,00\n\nhttps://meli.la/1Dqj7tD"),
+    ("kit-camisetas-academia-dryfit", "🔥 Kit 3 Camisetas Masculina Academia Dry Fit UV+ Anti Suor - R$ 105,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1G67eFv"),
+    ("kit-cronograma-lola", "🔥 Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee 3 Produtos - R$ 36,18\n-Cupom: PORTO15OFF\n\nhttps://www.amazon.com.br/dp/B0DKVJ1HWB"),
+    ("racao-origens-gatos-10kg", "🔥 Ração Origens Class Gatos Castrados Salmão e Frango 10 Kg - R$ 149,98\n\nhttps://meli.la/1Sw5rS7"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -104,6 +110,12 @@ CUPONS = [
     ("GOOGLE10", "Cupom Shopee em Gift Card Google Play\n\n🏷️ 10% OFF em R$ 100,00\n🏷️ Cupom: GOOGLE10\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A"),
     ("MELIUM", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 159,00, limite R$ 30,00 OFF\n🏷️ Cupom: MELIUM\n\nResgate aqui:\nhttps://meli.la/2riBDzd"),
     ("ETMELI", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 299,00, limite R$ 80,00 OFF\n🏷️ Cupom: ETMELI\n\nResgate aqui:\nhttps://meli.la/322frGy"),
+    # Novos 08/12/2026 (busca rápida 15:22) — AliExpress Temporada de Presentes 07/12–13/12, confirmados hoje por chinacuponsbr (15:08) e Seletronic (TDP2/4/5)
+    ("TDP2", "🔥 Cupom AliExpress\n\n🏷️ R$ 25 OFF em R$ 200\n\nCupom para copiar:\n`TDP2`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP4", "🔥 Cupom AliExpress\n\n🏷️ R$ 95 OFF em R$ 750\n\nCupom para copiar:\n`TDP4`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP5", "🔥 Cupom AliExpress\n\n🏷️ R$ 180 OFF em R$ 1420\n\nCupom para copiar:\n`TDP5`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP6", "🔥 Cupom AliExpress\n\n🏷️ R$ 260 OFF em R$ 2100\n\nCupom para copiar:\n`TDP6`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP7", "🔥 Cupom AliExpress\n\n🏷️ R$ 340 OFF em R$ 2780\n\nCupom para copiar:\n`TDP7`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
 ]
 
 
