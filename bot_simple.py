@@ -29,9 +29,9 @@ PRODUTOS = [
     ("laikou-sakura", "🔥 LAIKOU Sakura Skin Care Set 4pcs - R$ 33,99\n\nhttps://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
     ("kit-organizador-banheiro", "🔥 Kit Organizador Banheiro Pia Bandeja Porta Escova - R$ 39,90\n\nhttps://s.shopee.com.br/qlfzqfxga"),
     ("creme-tododia", "🔥 Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml - R$ 48,69\n\nhttps://shopee.com.br/search?keyword=creme%20tododia%20ameixa%20baunilha"),
-    ("shampoo-vichy", "🔥 Shampoo Antiqueda Vichy Dercos Energy+ Refil 200g - R$ 52,00\n\nhttps://www.amazon.com.br/s?k=shampoo+vichy+dercos+energy+refil"),
-    ("wd40", "🔥 WD-40 Fórmula Original Aerossol 300ml - R$ 35,00\n\nhttps://www.amazon.com.br/s?k=wd-40+300ml"),
-    ("maquina-brastemp", "🔥 Máquina de Lavar Brastemp 14kg BWJ14A9 220v - R$ 1.691,00\n\nhttps://www.amazon.com.br/s?k=maquina+lavar+brastemp+14kg+bwj14a9"),
+    ("shampoo-vichy", "🔥 Shampoo Antiqueda Vichy Dercos Energy+ Refil 200g - R$ 52,00\n\nhttps://www.amazon.com.br/dp/B0C3SM52XX"),
+    ("wd40", "🔥 WD-40 Fórmula Original Aerossol 300ml - R$ 35,00\n\nhttps://www.amazon.com.br/dp/B07CV2JXNH"),
+    ("maquina-brastemp", "🔥 Máquina de Lavar Brastemp 14kg BWJ14A9 220v - R$ 1.691,00\n\nhttps://www.amazon.com.br/dp/B0G4WLCTDW"),
     ("ar-electrolux", "🔥 Ar-condicionado Split Electrolux MaxComfort 12.000 BTUs - R$ 1.898,00\n\nhttps://www.amazon.com.br/s?k=ar+condicionado+electrolux+12000+btus"),
     ("calca-legging", "🔥 Calça Legging Yoga Flare Wide Leg Treino - R$ 52,99\n\nhttps://shopee.com.br/search?keyword=calca%20legging%20yoga%20flare"),
     # Novos 08/12/2026 (busca rápida 13:53) — todos com 40%+ OFF, verificados em posts de hoje
