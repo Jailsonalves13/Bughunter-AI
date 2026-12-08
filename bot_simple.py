@@ -27,6 +27,7 @@ OFERTAS_MODELO = [
     "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF em R$ 199, Limite de R$ 200 OFF: OFERTAS\n\n🔗 Lista: https://meli.la/1coXwJj",
     "🔥Barbeador Philips Oneblade Verde Limão Qp1424 - R$ 92\n\n1. https://meli.la/1LTx2ue\n2. https://link.amazon/B09GPzpJM",
     "🔥Cupons Amazon em Selecionados\n\n🏷️ 15% OFF em R$ 200, Limite de R$ 60 OFF: MELIIS\n\n🔗 Lista: https://meli.la/1yS8YQJ",
+    "➡️ Caixa de Som Bluetooth Jbl Boombox 4 Preta\n\n✅ R$ 1.944 😱😱\n🏷 Desconto na finalização\n\n🛒 https://s.shopee.com.br/6fjAgeTK1r",
 ]
 
 LOJAS = {
