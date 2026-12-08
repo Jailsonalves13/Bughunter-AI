@@ -138,6 +138,9 @@ PRODUTOS = [
     ("huawei-watch-gt-7-41mm", "🔥 Huawei Watch GT 7 41mm Smartwatch - R$ 1.287,08\n-Cupom: OFERTAS\n\nhttps://www.mercadolivre.com.br/huawei-watch-gt-7-41mm-smartwatch-com-modos-de-esqui-e-ciclismo-smartwatch-com-pulseira-easycross-ate-14-dias-de-bateria-indice-de-prontidao-fisica-monitoramento-de-frequencia-cardiaca-branco/p/MLB77744875"),
     # Novo 08/12/2026 (busca rápida 17:33) — BUG DE PREÇO verificado AO VIVO no navegador às 17:35 (R$ 92,91 no Pix, de R$ 399,00, 77% OFF, vendido por Negociun Oficial, entregue por Magalu); post novo do Nerd Ofertas às 17:22 (20:22 UTC), link ofertou.ai resolvido p/ página direta Magalu
     ("fechadura-digital-positivo", "🚨 BUG DE PREÇO 🔥 Fechadura Digital de Sobrepor Positivo Casa Inteligente Preto - R$ 92,91\n-à vista no Pix\n\nhttps://www.magazineluiza.com.br/fechadura-digital-de-sobrepor-positivo-casa-inteligente-preto/p/dg19k9f6hg/ci/fdrd/"),
+    # Novos 08/12/2026 (busca rápida 17:47) — Amazon bloqueou a verificação ao vivo (bot wall, erro "Desculpe! Algo deu errado" em todas as páginas, 17:39–17:46); preços conferidos em fontes públicas de hoje: Mousse R$ 25 no Nerd Ofertas (19:38 UTC), ref. ~R$ 70 (modices) = ~64% OFF; Melitta R$ 9 no Nerd Ofertas (20:03 UTC) + promosnafaixa 07/12, ref. R$ 14,99 Amazon / R$ 22,90 oficial Melitta = 40–61% OFF, com cupom do anúncio. Links dp/ resolvidos e conferidos no navegador (sem tag de afiliado do Nerd)
+    ("mousse-john-frieda-dream-curls", "🔥 Mousse John Frieda Frizz Ease Dream Curls 204g - R$ 25,00\n\nhttps://www.amazon.com.br/dp/B008L2PCJI"),
+    ("capsula-melitta-ristretto", "🔥 Capsula Melitta Ristretto Intensidade 11 Compativel Nespresso - R$ 9,00\n-Resgate o cupom do anúncio\n\nhttps://www.amazon.com.br/dp/B0C9JV3CY6"),
 ]
 
 
