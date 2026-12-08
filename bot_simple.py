@@ -211,11 +211,11 @@ def marcar_produto_enviado(pid):
 
 # Foto da plataforma para cada cupom: logo da loja, via Clearbit
 FOTOS_LOJA = {
-    "Shopee": "https://logo.clearbit.com/shopee.com.br",
-    "Mercado Livre": "https://logo.clearbit.com/mercadolivre.com.br",
-    "Amazon": "https://logo.clearbit.com/amazon.com.br",
-    "AliExpress": "https://logo.clearbit.com/aliexpress.com",
-    "Magalu": "https://logo.clearbit.com/magazineluiza.com.br",
+    "Shopee": "https://commons.wikimedia.org/wiki/Special:FilePath/Shopee.svg?width=512",
+    "Mercado Livre": "https://commons.wikimedia.org/wiki/Special:FilePath/MercadoLibre%20logo.PNG?width=512",
+    "Amazon": "https://commons.wikimedia.org/wiki/Special:FilePath/Amazon_logo.svg?width=512",
+    "AliExpress": "https://commons.wikimedia.org/wiki/Special:FilePath/Aliexpress_logo.svg?width=512",
+    "Magalu": "https://commons.wikimedia.org/wiki/Special:FilePath/Magalu%20(2019).svg?width=512",
 }
 
 def loja_do_cupom(texto):
