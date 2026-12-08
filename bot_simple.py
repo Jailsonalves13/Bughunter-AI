@@ -155,6 +155,10 @@ CUPONS = [
     ("DESCONTODOML22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`DESCONTODOML22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("SOECONOMIA25", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`SOECONOMIA25`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("APROVEITA22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`APROVEITA22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novos 08/12/2026 (busca rápida 15:53) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + Seletronic/YouTube), resgate na página oficial de cupons do ML
+    ("ECONOMIZEI22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`ECONOMIZEI22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("MELIVIP18", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`MELIVIP18`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("CUPOMRELAMPAGO", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`CUPOMRELAMPAGO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
