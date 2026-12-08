@@ -20,7 +20,8 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Os produtos/cupons dos prints NÃO são para postar — são só o formato.
 # Formato produto: 🔥 Nome - R$ preço + cupom da categoria + link específico do produto
 # Formato cupom: 🔥 Cupom Loja em Selecionados + 🏷️ % OFF + código + 🔗 Lista
-# Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria + 🛒 link específico
+# Formato produto, curto: ➡️ Nome + ✅ R$ preço + 🛒 link específico
+# Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real.
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 PRODUTOS = [
     ("mop-spray", "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx"),
