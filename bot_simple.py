@@ -47,6 +47,9 @@ PRODUTOS = [
     ("bone-rabo-cavalo", "🔥 Boné De Beisebol De Rabo De Cavalo Alto - R$ 19,98\n\nhttps://s.shopee.com.br/9pgUwnPHWB"),
     ("detergente-percarbonato-1kg", "🔥 Detergente em Pó Lava Louça c/ Percarbonato 1kg - R$ 18,00\n\nhttps://s.shopee.com.br/7AfixwWXRt"),
     ("octopath-traveler-2-switch2", "🔥 Octopath Traveler II Nintendo Switch 2 - R$ 149,00\n-Somente no APP (assinante Prime)\n\nhttps://link.amazon/B08ecQn8u"),
+    # Novos 08/12/2026 (busca rápida 15:14) — 40%+ OFF, verificados em posts de hoje
+    ("caixinha-som-al006", "🔥 Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006 - R$ 32,96\n\nhttps://s.shopee.com.br/BVyimLiLL"),
+    ("casa-barbie-sonhos", "🔥 Casa dos Sonhos da Barbie - R$ 829,00\n\nhttps://link.amazon/B0ecNl7WF"),
 ]
 
 
@@ -64,6 +67,11 @@ CUPONS = [
     ("TDP1", "🔥 Cupom AliExpress\n\n🏷️ R$ 12 OFF em R$ 95\n\nCupom para copiar:\n`TDP1`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     # Novo 08/12/2026 (busca rápida 15:10) — confirmado hoje por 2 canais independentes, com link de resgate
     ("5YMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 100 OFF em R$ 999\n\nCupom para copiar:\n`5YMELI`\n\nResgate aqui\nhttps://meli.la/2dVyj6X"),
+    # Novos 08/12/2026 (busca rápida 15:14) — confirmados hoje por 2 fontes públicas cada, com link de resgate
+    ("MELIIS", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF acima de R$ 200 (limite R$ 60 OFF)\n\nCupom para copiar:\n`MELIIS`\n\nResgate aqui\nhttps://meli.la/1faecRr"),
+    ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199 (limite R$ 150 OFF)\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://meli.la/2Dzc3RN"),
+    ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119 (limite R$ 40 OFF)\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://meli.la/1ks7xPY"),
+    ("BUMELI", "🔥 Cupom Mercado Livre em Esportes\n\n🏷️ 10% OFF acima de R$ 999 (limite R$ 150 OFF)\n\nCupom para copiar:\n`BUMELI`\n\nResgate aqui\nhttps://meli.la/151oSEQ"),
 ]
 
 
