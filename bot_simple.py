@@ -141,6 +141,10 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 17:47) — Amazon bloqueou a verificação ao vivo (bot wall, erro "Desculpe! Algo deu errado" em todas as páginas, 17:39–17:46); preços conferidos em fontes públicas de hoje: Mousse R$ 25 no Nerd Ofertas (19:38 UTC), ref. ~R$ 70 (modices) = ~64% OFF; Melitta R$ 9 no Nerd Ofertas (20:03 UTC) + promosnafaixa 07/12, ref. R$ 14,99 Amazon / R$ 22,90 oficial Melitta = 40–61% OFF, com cupom do anúncio. Links dp/ resolvidos e conferidos no navegador (sem tag de afiliado do Nerd)
     ("mousse-john-frieda-dream-curls", "🔥 Mousse John Frieda Frizz Ease Dream Curls 204g - R$ 25,00\n\nhttps://www.amazon.com.br/dp/B008L2PCJI"),
     ("capsula-melitta-ristretto", "🔥 Capsula Melitta Ristretto Intensidade 11 Compativel Nespresso - R$ 9,00\n-Resgate o cupom do anúncio\n\nhttps://www.amazon.com.br/dp/B0C9JV3CY6"),
+    # Novos 08/12/2026 (busca rápida 17:56) — 40%+ OFF, preços conferidos AO VIVO nas páginas Shopee às 17:57–18:01 (em estoque; "De:" exibido na página)
+    ("mini-ar-condicionado-usb", "🔥 Mini Ar Condicionado Umidificador Ventilador Portátil USB Led - R$ 38,99\n\nhttps://s.shopee.com.br/9zzvdMRa0S"),
+    ("kit-meias-soquete", "🚨 BUG DE PREÇO 🔥 Kit 3/6/12/18 Pares de Meias Soquete Cano Curto Masculina Feminina Unissex - R$ 11,99\n\nhttps://s.shopee.com.br/gSGS2rLiP"),
+    ("robo-varredora-3em1", "🔥 Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica - R$ 49,98\n\nhttps://s.shopee.com.br/1CZit6U9x"),
 ]
 
 
