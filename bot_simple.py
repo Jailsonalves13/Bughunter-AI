@@ -8,12 +8,24 @@ Mesmos comandos da v1: /start /buscar /cupons /alerta /meusalertas /ofertas
 import json
 import os
 import sqlite3
+import threading
 import time
 import urllib.parse
 import urllib.request
 from datetime import datetime
 
 DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
+
+# Produtos que o bot vigia sozinho, em rodízio, para os avisos automáticos.
+# O usuário pode mudar a lista depois — é só editar aqui e redeployar.
+PRODUTOS_AUTO = [
+    "fone bluetooth",
+    "air fryer",
+    "smart tv 50 polegadas",
+    "notebook",
+    "tênis masculino",
+    "caixa de som bluetooth",
+]
 
 LOJAS = {
     "Shopee": "https://shopee.com.br/search?keyword={q}",
@@ -31,8 +43,81 @@ def init_db():
             user_id INTEGER, produto TEXT, preco_alvo REAL, criado_em TEXT
         )"""
     )
+    cur.execute(
+        """CREATE TABLE IF NOT EXISTS inscritos (
+            user_id INTEGER PRIMARY KEY,
+            username TEXT, criado_em TEXT
+        )"""
+    )
     con.commit()
     con.close()
+
+def salvar_inscrito(user_id, username):
+    if not user_id:
+        return
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute(
+        "INSERT OR REPLACE INTO inscritos (user_id, username, criado_em) VALUES (?, ?, ?)",
+        (user_id, username or "", datetime.now().isoformat()),
+    )
+    con.commit()
+    con.close()
+
+def listar_inscritos():
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("SELECT user_id FROM inscritos")
+    rows = [r[0] for r in cur.fetchall()]
+    con.close()
+    return rows
+
+def texto_aviso_automatico(produto):
+    q = urllib.parse.quote(produto)
+    linhas = [
+        "🔥 Bughunter AI — Aviso automático de promoções e cupons",
+        "",
+        f"Produto em destaque agora: {produto}",
+        f"Shopee: https://shopee.com.br/search?keyword={q}",
+        f"Mercado Livre: https://lista.mercadolivre.com.br/{q}",
+        f"Amazon: https://www.amazon.com.br/s?k={q}",
+        f"AliExpress: https://pt.aliexpress.com/wholesale?SearchText={q}",
+        "",
+        "🎟️ Cupons oficiais:",
+        "Shopee: https://shopee.com.br/m/coupon-club",
+        "Mercado Livre: https://www.mercadolivre.com.br/cupons",
+        "Amazon: https://www.amazon.com.br/gp/goldbox",
+        "AliExpress: https://pt.aliexpress.com/p/coupon-center/index.html",
+        "",
+        "Quer vigiar um produto com preço-alvo? Manda: /alerta fone 99",
+        "Para buscar na hora: /buscar fone",
+    ]
+    return "\n".join(linhas)
+
+def auto_poster(tg):
+    """Thread que manda avisos automáticos de promoções/cupons 24h.
+    Primeiro aviso 5 minutos depois de ligar, depois 1x por hora, em rodízio."""
+    print("Avisos automáticos ligados: primeiro em 5 min, depois 1x por hora", flush=True)
+    time.sleep(300)
+    idx = 0
+    while True:
+        try:
+            inscritos = listar_inscritos()
+            if inscritos:
+                produto = PRODUTOS_AUTO[idx % len(PRODUTOS_AUTO)]
+                idx += 1
+                texto = texto_aviso_automatico(produto)
+                for user_id in inscritos:
+                    try:
+                        ok = tg.send(user_id, texto)
+                        print(f"Aviso automático enviado para {user_id}: ok={ok}", flush=True)
+                    except Exception as e:
+                        print(f"Erro ao enviar aviso automático para {user_id}: {e}", flush=True)
+            else:
+                print("Avisos automáticos: ninguém inscrito ainda, aguardando /start", flush=True)
+        except Exception as e:
+            print(f"Erro no auto_poster: {e}", flush=True)
+        time.sleep(3600)
 
 def salvar_alerta(user_id, produto, preco):
     con = sqlite3.connect(DB_PATH)
@@ -120,19 +205,23 @@ def texto_start():
         "/meusalertas — ver seus alertas\n"
         "/ofertas — como funciona a caça automática\n"
         "/ajuda — ajuda\n\n"
+        "✅ Você já está inscrito nos avisos automáticos: eu mando promoções "
+        "e cupons sozinho, 1x por hora, sem você precisar mandar comando.\n\n"
         "Dica: me mande também um preço assim: `fone 299 99` e eu digo "
         "se parece bug ou só promoção."
     )
 
-def responder(tg, chat_id, user_id, texto):
+def responder(tg, chat_id, user_id, texto, username=None):
     texto = texto.strip()
     if not texto:
         return
     partes = texto.split()
-    cmd = partes[0].lower()
+    cmd = partes[0].lower().split("@")[0]
     args = partes[1:]
 
     if cmd in ("/start", "/ajuda", "/help"):
+        # Inscreve o chat (privado ou grupo) para receber avisos automáticos
+        salvar_inscrito(chat_id, username)
         tg.send(chat_id, texto_start())
         return
 
@@ -182,11 +271,11 @@ def responder(tg, chat_id, user_id, texto):
     if cmd == "/ofertas":
         tg.send(chat_id,
             "📡 *Como funciona a caça automática*\n\n"
-            "Nesta v1 eu já faço busca, análise de bug e alertas.\n\n"
-            "Para eu postar ofertas sozinho 24h, falta ligar as APIs oficiais "
-            "de afiliados (Shopee, Mercado Livre, Amazon e AliExpress). "
-            "É nelas que vem preço real, cupom e link com comissão.\n\n"
-            "Sem API oficial, o bot precisa de você mandando o link/preço.")
+            "✅ Já está ligada: eu mando promoções e cupons sozinho, 1x por hora, "
+            "para quem deu /start — incluindo este grupo, se você me adicionar nele "
+            "e mandar /start aqui.\n\n"
+            "Para preço real e link com comissão, o próximo passo é ligar as APIs "
+            "oficiais de afiliados (Shopee, Mercado Livre, Amazon e AliExpress).")
         return
 
     # Texto livre: tenta achar dois números no final
@@ -224,6 +313,7 @@ def main():
     except Exception as e:
         print(f"Aviso getMe: {e}", flush=True)
     tg.delete_webhook()
+    threading.Thread(target=auto_poster, args=(tg,), daemon=True).start()
 
     offset = None
     while True:
@@ -243,7 +333,7 @@ def main():
                 if chat_id and text:
                     print(f"Mensagem de {user.get('username')}: {text[:120]}", flush=True)
                     try:
-                        responder(tg, chat_id, user.get("id"), text)
+                        responder(tg, chat_id, user.get("id"), text, username=user.get("username"))
                     except Exception as e:
                         print(f"Erro ao responder {user.get('username')}: {e}", flush=True)
         except Exception as e:
