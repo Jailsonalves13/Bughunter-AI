@@ -151,6 +151,10 @@ CUPONS = [
     ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 29,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 15:43) — confirmado hoje pelo Tecnoblog (atualizado 08/12) e Seletronic (válido até 28/12/2026)
     ("PEGAESSA30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PEGAESSA30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novos 08/12/2026 (busca rápida 15:47) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + Seletronic), resgate na página oficial de cupons do ML
+    ("DESCONTODOML22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`DESCONTODOML22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("SOECONOMIA25", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`SOECONOMIA25`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("APROVEITA22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`APROVEITA22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
