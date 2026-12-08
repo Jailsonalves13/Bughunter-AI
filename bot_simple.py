@@ -158,6 +158,9 @@ PRODUTOS = [
     ("whey-growth-100-900g", "🔥 Whey Protein Growth Supplements 100% Concentrado 900g Chocolate - R$ 146,00\n\nhttps://meli.la/2zAm8ze"),
     ("shaker-academia-600ml", "🔥 Coqueteleira / Shaker Academia BPA Free - 600ml - R$ 19,00\n\nhttps://meli.la/2ZfhCWB"),
     ("combo-a57-watch-ultra2", "🔥 A57 5G (128GB) Cinza + Watch Ultra2 47mm LTE Titânio Preto Samsung - R$ 3.009,00\n-Cupom: 300PAYDAY\n\nhttps://www.magazineluiza.com.br/a57-5g-128gb-cinza-watch-ultra2-47mm-lte-titanio-preto-samsung/p/kae21754gj/te/ga57/"),
+    # Novos 08/12/2026 (busca rápida 18:20) — 40%+ OFF, preços conferidos hoje em fontes públicas: Echo Dot R$ 389, de R$ 649 (Tekimobile 18:12, JornalBits 16:51, AdoroCinema 16:30); power bank i2go R$ 89,91 no Pix, de R$ 199,90, -55% (Aplicativos Android, conferido 18:17); links dp/ limpos, sem tag de afiliado
+    ("echo-dot-5-azul-radar", "🔥 Echo Dot 5ª geração com Alexa Azul Radar - R$ 389,00\n\nhttps://www.amazon.com.br/dp/B09B8QFYZ2"),
+    ("powerbank-i2go-pro-10000", "🔥 Power Bank i2GO Pro 10000mAh 20W USB-C - R$ 89,91\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B094YV31R9"),
 ]
 
 
@@ -234,6 +237,10 @@ CUPONS = [
     ("OFERTANACOMPRA", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTANACOMPRA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 17:07) — cupom novo no Nerd Ofertas (19:49 UTC); confirmado hoje por 4 contas independentes no Bluesky (promosincriveis, ofertasclt, chinacuponsbr, tomniemand)
     ("CLASSICO50", "Cupom Shopee em Selecionados\n\n🏷️ R$ 50,00 OFF em R$ 249,00\n🏷️ Cupom: CLASSICO50\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
+    # Novos 08/12/2026 (busca rápida 18:20) — confirmados hoje por 2 fontes públicas cada: SUPER15NATAL (Tecnoblog atualizado 17:44 + Bluesky tonhaopromo); SEUNATAL (Nerd Ofertas 12:00 + Bluesky baixoupreco/promosnafaixa, 40% OFF só no APP); MEGADESCONTO (Nerd Ofertas 18:17 + Bluesky esquerdabrasileira, 18% OFF limite R$ 500)
+    ("SUPER15NATAL", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 199,00 (limite R$ 40 OFF)\n\nCupom para copiar:\n`SUPER15NATAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("SEUNATAL", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`SEUNATAL`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://meli.la/1ykx5ou"),
 ]
 
 
