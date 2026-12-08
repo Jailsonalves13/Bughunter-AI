@@ -57,6 +57,18 @@ CUPONS = [
     ("SHOPEE30-299", "🔥 Cupom Shopee\n\n🏷️ R$ 30 OFF em R$ 299\n\nCupom para copiar:\n`SHOPEE30-299`\n\nResgate aqui\nhttps://shopee.com.br/"),
     ("TDP3", "🔥 Cupom AliExpress\n\n🏷️ R$ 45 OFF em R$ 350\n\nCupom para copiar:\n`TDP3`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP1", "🔥 Cupom AliExpress\n\n🏷️ R$ 12 OFF em R$ 95\n\nCupom para copiar:\n`TDP1`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    # Novos 08/12/2026 (busca rápida 13:53) — códigos novos, nunca enviados pelo bot
+    ("5YMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 100 OFF em compras acima de R$ 999\n\nCupom para copiar:\n`5YMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("PRECOESPECIAL", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`PRECOESPECIAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("SUPERPROMO35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em produtos elegíveis, limite de R$ 500 OFF\n\nCupom para copiar:\n`SUPERPROMO35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("PEGAESSA30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF, limite de R$ 500 OFF\n\nCupom para copiar:\n`PEGAESSA30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199, limite de R$ 150 OFF\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199, limite de R$ 100 OFF\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119, limite de R$ 40 OFF\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("MELIXY", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 40 OFF em compras acima de R$ 199\n\nCupom para copiar:\n`MELIXY`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("NATALFELIZ", "🔥 Cupom Amazon\n\n🏷️ 40% OFF pelo APP\n\nCupom para copiar:\n`NATALFELIZ`\n\nResgate aqui\nhttps://www.amazon.com.br/cupons"),
+    ("TDP4", "🔥 Cupom AliExpress\n\n🏷️ R$ 95 OFF em R$ 750\n\nCupom para copiar:\n`TDP4`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("MORDIDA1000", "🔥 Cupom KaBuM!\n\n🏷️ R$ 1.000 OFF em Seleção Apple\n\nCupom para copiar:\n`MORDIDA1000`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
