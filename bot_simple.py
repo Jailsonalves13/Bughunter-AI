@@ -130,6 +130,8 @@ PRODUTOS = [
     ("robo-aspirador-kabum-k800", "🔥 Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, APP, Recarga Automática, Preto KSAR800PT - R$ 599,99\n-Cupom: LASTCHANCE (20% OFF)\n\nhttps://www.kabum.com.br/produto/1007404/robo-aspirador-e-passa-pano-kabum-smart-k800-mapeia-a-laser-5-modos-de-limpeza-5000pa-app-recarga-automatica-preto-ksar800pt"),
     ("kit-ventoinhas-acegeek-rw12", "🔥 Kit Ventoinhas Acegeek RW12 5x1, Rainbow, 5x120mm, Preto, AG-RW12-5X1-BK - R$ 62,90\n\nhttps://shopee.com.br/product/627750190/22299280606"),
     ("carregador-bateria-woosh", "🔥 Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh - R$ 36,53\n\nhttps://meli.la/2kvvTLm"),
+    # Novo 08/12/2026 (busca rápida 16:58) — 41% OFF, preço conferido hoje pelo Tekimobile às 16:52 (R$ 949,05 à vista no Pix / R$ 999 no cartão, vendido pela Amazon, em estoque; loja oficial Samsung R$ 1.599)
+    ("galaxy-buds-4", "🔥 Samsung Galaxy Buds 4 com ANC - R$ 949,05\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0GMKWQPH1"),
 ]
 
 
