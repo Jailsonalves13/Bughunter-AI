@@ -38,9 +38,6 @@ PRODUTOS = [
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato: (código, texto)
 CUPONS = [
-    ("MELIOFF35", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIOFF35`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
-    ("CUPOMPARAVOCE", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMPARAVOCE`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
-    ("MELIPROMOJA", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
     ("CASANATAL40", "🔥Cupom Amazon em Selecionados\n\n🏷️ 40% OFF em Casa e Natal\n\nCupom para copiar:\n`CASANATAL40`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
     ("ACELERA45", "🔥Cupom Amazon em Selecionados\n\n🏷️ 45% OFF em Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
     ("SHOPEE30-299", "🔥Cupom Shopee em Selecionados\n\n🏷️ R$ 30 OFF em compras acima de R$ 299\n\n🔗 Resgatar: https://shopee.com.br/"),
