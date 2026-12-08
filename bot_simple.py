@@ -57,9 +57,12 @@ CUPONS = [
     ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\n🏷️ R$ 15 OFF em R$ 89\n\nCupom para copiar:\n`DEZEMBROSH0AF`\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
     ("CASANATAL40", "🔥 Cupom Amazon\n\n🏷️ 40% OFF Casa/Natal\n\nCupom para copiar:\n`CASANATAL40`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("ACELERA45", "🔥 Cupom Amazon\n\n🏷️ 45% OFF Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("NATALFELIZ", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`NATALFELIZ`\n\nResgate aqui\nhttps://link.amazon/B0g038xl8"),
     ("SHOPEE30-299", "🔥 Cupom Shopee\n\n🏷️ R$ 30 OFF em R$ 299\n\nCupom para copiar:\n`SHOPEE30-299`\n\nResgate aqui\nhttps://shopee.com.br/"),
     ("TDP3", "🔥 Cupom AliExpress\n\n🏷️ R$ 45 OFF em R$ 350\n\nCupom para copiar:\n`TDP3`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP1", "🔥 Cupom AliExpress\n\n🏷️ R$ 12 OFF em R$ 95\n\nCupom para copiar:\n`TDP1`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    # Novo 08/12/2026 (busca rápida 15:10) — confirmado hoje por 2 canais independentes, com link de resgate
+    ("5YMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 100 OFF em R$ 999\n\nCupom para copiar:\n`5YMELI`\n\nResgate aqui\nhttps://meli.la/2dVyj6X"),
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
