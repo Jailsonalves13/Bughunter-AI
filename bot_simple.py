@@ -22,7 +22,7 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Formato cupom: 🔥 Cupom Loja em Selecionados + 🏷️ % OFF + código + 🔗 Lista
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
-OFERTAS_MODELO = [
+PRODUTOS = [
     "🔥Mop Spray Rodo Mágico com Reservatório - R$ 39,90\n\nDe R$ 95,00 por R$ 39,90 - 58% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mop%20spray%20rodo%20magico",
     "🔥Lixeira Suspensa 9 Litros com Tampa - R$ 30,99\n\nDe R$ 91,15 por R$ 30,99 - 66% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=lixeira%20suspensa%209%20litros",
     "🔥Mini Chapinha Prancha de Cabelo Portátil - R$ 13,99\n\nDe R$ 53,81 por R$ 13,99 - 74% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mini%20chapinha%20prancha%20cabelo",
@@ -31,15 +31,24 @@ OFERTAS_MODELO = [
     "🔥Escorredor de Louça 19 Pratos 2 Andares - R$ 59,94\n\nDe R$ 108,98 por R$ 59,94 - 45% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=escorredor%20louca%2019%20pratos",
     "🔥Caixinha de Som Bluetooth Portátil Speaker - R$ 32,96\n\nDe R$ 55,86 por R$ 32,96 - 41% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=caixinha%20som%20bluetooth%20portatil",
     "🔥NIVEA Hidratante Labial Amora Shine 4,8g - R$ 16,99\n\nDe R$ 27,85 por R$ 16,99 - 39% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=nivea%20hidratante%20labial%20amora",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIOFF35`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMPARAVOCE`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Cupom Amazon em Selecionados\n\n🏷️ 40% OFF em Casa e Natal\n\nCupom para copiar:\n`CASANATAL40`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox",
-    "🔥Cupom Amazon em Selecionados\n\n🏷️ 45% OFF em Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox",
-    "🔥Cupom Shopee em Selecionados\n\n🏷️ R$ 30 OFF em compras acima de R$ 299\n\n🔗 Resgatar: https://shopee.com.br/",
-    "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 45 OFF em compras acima de R$ 350\n\nCupom para copiar:\n`TDP3`\n\n🔗 Lista: https://pt.aliexpress.com/",
-    "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 12 OFF em compras acima de R$ 95\n\nCupom para copiar:\n`TDP1`\n\n🔗 Lista: https://pt.aliexpress.com/",
 ]
+
+# CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
+# Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
+# Formato: (código, texto)
+CUPONS = [
+    ("MELIOFF35", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIOFF35`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
+    ("CUPOMPARAVOCE", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMPARAVOCE`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
+    ("MELIPROMOJA", "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF, Limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIPROMOJA`\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons"),
+    ("CASANATAL40", "🔥Cupom Amazon em Selecionados\n\n🏷️ 40% OFF em Casa e Natal\n\nCupom para copiar:\n`CASANATAL40`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
+    ("ACELERA45", "🔥Cupom Amazon em Selecionados\n\n🏷️ 45% OFF em Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
+    ("SHOPEE30-299", "🔥Cupom Shopee em Selecionados\n\n🏷️ R$ 30 OFF em compras acima de R$ 299\n\n🔗 Resgatar: https://shopee.com.br/"),
+    ("TDP3", "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 45 OFF em compras acima de R$ 350\n\nCupom para copiar:\n`TDP3`\n\n🔗 Lista: https://pt.aliexpress.com/"),
+    ("TDP1", "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 12 OFF em compras acima de R$ 95\n\nCupom para copiar:\n`TDP1`\n\n🔗 Lista: https://pt.aliexpress.com/"),
+]
+
+# Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
+OFERTAS_MODELO = PRODUTOS + [texto for _, texto in CUPONS]
 
 LOJAS = {
     "Shopee": "https://shopee.com.br/search?keyword={q}",
@@ -61,6 +70,12 @@ def init_db():
         """CREATE TABLE IF NOT EXISTS inscritos (
             user_id INTEGER PRIMARY KEY,
             username TEXT, criado_em TEXT
+        )"""
+    )
+    cur.execute(
+        """CREATE TABLE IF NOT EXISTS cupons_enviados (
+            codigo TEXT PRIMARY KEY,
+            enviado_em TEXT
         )"""
     )
     con.commit()
@@ -86,8 +101,32 @@ def listar_inscritos():
     con.close()
     return rows
 
+def cupom_ja_enviado(codigo):
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("SELECT 1 FROM cupons_enviados WHERE codigo = ?", (codigo,))
+    ja = cur.fetchone() is not None
+    con.close()
+    return ja
+
+def marcar_cupom_enviado(codigo):
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("INSERT OR REPLACE INTO cupons_enviados (codigo, enviado_em) VALUES (?, ?)", (codigo, datetime.now().isoformat()))
+    con.commit()
+    con.close()
+
+def proximo_aviso(idx_produto):
+    """Retorna (texto, novo_idx_produto, codigo_cupom_ou_None).
+    Cupom: só o próximo ainda não enviado, uma vez só. Depois, só produtos."""
+    for codigo, texto in CUPONS:
+        if not cupom_ja_enviado(codigo):
+            return texto, idx_produto, codigo
+    texto = PRODUTOS[idx_produto % len(PRODUTOS)]
+    return texto, idx_produto + 1, None
+
 def texto_aviso_automatico(idx):
-    return OFERTAS_MODELO[idx % len(OFERTAS_MODELO)]
+    return PRODUTOS[idx % len(PRODUTOS)]
 
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
@@ -99,8 +138,10 @@ def auto_poster(tg):
         try:
             inscritos = listar_inscritos()
             if inscritos:
-                texto = texto_aviso_automatico(idx)
-                idx += 1
+                texto, idx, codigo_cupom = proximo_aviso(idx)
+                if codigo_cupom:
+                    marcar_cupom_enviado(codigo_cupom)
+                    print(f"Cupom enviado uma vez só: {codigo_cupom} - não vai repetir", flush=True)
                 for user_id in inscritos:
                     try:
                         ok = tg.send(user_id, texto)
