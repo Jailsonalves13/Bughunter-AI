@@ -23,12 +23,10 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Links curtos meli.la / link.amazon são links de afiliado do canal de origem —
 # para ter os nossos, falta criar conta de afiliado. Por enquanto uso o link da loja.
 OFERTAS_MODELO = [
-    "🔥Controle Sem Fio Sony DualSense para PlayStation - R$ 269\n\n-Cupom: MELIIY\n\nhttps://lista.mercadolivre.com.br/controle-dualsense-ps5",
-    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF em R$ 199, Limite de R$ 200 OFF: OFERTAS\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Barbeador Philips Oneblade Verde Limão Qp1424 - R$ 92\n\n1. https://lista.mercadolivre.com.br/barbeador-philips-oneblade-qp1424\n2. https://www.amazon.com.br/s?k=barbeador+philips+oneblade+qp1424",
-    "🔥Cupons Amazon em Selecionados\n\n🏷️ 15% OFF em R$ 200, Limite de R$ 60 OFF: MELIIS\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
-    "🔥Fone Bluetooth - R$ 99\n\nhttps://shopee.com.br/search?keyword=fone+bluetooth\nhttps://www.amazon.com.br/s?k=fone+bluetooth",
-    "🔥Cupom Shopee em Selecionados\n\n🏷️ Cupons na Shopee, confira na central de cupons\n\n🔗 Lista: https://shopee.com.br/m/coupon-club",
+    "🔥Controle Sem Fio Sony DualSense para PlayStation - R$ 269\n\n-Cupom: MELIIY\n\nhttps://meli.la/2wicg7p",
+    "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF em R$ 199, Limite de R$ 200 OFF: OFERTAS\n\n🔗 Lista: https://meli.la/1coXwJj",
+    "🔥Barbeador Philips Oneblade Verde Limão Qp1424 - R$ 92\n\n1. https://meli.la/1LTx2ue\n2. https://link.amazon/B09GPzpJM",
+    "🔥Cupons Amazon em Selecionados\n\n🏷️ 15% OFF em R$ 200, Limite de R$ 60 OFF: MELIIS\n\n🔗 Lista: https://meli.la/1yS8YQJ",
 ]
 
 LOJAS = {
