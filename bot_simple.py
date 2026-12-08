@@ -59,7 +59,15 @@ PRODUTOS = [
     ("chinelo-havaianas", "🔥 Chinelo Havaianas Brasil Bandeira Original - R$ 39,00\n\nhttps://produto.mercadolivre.com.br/MLB-5300504104-chinelo-havaianas-brasil-bandeira-bandeirinha-original-cores-_JM"),
     ("patinete-honeywhale", "🔥 Patinete Elétrico Honeywhale M1 Lite 500W - R$ 1.007,00\n\nhttps://www.mercadolivre.com.br/honeywhale-m1-lite-patinete-eletrico-adulto-500w-25kmh-16km-120kg-scooter-eletrica-velocidade-juvenil-dobravel-autonomia-de-aplicativo-bluetooth-carge-pneus-solidos-de-85-polegadas-preto-vermelho/p/MLB56689122"),
     ("piscina-inflavel-mor", "🔥 Piscina Inflável Fun Redonda 1400L com Kit Reparo Mor - R$ 125,28\n\nhttps://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645"),
-    ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM"),]
+    ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM"),
+    # Novos 08/12/2026 (busca rápida 15:18) — 40%+ OFF, preços conferidos hoje no Honest Price / Bluesky
+    ("escorredor-louca-19-pratos", "🔥 Escorredor De Louça 19 Pratos 2 Andares com Porta Copos Talheres e Bandeja - R$ 59,94\n\nhttps://s.shopee.com.br/1155bKqf1c"),
+    ("gloss-lip-bunny-fran", "🚨 BUG DE PREÇO 🔥 Gloss Lip Bunny Triple Fran By Franciny - R$ 16,00\n\nhttps://meli.la/1MQgqLT"),
+    ("fone-dapon-h02d", "🔥 Fone de Ouvido Bluetooth Dapon H02D - R$ 75,00\n\nhttps://meli.la/2LVm5YR"),
+    ("whey-core-70", "🔥 Whey Core 70% Proteína Concentrada Chocolate 900g - 30 Doses - R$ 72,00\n\nhttps://meli.la/18sfkn1"),
+    ("tormented-souls-2-ps5", "🔥 Tormented Souls 2 PS5 Mídia Física - R$ 189,97\n\nhttps://meli.la/2H3U3q9"),
+    ("pre-treino-evolution", "🔥 Pré-treino Evolution 300G Termogênico Melancia - Soldiers Nutrition - R$ 44,90\n\nhttps://meli.la/2tFXTXS"),
+    ("calca-legging-leg-zero", "🔥 Calça Legging Leg Zero Transparência Cintura Alta Academia - R$ 19,00\n\nhttps://meli.la/1et18w2"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -81,6 +89,8 @@ CUPONS = [
     ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199 (limite R$ 150 OFF)\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://meli.la/2Dzc3RN"),
     ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119 (limite R$ 40 OFF)\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://meli.la/1ks7xPY"),
     ("BUMELI", "🔥 Cupom Mercado Livre em Esportes\n\n🏷️ 10% OFF acima de R$ 999 (limite R$ 150 OFF)\n\nCupom para copiar:\n`BUMELI`\n\nResgate aqui\nhttps://meli.la/151oSEQ"),
+    # Novo 08/12/2026 (busca rápida 15:18) — confirmado hoje por 3 fontes públicas, com link de resgate
+    ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199 (limite R$ 100 OFF)\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://meli.la/1TR7yTR"),
 ]
 
 
