@@ -14,7 +14,7 @@ import urllib.parse
 import urllib.request
 from datetime import datetime
 
-DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
+DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path.dirname(__file__), "alertas.db")
 
 # Avisos automáticos no formato Wolf Ofertas / juao-cupons / Nerd Ofertas, que o usuário mandou COMO MODELO.
 # Os produtos/cupons dos prints NÃO são para postar — são só o formato.
@@ -23,14 +23,14 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 PRODUTOS = [
-    "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 95,00 por R$ 39,90 - 58% OFF\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx",
-    "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 91,15 por R$ 30,99 - 66% OFF\n\n🛒 https://s.shopee.com.br/2LaTmhTI4B",
-    "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 53,81 por R$ 13,99 - 74% OFF\n\n🛒 https://s.shopee.com.br/LpOo4yTSa",
-    "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 199,67 por R$ 59,90 - 70% OFF\n\n🛒 https://s.shopee.com.br/4qHo61F8o2",
-    "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 160,15 por R$ 108,90 - 32% OFF\n\n🛒 https://s.shopee.com.br/LpPYgF3zP",
-    "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 108,98 por R$ 59,94 - 45% OFF\n\n🛒 https://s.shopee.com.br/1155bKqf1c",
-    "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 55,86 por R$ 32,96 - 41% OFF\n\n🛒 https://s.shopee.com.br/BVyimLiLL",
-    "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 27,85 por R$ 16,99 - 39% OFF\n\n🛒 https://s.shopee.com.br/2qWjsDhZuZ",
+    ("mop-spray", "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 95,00 por R$ 39,90 - 58% OFF\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx"),
+    ("lixeira-suspensa", "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 91,15 por R$ 30,99 - 66% OFF\n\n🛒 https://s.shopee.com.br/2LaTmhTI4B"),
+    ("mini-chapinha", "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 53,81 por R$ 13,99 - 74% OFF\n\n🛒 https://s.shopee.com.br/LpOo4yTSa"),
+    ("mochila-notebook", "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 199,67 por R$ 59,90 - 70% OFF\n\n🛒 https://s.shopee.com.br/4qHo61F8o2"),
+    ("liquidificador-philco", "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 160,15 por R$ 108,90 - 32% OFF\n\n🛒 https://s.shopee.com.br/LpPYgF3zP"),
+    ("escorredor-louca", "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 108,98 por R$ 59,94 - 45% OFF\n\n🛒 https://s.shopee.com.br/1155bKqf1c"),
+    ("caixinha-som", "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 55,86 por R$ 32,96 - 41% OFF\n\n🛒 https://s.shopee.com.br/BVyimLiLL"),
+    ("nivea-labial", "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 27,85 por R$ 16,99 - 39% OFF\n\n🛒 https://s.shopee.com.br/2qWjsDhZuZ"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -48,7 +48,7 @@ CUPONS = [
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
-OFERTAS_MODELO = PRODUTOS + [texto for _, texto in CUPONS]
+OFERTAS_MODELO = [texto for _, texto in PRODUTOS] + [texto for _, texto in CUPONS]
 
 LOJAS = {
     "Shopee": "https://shopee.com.br/search?keyword={q}",
@@ -75,6 +75,12 @@ def init_db():
     cur.execute(
         """CREATE TABLE IF NOT EXISTS cupons_enviados (
             codigo TEXT PRIMARY KEY,
+            enviado_em TEXT
+        )"""
+    )
+    cur.execute(
+        """CREATE TABLE IF NOT EXISTS produtos_enviados (
+            produto TEXT PRIMARY KEY,
             enviado_em TEXT
         )"""
     )
@@ -116,17 +122,34 @@ def marcar_cupom_enviado(codigo):
     con.commit()
     con.close()
 
+def produto_ja_enviado(pid):
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("SELECT 1 FROM produtos_enviados WHERE produto = ?", (pid,))
+    ja = cur.fetchone() is not None
+    con.close()
+    return ja
+
+def marcar_produto_enviado(pid):
+    con = sqlite3.connect(DB_PATH)
+    cur = con.cursor()
+    cur.execute("INSERT OR REPLACE INTO produtos_enviados (produto, enviado_em) VALUES (?, ?)", (pid, datetime.now().isoformat()))
+    con.commit()
+    con.close()
+
 def proximo_aviso(idx_produto):
-    """Retorna (texto, novo_idx_produto, codigo_cupom_ou_None).
-    Cupom: só o próximo ainda não enviado, uma vez só. Depois, só produtos."""
+    """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None) ou (None, idx, None, None) se tudo já foi enviado.
+    NADA repete: produto e cupom, uma vez só."""
     for codigo, texto in CUPONS:
         if not cupom_ja_enviado(codigo):
-            return texto, idx_produto, codigo
-    texto = PRODUTOS[idx_produto % len(PRODUTOS)]
-    return texto, idx_produto + 1, None
+            return texto, idx_produto, codigo, None
+    for pid, texto in PRODUTOS:
+        if not produto_ja_enviado(pid):
+            return texto, idx_produto, None, pid
+    return None, idx_produto, None, None
 
 def texto_aviso_automatico(idx):
-    return PRODUTOS[idx % len(PRODUTOS)]
+    return PRODUTOS[idx % len(PRODUTOS)][1]
 
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
@@ -138,10 +161,17 @@ def auto_poster(tg):
         try:
             inscritos = listar_inscritos()
             if inscritos:
-                texto, idx, codigo_cupom = proximo_aviso(idx)
+                texto, idx, codigo_cupom, pid_produto = proximo_aviso(idx)
+                if texto is None:
+                    print("Tudo já enviado uma vez só: aguardando novos produtos/cupons, sem repetir", flush=True)
+                    time.sleep(60)
+                    continue
                 if codigo_cupom:
                     marcar_cupom_enviado(codigo_cupom)
                     print(f"Cupom enviado uma vez só: {codigo_cupom} - não vai repetir", flush=True)
+                if pid_produto:
+                    marcar_produto_enviado(pid_produto)
+                    print(f"Produto enviado uma vez só: {pid_produto} - não vai repetir", flush=True)
                 for user_id in inscritos:
                     try:
                         ok = tg.send(user_id, texto)
