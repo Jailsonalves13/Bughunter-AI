@@ -23,26 +23,28 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato produto, curto: ➡️ Nome + ✅ R$ preço + 🛒 link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real.
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
+# Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
+# Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
-    ("laikou-sakura", "➡️ LAIKOU Sakura Skin Care Set 4pcs\n\n✅ R$ 33,99 😱😱\n\n🛒 https://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
-    ("kit-organizador-banheiro", "➡️ Kit Organizador Banheiro Pia Bandeja Porta Escova\n\n✅ R$ 39,90 😱😱\n\n🛒 https://s.shopee.com.br/qlfzqfxga"),
-    ("creme-tododia", "➡️ Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml\n\n✅ R$ 48,69 😱😱\n\n🛒 https://shopee.com.br/search?keyword=creme%20tododia%20ameixa%20baunilha"),
-    ("shampoo-vichy", "➡️ Shampoo Antiqueda Vichy Dercos Energy+ Refil 200g\n\n✅ R$ 52,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=shampoo+vichy+dercos+energy+refil"),
-    ("wd40", "➡️ WD-40 Fórmula Original Aerossol 300ml\n\n✅ R$ 35,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=wd-40+300ml"),
-    ("maquina-brastemp", "➡️ Máquina de Lavar Brastemp 14kg BWJ14A9 220v\n\n✅ R$ 1.691,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=maquina+lavar+brastemp+14kg+bwj14a9"),
-    ("ar-electrolux", "➡️ Ar-condicionado Split Electrolux MaxComfort 12.000 BTUs\n\n✅ R$ 1.898,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=ar+condicionado+electrolux+12000+btus"),
-    ("calca-legging", "➡️ Calça Legging Yoga Flare Wide Leg Treino\n\n✅ R$ 52,99 😱😱\n\n🛒 https://shopee.com.br/search?keyword=calca%20legging%20yoga%20flare"),
+    ("laikou-sakura", "🔥 LAIKOU Sakura Skin Care Set 4pcs - R$ 33,99\n\nhttps://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
+    ("kit-organizador-banheiro", "🔥 Kit Organizador Banheiro Pia Bandeja Porta Escova - R$ 39,90\n\nhttps://s.shopee.com.br/qlfzqfxga"),
+    ("creme-tododia", "🔥 Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml - R$ 48,69\n\nhttps://shopee.com.br/search?keyword=creme%20tododia%20ameixa%20baunilha"),
+    ("shampoo-vichy", "🔥 Shampoo Antiqueda Vichy Dercos Energy+ Refil 200g - R$ 52,00\n\nhttps://www.amazon.com.br/s?k=shampoo+vichy+dercos+energy+refil"),
+    ("wd40", "🔥 WD-40 Fórmula Original Aerossol 300ml - R$ 35,00\n\nhttps://www.amazon.com.br/s?k=wd-40+300ml"),
+    ("maquina-brastemp", "🔥 Máquina de Lavar Brastemp 14kg BWJ14A9 220v - R$ 1.691,00\n\nhttps://www.amazon.com.br/s?k=maquina+lavar+brastemp+14kg+bwj14a9"),
+    ("ar-electrolux", "🔥 Ar-condicionado Split Electrolux MaxComfort 12.000 BTUs - R$ 1.898,00\n\nhttps://www.amazon.com.br/s?k=ar+condicionado+electrolux+12000+btus"),
+    ("calca-legging", "🔥 Calça Legging Yoga Flare Wide Leg Treino - R$ 52,99\n\nhttps://shopee.com.br/search?keyword=calca%20legging%20yoga%20flare"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
-# Formato: (código, texto)
+# Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
-    ("CASANATAL40", "🔥Cupom Amazon em Selecionados\n\n🏷️ 40% OFF em Casa e Natal\n\nCupom para copiar:\n`CASANATAL40`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
-    ("ACELERA45", "🔥Cupom Amazon em Selecionados\n\n🏷️ 45% OFF em Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\n🔗 Lista: https://www.amazon.com.br/gp/goldbox"),
-    ("SHOPEE30-299", "🔥Cupom Shopee em Selecionados\n\n🏷️ R$ 30 OFF em compras acima de R$ 299\n\n🔗 Resgatar: https://shopee.com.br/"),
-    ("TDP3", "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 45 OFF em compras acima de R$ 350\n\nCupom para copiar:\n`TDP3`\n\n🔗 Lista: https://pt.aliexpress.com/"),
-    ("TDP1", "🔥Cupom AliExpress em Selecionados\n\n🏷️ R$ 12 OFF em compras acima de R$ 95\n\nCupom para copiar:\n`TDP1`\n\n🔗 Lista: https://pt.aliexpress.com/"),
+    ("CASANATAL40", "🔥 Cupom Amazon\n\n40% OFF Casa/Natal: CASANATAL40\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("ACELERA45", "🔥 Cupom Amazon\n\n45% OFF Presenteáveis de Natal: ACELERA45\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    ("SHOPEE30-299", "🔥 Cupom Shopee\n\nR$ 30 OFF em R$ 299: SHOPEE30-299\n\nResgate aqui\nhttps://shopee.com.br/"),
+    ("TDP3", "🔥 Cupom AliExpress\n\nR$ 45 OFF em R$ 350: TDP3\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP1", "🔥 Cupom AliExpress\n\nR$ 12 OFF em R$ 95: TDP1\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
