@@ -348,11 +348,12 @@ def loja_do_cupom(texto):
 
 def proximo_aviso(idx_produto):
     """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None) ou (None, idx, None, None) se tudo já foi enviado.
-    NADA repete: produto e cupom, uma vez só."""
-    for codigo, texto in CUPONS:
+    NADA repete: produto e cupom, uma vez só.
+    Ordem do MAIS NOVO para o mais antigo: o cupom/produto novo sai na velocidade da luz, sem esperar a fila. NÃO mudar esta ordem."""
+    for codigo, texto in reversed(CUPONS):
         if not cupom_ja_enviado(codigo):
             return texto, idx_produto, codigo, None
-    for pid, texto in PRODUTOS:
+    for pid, texto in reversed(PRODUTOS):
         if not produto_ja_enviado(pid):
             return texto, idx_produto, None, pid
     return None, idx_produto, None, None
