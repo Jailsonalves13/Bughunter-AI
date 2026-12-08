@@ -196,6 +196,10 @@ CUPONS = [
     ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://meli.la/1KaDzpQ"),
     # Novo 08/12/2026 (busca rápida 16:41) — cupom novo no Nerd Ofertas (16:03); 20% OFF confirmado AO VIVO na página KaBuM do robô K800 às 16:35 (válido 08/12–11/12, 100 unidades); R$ 749,99 × 0,8 = R$ 599,99 confere com o anunciado
     ("LASTCHANCE", "🔥 Cupom KaBuM!\n\n🏷️ 20% OFF em selecionados\n\nCupom para copiar:\n`LASTCHANCE`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
+    # Novos 08/12/2026 (busca rápida 16:54) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + Bluesky iPhoneDicas hoje), resgate na página oficial de cupons do ML
+    ("MAISOFERTAS20", "🔥 Cupom Mercado Livre\n\n🏷️ 20% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`MAISOFERTAS20`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("ECONOMIACOMMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`ECONOMIACOMMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFERTANACOMPRA", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTANACOMPRA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
