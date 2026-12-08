@@ -40,6 +40,8 @@ PRODUTOS = [
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
+    ("DEZESPORTE15OFF", "🔥 Cupom Shopee Esportes e Lazer\n\nR$ 15 OFF em R$ 89 em Vendedores nacionais: DEZESPORTE15OFF\n\nResgate aqui\nhttps://s.shopee.com.br/70AlZWfj1A"),
+    ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\nR$ 15 OFF em R$ 89: DEZEMBROSH0AF\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
     ("CASANATAL40", "🔥 Cupom Amazon\n\n40% OFF Casa/Natal: CASANATAL40\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("ACELERA45", "🔥 Cupom Amazon\n\n45% OFF Presenteáveis de Natal: ACELERA45\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("SHOPEE30-299", "🔥 Cupom Shopee\n\nR$ 30 OFF em R$ 299: SHOPEE30-299\n\nResgate aqui\nhttps://shopee.com.br/"),
