@@ -217,6 +217,8 @@ PRODUTOS = [
     ("porta-temperos-4-prateleiras", "🔥 Porta Temperos Preto 4 Prateleiras Estante Organizadora para Cozinha - R$ 69,99\n\nhttps://www.mercadolivre.com.br/porta-temperos-preto-4-prateleiras-estante-organizadora-para-cozinha/p/MLB78938712?matt_tool=62475151&matt_word=alvesjailson56"),
     ("gloss-lip-bunny-triple-fran", "🚨 BUG DE PREÇO 🔥 Gloss Lip Bunny Triple Fran By Franciny - R$ 22,99\n\nhttps://www.mercadolivre.com.br/gloss-lip-bunny-triple-fran-by-franciny/p/MLB76415362?matt_tool=62475151&matt_word=alvesjailson56", "https://honestprice.com.br/img/ofertas/1796764725264-xd9d.webp"),
     ("jogo-panelas-vitrex-ecoglid", "🔥 Jogo de Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças Preto Granito - R$ 248,31\n-à vista no Pix\n\nhttps://www.mercadolivre.com.br/jogo-de-panelas-cermico-triplo-inducao-vitrex-ecoglid-5-pecas-cor-preto-granito/p/MLB66891534?matt_tool=62475151&matt_word=alvesjailson56", "https://honestprice.com.br/img/ofertas/1796762764032-yuig.webp"),
+    # Novo 08/12/2026 (busca rápida 20:27) — 49% OFF (de R$ 399,90 na Leroy Merlin); preço R$ 203,66 confirmado hoje por 2 fontes públicas independentes (Nerd Ofertas post 159048 às 19:27 + Promobit Bluesky R$ 203,00). Amazon bloqueou a verificação ao vivo (bot wall, 20:24–20:27); sem foto capturada — sai com texto + prévia do link, conforme a regra.
+    ("lixadeira-menegotti-mlp710", "🔥 Lixadeira de Parede Menegotti MLP710 LED 710W 220V - R$ 203,66\n\nhttps://link.amazon/B0ePzF9Bn"),
 ]
 
 
