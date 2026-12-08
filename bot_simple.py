@@ -107,7 +107,9 @@ PRODUTOS = [
     ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://meli.la/1xirSrN"),
     ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://meli.la/1Hxgccv"),
     # Novos 08/12/2026 (busca rápida 15:43) — 40%+ OFF, preço conferido hoje no ComprarHD (-59,3% na Amazon BR)
-    ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),]
+    ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),
+    # Novos 08/12/2026 (busca rápida 16:04) — BUG DE PREÇO verificado AO VIVO no navegador às 16:05 (R$ 97,72, 72% OFF, "Antes: R$ 349", sem cupom), confirmado por 3 contas independentes no Bluesky hoje
+    ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://meli.la/1aJf8cb"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -159,6 +161,9 @@ CUPONS = [
     ("ECONOMIZEI22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`ECONOMIZEI22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("MELIVIP18", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`MELIVIP18`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("CUPOMRELAMPAGO", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`CUPOMRELAMPAGO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novos 08/12/2026 (busca rápida 16:04) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + TudoCelular/Bluesky), resgate na página oficial de cupons do ML
+    ("SAMSUNG10OFF", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF em R$ 900,00 (limite R$ 200 OFF)\n\nCupom para copiar:\n`SAMSUNG10OFF`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("15OFFWATCH", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 1.000,00 (limite R$ 210 OFF)\n\nCupom para copiar:\n`15OFFWATCH`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
