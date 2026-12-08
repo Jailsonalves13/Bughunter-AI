@@ -71,7 +71,6 @@ PRODUTOS = [
     ("piscina-inflavel-mor", "🔥 Piscina Inflável Fun Redonda 1400L com Kit Reparo Mor - R$ 125,28\n\nhttps://www.mercadolivre.com.br/piscina-inflavel-fun-redonda-1400l-com-kit-reparo-mor/p/MLB10923645"),
     ("kit-cuecas-boxer", "🔥 Kit com 5 Cuecas Boxer Masculina Microfibra - R$ 39,99\n\nhttps://produto.mercadolivre.com.br/MLB-2758900183-kit-com-5-cuecas-boxer-masculina-microfibra-original-_JM"),
     # Novos 08/12/2026 (busca rápida 15:18) — 40%+ OFF, preços conferidos hoje no Honest Price / Bluesky
-    ("escorredor-louca-19-pratos", "🔥 Escorredor De Louça 19 Pratos 2 Andares com Porta Copos Talheres e Bandeja - R$ 59,94\n\nhttps://s.shopee.com.br/1155bKqf1c"),
     ("gloss-lip-bunny-fran", "🚨 BUG DE PREÇO 🔥 Gloss Lip Bunny Triple Fran By Franciny - R$ 16,00\n\nhttps://meli.la/1MQgqLT"),
     ("fone-dapon-h02d", "🔥 Fone de Ouvido Bluetooth Dapon H02D - R$ 75,00\n\nhttps://meli.la/2LVm5YR"),
     ("whey-core-70", "🔥 Whey Core 70% Proteína Concentrada Chocolate 900g - 30 Doses - R$ 72,00\n\nhttps://meli.la/18sfkn1"),
