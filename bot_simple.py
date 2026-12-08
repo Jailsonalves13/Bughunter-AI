@@ -184,6 +184,8 @@ PRODUTOS = [
     ("iphone-air-1tb-azul-ceu", "🔥 iPhone Air 1TB Azul-céu (somente eSIM) - R$ 6.839,10\n-à vista no Pix\n\nhttps://www.mercadolivre.com.br/iphone-air-1tb-azul-ceu-somente-esim-distribuidor-autorizado/p/MLB1054107089?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novo 08/12/2026 (busca rápida 19:23) — 60% OFF, menor preço histórico; de R$ 249,50 por R$ 99,80, confirmado hoje pelo Adrenaline (artigo 07:47) e gameplayscassi; válido até 17/12. Link direto Steam.
     ("red-dead-redemption-steam", "🔥 Red Dead Redemption (PC, Steam) - R$ 99,80\n\nhttps://store.steampowered.com/app/2668510/Red_Dead_Redemption/"),
+    # Novo 08/12/2026 (busca rápida 19:29) — 54% OFF; preço R$ 110,00 confirmado AO VIVO no cartão do ML às 19:31 (Antes R$ 239,90, frete grátis, +500 vendidos); Honest Price dizia de R$ 182, mas o "Antes" ao vivo é R$ 239,90 — desconto real maior. Link direto ML + etiqueta do Jailson
+    ("zoetis-apoquel-36mg-20cp", "🔥 Zoetis Apoquel Anti Coceira Dermatológico Cachorro 20 Comprimidos 3,6mg - R$ 110,00\n\nhttps://www.mercadolivre.com.br/zoetis-apoquel-anti-coceira-dermatologico-cachorro-20-comprimidos-36mg/p/MLB37253548?matt_tool=62475151&matt_word=alvesjailson56"),
 ]
 
 
@@ -266,6 +268,10 @@ CUPONS = [
     ("melixy-1212", "Cupom Mercado Livre 12.12\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n🏷️ Cupom: MELIXY\n\nResgate agora para usar à meia-noite.\nDisponível no app, na seção \"Cupons do 12.12\".\n\nResgate no app:\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé\n3️⃣ Depois \"Cupons do 12.12\"\n4️⃣ Resgate o cupom"),
     # Novo 08/12/2026 (busca rápida 19:11) — confirmado hoje: Honest Price lista VIDASAUDAVEL (10% OFF acima de R$ 129) e a oferta do Whey Growth 750g com ele foi conferida hoje (R$ 152, de R$ 279); vários posts no Bluesky hoje/ontem usando o código
     ("VIDASAUDAVEL", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 129,00\n\nCupom para copiar:\n`VIDASAUDAVEL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 08/12/2026 (busca rápida 19:29) — confirmado hoje por várias fontes públicas: promosincriveis 07/12 (8% OFF acima de R$ 129, limite R$ 30) + posts de hoje usando o código (farejanuno, technoprecinho, bigofertasdanet, nerdsmix, promosbysuh); usado na oferta Vitrex conferida hoje no Honest Price
+    ("CANTONOVO", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 129,00 (limite R$ 30,00 OFF)\n\nCupom para copiar:\n`CANTONOVO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 08/12/2026 (busca rápida 19:29) — cupom novo no Nerd Ofertas hoje às 19:18 (50% OFF em selecionados vendidos e entregues pela Amazon, lista link.amazon/B09tjLPaw); confirmado por posts de 07/12 (promosnafaixa, omelhornasuacasa) usando o mesmo código nos mesmos produtos (Vonder R$ 51,05, vonixx REVOX R$ 17,16) — hoje o Vonder aparece a R$ 47,44, preço atualizado com o cupom
+    ("APROVEITA50", "🔥 Cupom Amazon\n\n🏷️ 50% OFF em itens selecionados vendidos e entregues pela Amazon\n\nCupom para copiar:\n`APROVEITA50`\n\nResgate aqui\nhttps://link.amazon/B09tjLPaw"),
 ]
 
 
