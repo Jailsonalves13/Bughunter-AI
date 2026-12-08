@@ -400,16 +400,19 @@ def loja_do_cupom(texto):
     return None
 
 def proximo_aviso(idx_produto):
-    """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None) ou (None, idx, None, None) se tudo já foi enviado.
+    """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None, foto_produto_ou_None) ou (None, idx, None, None, None) se tudo já foi enviado.
     NADA repete: produto e cupom, uma vez só.
-    Ordem do MAIS NOVO para o mais antigo: o cupom/produto novo sai na velocidade da luz, sem esperar a fila. NÃO mudar esta ordem."""
+    Ordem do MAIS NOVO para o mais antigo: o cupom/produto novo sai na velocidade da luz, sem esperar a fila. NÃO mudar esta ordem.
+    FOTO DO PRODUTO: o produto pode ter um 3º elemento com a URL da foto (og:image da página, capturada quando o produto foi adicionado). O bot NÃO busca a foto na hora de enviar: a página do ML barra o servidor com captcha/login e a API pública dá 403 — por isso a foto tem que vir gravada no item."""
     for codigo, texto in reversed(CUPONS):
         if not cupom_ja_enviado(codigo):
-            return texto, idx_produto, codigo, None
-    for pid, texto in reversed(PRODUTOS):
+            return texto, idx_produto, codigo, None, None
+    for item in reversed(PRODUTOS):
+        pid, texto = item[0], item[1]
+        foto = item[2] if len(item) > 2 else None
         if not produto_ja_enviado(pid):
-            return texto, idx_produto, None, pid
-    return None, idx_produto, None, None
+            return texto, idx_produto, None, pid, foto
+    return None, idx_produto, None, None, None
 
 def texto_aviso_automatico(idx):
     return PRODUTOS[idx % len(PRODUTOS)][1]
@@ -425,7 +428,7 @@ def auto_poster(tg):
         try:
             inscritos = listar_inscritos()
             if inscritos:
-                texto, idx, codigo_cupom, pid_produto = proximo_aviso(idx)
+                texto, idx, codigo_cupom, pid_produto, foto_produto = proximo_aviso(idx)
                 if texto is None:
                     print("Tudo já enviado uma vez só: aguardando novos produtos/cupons, sem repetir", flush=True)
                     time.sleep(10)
@@ -442,6 +445,13 @@ def auto_poster(tg):
                         if loja:
                             try:
                                 ok = tg.send_photo(user_id, FOTOS_LOJA[loja], texto)
+                            except Exception:
+                                ok = tg.send(user_id, texto)
+                        elif foto_produto:
+                            # Foto do produto junto com o aviso, como o Nerd Ofertas faz.
+                            # Se a foto falhar, cai para o texto com a prévia do link.
+                            try:
+                                ok = tg.send_photo(user_id, foto_produto, texto)
                             except Exception:
                                 ok = tg.send(user_id, texto)
                         else:
