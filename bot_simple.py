@@ -48,7 +48,6 @@ PRODUTOS = [
     ("detergente-percarbonato-1kg", "🔥 Detergente em Pó Lava Louça c/ Percarbonato 1kg - R$ 18,00\n\nhttps://s.shopee.com.br/7AfixwWXRt"),
     ("octopath-traveler-2-switch2", "🔥 Octopath Traveler II Nintendo Switch 2 - R$ 149,00\n-Somente no APP (assinante Prime)\n\nhttps://link.amazon/B08ecQn8u"),
     # Novos 08/12/2026 (busca rápida 15:14) — 40%+ OFF, verificados em posts de hoje
-    ("caixinha-som-al006", "🔥 Caixinha Caixa De Som Bluetooth Portátil Speaker MP3 AL-006 - R$ 32,96\n\nhttps://s.shopee.com.br/BVyimLiLL"),
     ("casa-barbie-sonhos", "🔥 Casa dos Sonhos da Barbie - R$ 829,00\n\nhttps://link.amazon/B0ecNl7WF"),
 
     ("protetor-solar-fps70", "🔥 Protetor Solar Facial FPS 70 Antissinais Toque Seco 50g - R$ 35,00\n\nhttps://shopee.com.br/Protetor-Solar-Facial-FPS-70-Antissinais-Clareia-a-pele-Toque-Seco-50g-i.1755668890.58271891685"),
