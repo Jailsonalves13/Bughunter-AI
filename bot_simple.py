@@ -24,14 +24,14 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real.
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 PRODUTOS = [
-    ("mop-spray", "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx"),
-    ("lixeira-suspensa", "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n\n🛒 https://s.shopee.com.br/2LaTmhTI4B"),
-    ("mini-chapinha", "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n\n🛒 https://s.shopee.com.br/LpOo4yTSa"),
-    ("mochila-notebook", "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n\n🛒 https://s.shopee.com.br/4qHo61F8o2"),
-    ("liquidificador-philco", "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n\n🛒 https://s.shopee.com.br/LpPYgF3zP"),
-    ("escorredor-louca", "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n\n🛒 https://s.shopee.com.br/1155bKqf1c"),
-    ("caixinha-som", "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n\n🛒 https://s.shopee.com.br/BVyimLiLL"),
-    ("nivea-labial", "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n\n🛒 https://s.shopee.com.br/2qWjsDhZuZ"),
+    ("laikou-sakura", "➡️ LAIKOU Sakura Skin Care Set 4pcs\n\n✅ R$ 33,99 😱😱\n\n🛒 https://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
+    ("kit-organizador-banheiro", "➡️ Kit Organizador Banheiro Pia Bandeja Porta Escova\n\n✅ R$ 39,90 😱😱\n\n🛒 https://s.shopee.com.br/qlfzqfxga"),
+    ("creme-tododia", "➡️ Creme para o Corpo Tododia Ameixa e Flor de Baunilha 400ml\n\n✅ R$ 48,69 😱😱\n\n🛒 https://shopee.com.br/search?keyword=creme%20tododia%20ameixa%20baunilha"),
+    ("shampoo-vichy", "➡️ Shampoo Antiqueda Vichy Dercos Energy+ Refil 200g\n\n✅ R$ 52,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=shampoo+vichy+dercos+energy+refil"),
+    ("wd40", "➡️ WD-40 Fórmula Original Aerossol 300ml\n\n✅ R$ 35,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=wd-40+300ml"),
+    ("maquina-brastemp", "➡️ Máquina de Lavar Brastemp 14kg BWJ14A9 220v\n\n✅ R$ 1.691,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=maquina+lavar+brastemp+14kg+bwj14a9"),
+    ("ar-electrolux", "➡️ Ar-condicionado Split Electrolux MaxComfort 12.000 BTUs\n\n✅ R$ 1.898,00 😱😱\n\n🛒 https://www.amazon.com.br/s?k=ar+condicionado+electrolux+12000+btus"),
+    ("calca-legging", "➡️ Calça Legging Yoga Flare Wide Leg Treino\n\n✅ R$ 52,99 😱😱\n\n🛒 https://shopee.com.br/search?keyword=calca%20legging%20yoga%20flare"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
