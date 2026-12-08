@@ -27,6 +27,9 @@ OFERTAS_MODELO = [
     "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, Limite de R$ 500 OFF: CUPOMPARAVOCE\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
     "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40 OFF em compras acima de R$ 199: MELIXY\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
     "🔥Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 10 OFF em compras acima de R$ 99: OFERTA10\n\n🔗 Lista: https://www.mercadolivre.com.br/cupons",
+    "🔥Controle Sem Fio Sony DualSense para PlayStation 5 - R$ 271,32\n\nDe R$ 519,90 por R$ 271,32 - 47% OFF com cupom da loja e Pix\n\nhttps://lista.mercadolivre.com.br/controle-sony-dualsense-ps5",
+    "🔥Samsung Galaxy A57 + Galaxy Watch Ultra 2 - R$ 3.068 no Pix\n\nCupom da categoria: OFERTATECHCASA\n\nhttps://lista.mercadolivre.com.br/samsung-galaxy-a57",
+    "🔥Aparador Philips OneBlade QP1424/10 - R$ 99,74\n\nDe R$ 226,53 por R$ 99,74\n\nhttps://lista.mercadolivre.com.br/philips-oneblade-qp1424",
 ]
 
 LOJAS = {
@@ -188,7 +191,7 @@ def texto_start():
         "/ofertas — como funciona a caça automática\n"
         "/ajuda — ajuda\n\n"
         "✅ Você já está inscrito nos avisos automáticos: eu mando promoções "
-        "e cupons sozinho, 1x por hora, sem você precisar mandar comando.\n\n"
+        "e cupons sozinho, a cada 1 minuto, sem você precisar mandar comando.\n\n"
         "Dica: me mande também um preço assim: `fone 299 99` e eu digo "
         "se parece bug ou só promoção."
     )
@@ -253,7 +256,7 @@ def responder(tg, chat_id, user_id, texto, username=None):
     if cmd == "/ofertas":
         tg.send(chat_id,
             "📡 *Como funciona a caça automática*\n\n"
-            "✅ Já está ligada: eu mando promoções e cupons sozinho, 1x por hora, "
+            "✅ Já está ligada: eu mando promoções e cupons sozinho, a cada 1 minuto, "
             "para quem deu /start — incluindo este grupo, se você me adicionar nele "
             "e mandar /start aqui.\n\n"
             "Para preço real e link com comissão, o próximo passo é ligar as APIs "
