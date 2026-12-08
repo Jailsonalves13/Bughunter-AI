@@ -7,6 +7,7 @@ Mesmos comandos da v1: /start /buscar /cupons /alerta /meusalertas /ofertas
 """
 import json
 import os
+import re
 import sqlite3
 import threading
 import time
@@ -442,10 +443,21 @@ def links_busca(produto):
     q = urllib.parse.quote_plus(produto)
     return "\n".join(f"• {nome}: {url.format(q=q)}" for nome, url in LOJAS.items())
 
+def md_para_html(text):
+    """Converte o Markdown simples das mensagens para o HTML do Telegram.
+    MOTIVO: com parse_mode Markdown, o Telegram comia os _ dos links de afiliado
+    (matt_tool virava matttool, matt_word virava mattword) — o link quebrava, a
+    comissão se perdia e a foto do produto (prévia do link) não aparecia.
+    Escapa &, <, > e converte *negrito* em <b> e `código` em <code>. NÃO voltar
+    para Markdown: qualquer _ em link seria comido de novo."""
+    text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    text = re.sub(r"\*([^*]+)\*", r"<b>\1</b>", text)
+    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+    return text
+
 class Telegram:
     def __init__(self, token):
         self.base = f"https://api.telegram.org/bot{token}"
-
     def _post(self, method, payload):
         data = json.dumps(payload).encode()
         last_err = None
@@ -471,12 +483,12 @@ class Telegram:
         return self._post("getUpdates", payload)
 
     def send(self, chat_id, text):
-        result = self._post("sendMessage", {"chat_id": chat_id, "text": text, "parse_mode": "Markdown"})
+        result = self._post("sendMessage", {"chat_id": chat_id, "text": md_para_html(text), "parse_mode": "HTML"})
         print(f"Resposta enviada para {chat_id}: ok={result.get('ok')}", flush=True)
         return result
 
     def send_photo(self, chat_id, photo_url, caption):
-        result = self._post("sendPhoto", {"chat_id": chat_id, "photo": photo_url, "caption": caption, "parse_mode": "Markdown"})
+        result = self._post("sendPhoto", {"chat_id": chat_id, "photo": photo_url, "caption": md_para_html(caption), "parse_mode": "HTML"})
         print(f"Foto enviada para {chat_id}: ok={result.get('ok')}", flush=True)
         return result
 
@@ -500,7 +512,7 @@ def texto_start():
         "/ofertas — como funciona a caça automática\n"
         "/ajuda — ajuda\n\n"
         "✅ Você já está inscrito nos avisos automáticos: eu mando promoções "
-        "e cupons sozinho, a cada 1 minuto, sem você precisar mandar comando.\n\n"
+        "e cupons sozinho, a cada 10 segundos, sem você precisar mandar comando.\n\n"
         "Dica: me mande também um preço assim: `fone 299 99` e eu digo "
         "se parece bug ou só promoção."
     )
