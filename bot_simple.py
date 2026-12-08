@@ -96,9 +96,9 @@ def texto_aviso_automatico(produto):
 
 def auto_poster(tg):
     """Thread que manda avisos automáticos de promoções/cupons 24h.
-    Primeiro aviso 5 minutos depois de ligar, depois 1x por hora, em rodízio."""
-    print("Avisos automáticos ligados: primeiro em 5 min, depois 1x por hora", flush=True)
-    time.sleep(300)
+    Primeiro aviso 1 minuto depois de ligar, depois 1x a cada 5 minutos, em rodízio."""
+    print("Avisos automáticos ligados: primeiro em 1 min, depois a cada 5 min", flush=True)
+    time.sleep(60)
     idx = 0
     while True:
         try:
@@ -117,7 +117,7 @@ def auto_poster(tg):
                 print("Avisos automáticos: ninguém inscrito ainda, aguardando /start", flush=True)
         except Exception as e:
             print(f"Erro no auto_poster: {e}", flush=True)
-        time.sleep(3600)
+        time.sleep(300)
 
 def salvar_alerta(user_id, produto, preco):
     con = sqlite3.connect(DB_PATH)
