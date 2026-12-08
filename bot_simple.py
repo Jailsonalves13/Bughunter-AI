@@ -167,6 +167,8 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 18:45) — Nerd Ofertas hoje: Kit Natura Faces R$ 10,00 (11:08) confirmado por 2ª fonte pública hoje (promosdopolvo, link.amazon/B0diwr3xa) — kit de 3 itens por R$ 10, preço muito abaixo do normal; Espremedor Cuisinart R$ 116,00 (16:00), 55% OFF no Esquenta (tudogostoso) e R$ 111,13 no Pechinchou
     ("kit-natura-faces-hidratante-mascara", "🚨 BUG DE PREÇO 🔥 Kit Natura Faces Hidratante Facial Intensivo 50ml + Máscara Facial Pré Make Hidratante 20ml + Bolsa Transparente - R$ 10,00\n\nhttps://link.amazon/B0diwr3xa"),
     ("espremedor-cuisinart-ccj500", "🔥 Espremedor de Cítricos em Aço Escovado com Controle de Polpa Cuisinart Inox 220V - R$ 116,00\n\nhttps://www.amazon.com.br/dp/B076PPVB8K"),
+    # Novo 08/12/2026 — Wolf Ofertas, enviado pelo dono: SSD Silicon Power UD90 500GB R$ 285. Link curto link.amazon resolvido para o ASIN B0B218CQVD; página da Amazon bloqueou a conferência ao vivo, preço é o do post. Link dp/ limpo, sem tag de afiliado (Jailson ainda não tem etiqueta Amazon).
+    ("ssd-silicon-power-ud90-500gb", "🔥 Silicon Power 500 Gb Ud90 Nvme 4.0 Gen4 Pcie M.2 Ssd R/W Até 5.000/2.700 Mb/S - R$ 285,00\n\nhttps://www.amazon.com.br/dp/B0B218CQVD"),
 ]
 
 
@@ -245,6 +247,8 @@ CUPONS = [
     ("SUPER15NATAL", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 199,00 (limite R$ 40 OFF)\n\nCupom para copiar:\n`SUPER15NATAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("SEUNATAL", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`SEUNATAL`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://meli.la/1ykx5ou"),
+    # Reativado 12.12 — 08/12/2026, pedido do dono: anunciado para usar às 00h, entra antes de sair. Código MELIXY já enviado antes; novo id para a reativação do 12.12. Sem link de terceiro: resgate é no app.
+    ("melixy-1212", "Cupom Mercado Livre 12.12\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n🏷️ Cupom: MELIXY\n\nResgate agora para usar à meia-noite.\nDisponível no app, na seção \"Cupons do 12.12\".\n\nResgate no app:\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé\n3️⃣ Depois \"Cupons do 12.12\"\n4️⃣ Resgate o cupom"),
 ]
 
 
