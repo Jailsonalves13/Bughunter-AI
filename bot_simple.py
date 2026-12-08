@@ -145,6 +145,19 @@ PRODUTOS = [
     ("mini-ar-condicionado-usb", "🔥 Mini Ar Condicionado Umidificador Ventilador Portátil USB Led - R$ 38,99\n\nhttps://s.shopee.com.br/9zzvdMRa0S"),
     ("kit-meias-soquete", "🚨 BUG DE PREÇO 🔥 Kit 3/6/12/18 Pares de Meias Soquete Cano Curto Masculina Feminina Unissex - R$ 11,99\n\nhttps://s.shopee.com.br/gSGS2rLiP"),
     ("robo-varredora-3em1", "🔥 Robô Varredora/Aspirador De Pó Automática 3 Em 1 Limpeza Doméstica - R$ 49,98\n\nhttps://s.shopee.com.br/1CZit6U9x"),
+    # Novos 08/12/2026 (busca rápida 18:13) — 40%+ OFF, preços conferidos hoje no Honest Price (18:09); links específicos resolvidos a partir da página (meli.la do produto; dp/ limpo, sem tag de afiliado de terceiros)
+    ("fone-tws-gancho-esportivo", "🔥 Fone de Ouvido Bluetooth TWS Gancho Esportivo Academia - R$ 38,00\n\nhttps://meli.la/2AECRBk"),
+    ("smart-tv-lg-ua75-55", "🔥 Smart TV LG UHD AI UA75 55 polegadas HDR10 Pro webOS 25 - R$ 2.231,00\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0F8KQ2QXV"),
+    # Novos 08/12/2026 (busca rápida 18:13) — 40%+ OFF, preços conferidos hoje no Honest Price (18:09); links meli.la específicos resolvidos no navegador às 21:15–21:17 UTC; combo Magalu verificado AO VIVO na página (R$ 3.309,87 no Pix, De R$ 8.798; R$ 3.009 = 3.309,87 − 300 do cupom 300PAYDAY, já no bot)
+    ("jogo-panelas-vitrex", "🚨 BUG DE PREÇO 🔥 Jogo De Panelas Cerâmico Triplo Indução Vitrex Ecoglid 5 Peças - R$ 206,15\n-Cupom: CANTONOVO\n\nhttps://meli.la/2WM4ARJ"),
+    ("areia-kadi-gatos-4kg", "🔥 Areia Higiênica Fina Biodegradável Para Gatos Kadi 4kg - R$ 34,00\n\nhttps://meli.la/2jLDJJo"),
+    ("versace-crystal-noir-50ml", "🔥 Versace Crystal Noir Parfum - Perfume Feminino 50ml - R$ 370,00\n-Cupom: PELEILUMINADA\n\nhttps://meli.la/1KBTT5a"),
+    ("escrivaninha-maxi-home-office", "🔥 Escrivaninha Maxi Para Computador/notebook Home Office - R$ 184,00\n\nhttps://meli.la/1d4Nj5a"),
+    ("kit-toalhas-banho-gigante", "🔥 Kit C/ 4 Toalha De Banho Gigante 80 X 150 Cm - R$ 73,00\n\nhttps://meli.la/12sgGLQ"),
+    ("racao-formula-natural-life-25kg", "🔥 Ração Fórmula Natural Life Super Premium para Cães Filhotes Minis e Pequenos 2,5 kg - R$ 69,00\n\nhttps://meli.la/1wrSJRS"),
+    ("whey-growth-100-900g", "🔥 Whey Protein Growth Supplements 100% Concentrado 900g Chocolate - R$ 146,00\n\nhttps://meli.la/2zAm8ze"),
+    ("shaker-academia-600ml", "🔥 Coqueteleira / Shaker Academia BPA Free - 600ml - R$ 19,00\n\nhttps://meli.la/2ZfhCWB"),
+    ("combo-a57-watch-ultra2", "🔥 A57 5G (128GB) Cinza + Watch Ultra2 47mm LTE Titânio Preto Samsung - R$ 3.009,00\n-Cupom: 300PAYDAY\n\nhttps://www.magazineluiza.com.br/a57-5g-128gb-cinza-watch-ultra2-47mm-lte-titanio-preto-samsung/p/kae21754gj/te/ga57/"),
 ]
 
 
