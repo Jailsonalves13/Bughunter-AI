@@ -44,13 +44,19 @@ PRODUTOS = [
     ("caixa-organizadora-94l", "🔥 Caixa Organizadora 94L p/ Roupas c/ Tampa Anti-Poeira - R$ 22,47\n\nhttps://s.shopee.com.br/70MIhU0fJL"),
     ("caixinha-som-bluetooth", "🔥 Caixinha de Som Bluetooth Portátil Speaker MP3 AL-006 - R$ 32,96\n\nhttps://s.shopee.com.br/BVyimLiLL"),
     ("kit-lego-pokemon", "🔥 Kit LEGO Pokémon - R$ 839,00\n-Cupom: NATALFELIZ (40% OFF no APP)\n\nhttps://link.amazon/B0g038xl8"),
+    # Novos 08/12/2026 (busca rápida 14:01) — todos com 40%+ OFF, verificados em posts de hoje
+    ("frigideira-tramontina-24cm", "🔥 Frigideira Funda Antiaderente Tramontina 24cm - R$ 72,99\n\nhttps://s.shopee.com.br/9fN4m7pBJE"),
+    ("bone-rabo-cavalo", "🔥 Boné De Beisebol De Rabo De Cavalo Alto - R$ 19,98\n\nhttps://s.shopee.com.br/9pgUwnPHWB"),
+    ("escorredor-louca-19-pratos", "🔥 Escorredor De Louça 19 Pratos 2 Andares c/ Porta Copos - R$ 59,94\n\nhttps://s.shopee.com.br/1155bKqf1c"),
+    ("detergente-percarbonato-1kg", "🔥 Detergente em Pó Lava Louça c/ Percarbonato 1kg - R$ 18,00\n\nhttps://s.shopee.com.br/7AfixwWXRt"),
+    ("octopath-traveler-2-switch2", "🔥 Octopath Traveler II Nintendo Switch 2 - R$ 149,00\n-Somente no APP (assinante Prime)\n\nhttps://link.amazon/B08ecQn8u"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
-    ("DEZESPORTE15OFF", "Cupom Shopee em Esportes e Lazer\n🏷️ R$ 15,00 OFF em R$ 89,00 em Vendedores nacionais\n🏷️ Cupom: DEZESPORTE15OFF\n🔗 Lista: https://s.shopee.com.br/8pnxyPmVKl\nResgate aqui: https://s.shopee.com.br/5q0DxVuTin\n🛒 Link do Carrinho: https://s.shopee.com.br/5fgnlCv73k"),
+    ("DEZESPORTE15OFF", "Cupom Shopee em Esportes e Lazer\n\n🏷️ R$ 15,00 OFF em R$ 89,00 em Vendedores nacionais\n🏷️ Cupom: DEZESPORTE15OFF\n\n🔗 Lista: https://s.shopee.com.br/8pnxyPmVKl\n\nResgate aqui:\nhttps://s.shopee.com.br/5q0DxVuTin\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/5fgnlCv73k"),
     ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\n🏷️ R$ 15 OFF em R$ 89\n\nCupom para copiar:\n`DEZEMBROSH0AF`\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
     ("CASANATAL40", "🔥 Cupom Amazon\n\n🏷️ 40% OFF Casa/Natal\n\nCupom para copiar:\n`CASANATAL40`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("ACELERA45", "🔥 Cupom Amazon\n\n🏷️ 45% OFF Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
@@ -65,10 +71,33 @@ CUPONS = [
     ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199, limite de R$ 150 OFF\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199, limite de R$ 100 OFF\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119, limite de R$ 40 OFF\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
-    ("MELIXY", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 40 OFF em compras acima de R$ 199\n\nCupom para copiar:\n`MELIXY`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("NATALFELIZ", "🔥 Cupom Amazon\n\n🏷️ 40% OFF pelo APP\n\nCupom para copiar:\n`NATALFELIZ`\n\nResgate aqui\nhttps://www.amazon.com.br/cupons"),
     ("TDP4", "🔥 Cupom AliExpress\n\n🏷️ R$ 95 OFF em R$ 750\n\nCupom para copiar:\n`TDP4`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("MORDIDA1000", "🔥 Cupom KaBuM!\n\n🏷️ R$ 1.000 OFF em Seleção Apple\n\nCupom para copiar:\n`MORDIDA1000`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
+    # Novos 08/12/2026 (busca rápida 14:01) — códigos novos, nunca enviados pelo bot
+    ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em compras acima de R$ 29, limite de R$ 500 OFF\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFERTAS35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`OFERTAS35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFFPRAVC30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`OFFPRAVC30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("PEGUEISEU30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`PEGUEISEU30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("CUPOMRELAMPAGO", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`CUPOMRELAMPAGO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("SOECONOMIA25", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`SOECONOMIA25`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("ECONOMIACOMMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`ECONOMIACOMMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("DESCONTODOML22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`DESCONTODOML22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("ECONOMIZEI22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`ECONOMIZEI22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("APROVEITA22", "🔥 Cupom Mercado Livre\n\n🏷️ 22% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`APROVEITA22`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("MELIVIP18", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF em itens selecionados, limite de R$ 500 OFF\n\nCupom para copiar:\n`MELIVIP18`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("CANTONOVO", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF em compras acima de R$ 129, limite de R$ 30 OFF\n\nCupom para copiar:\n`CANTONOVO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("0PMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF em compras acima de R$ 999, limite de R$ 150 OFF\n\nCupom para copiar:\n`0PMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("MELI2A", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em compras acima de R$ 299, limite de R$ 80 OFF\n\nCupom para copiar:\n`MELI2A`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("UDMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 40 OFF em compras acima de R$ 399\n\nCupom para copiar:\n`UDMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("SAMSUNG10OFF", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF em Samsung selecionados acima de R$ 900, limite de R$ 200 OFF\n\nCupom para copiar:\n`SAMSUNG10OFF`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("15OFFWATCH", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em smartwatches acima de R$ 1.000, limite de R$ 210 OFF\n\nCupom para copiar:\n`15OFFWATCH`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("TDP2", "🔥 Cupom AliExpress\n\n🏷️ R$ 25 OFF em R$ 200\n\nCupom para copiar:\n`TDP2`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP5", "🔥 Cupom AliExpress\n\n🏷️ R$ 180 OFF em R$ 1.420\n\nCupom para copiar:\n`TDP5`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP6", "🔥 Cupom AliExpress\n\n🏷️ R$ 260 OFF em R$ 2.100\n\nCupom para copiar:\n`TDP6`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP7", "🔥 Cupom AliExpress\n\n🏷️ R$ 340 OFF em R$ 2.780\n\nCupom para copiar:\n`TDP7`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP8", "🔥 Cupom AliExpress\n\n🏷️ R$ 470 OFF em R$ 3.800\n\nCupom para copiar:\n`TDP8`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP9", "🔥 Cupom AliExpress\n\n🏷️ R$ 560 OFF em R$ 4.500\n\nCupom para copiar:\n`TDP9`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
 ]
 
 # Compatibilidade: OFERTAS_MODELO agora é só produtos + cupons ainda não enviados
