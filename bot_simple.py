@@ -97,7 +97,15 @@ PRODUTOS = [
     ("moschino-toy-boy-30ml", "🔥 Moschino Toy Boy Eau De Parfum Masculino 30ml - R$ 239,00\n-Cupom: MELI4J\n\nhttps://meli.la/1VbMNXo"),
     ("espelho-organico-70x30", "🔥 Espelho Orgânico 70x30cm Moldura de Couro Café - R$ 75,00\n\nhttps://meli.la/1dxzsXS"),
     ("mascara-matrix-food-soft", "🔥 Matrix Food For Soft Máscara Capilar Hidratante - R$ 99,00\n\nhttps://www.amazon.com.br/dp/B0C8BLTX28"),
-    ("secador-gama-eleganza-plus", "🔥 Secador de Cabelo GA.MA Italy Eleganza Plus Ceramic Ion 2100W 220v - R$ 118,73\n\nhttps://www.amazon.com.br/dp/B0C9G9KG7N"),]
+    ("secador-gama-eleganza-plus", "🔥 Secador de Cabelo GA.MA Italy Eleganza Plus Ceramic Ion 2100W 220v - R$ 118,73\n\nhttps://www.amazon.com.br/dp/B0C9G9KG7N"),
+    # Novos 08/12/2026 (busca rápida 15:40) — 40%+ OFF, preços conferidos hoje no Honest Price, links verificados no navegador
+    ("fechadura-yale-ybl410b", "🔥 Fechadura Digital Yale YBL 410b Sobrepor Biometria Aplicativo Bluetooth - R$ 247,00\n-Cupom: CANTONOVO\n\nhttps://meli.la/2Rt9yr2"),
+    ("eudora-club6-cassino", "🔥 Eudora Club 6 Cassino Deo-colônia 95ml - R$ 76,00\n\nhttps://meli.la/159grkv"),
+    ("headset-fallen-morcego-pro", "🔥 Headset Gamer Fallen Morcego Pro Bluetooth e Wireless 2.4ghz 7.1 Branco e Preto - R$ 393,22\n\nhttps://meli.la/1KwAVCh"),
+    ("creatina-darklab-1kg", "🔥 Creatina Monohidratada 1kg 100% Pura - Dark Lab - R$ 63,00\n-Cupom: MELISUPERCLUB\n\nhttps://meli.la/1BrnAsR"),
+    ("caixa-som-basike-boombox", "🔥 Caixa De Som Portátil Bluetooth Potente 60w Basike Boombox Sem Fio 8000mah Led Rgb Ipx6 - R$ 285,00\n\nhttps://meli.la/2Pry8xX"),
+    ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://meli.la/1xirSrN"),
+    ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://meli.la/1Hxgccv"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -131,6 +139,14 @@ CUPONS = [
     ("TDP5", "🔥 Cupom AliExpress\n\n🏷️ R$ 180 OFF em R$ 1420\n\nCupom para copiar:\n`TDP5`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP6", "🔥 Cupom AliExpress\n\n🏷️ R$ 260 OFF em R$ 2100\n\nCupom para copiar:\n`TDP6`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP7", "🔥 Cupom AliExpress\n\n🏷️ R$ 340 OFF em R$ 2780\n\nCupom para copiar:\n`TDP7`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    # Novos 08/12/2026 (busca rápida 15:40) — confirmados hoje por 2 fontes públicas cada, com link de resgate
+    ("PRECOESPECIAL", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PRECOESPECIAL`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
+    ("OFERTAEXCLUSIVAML", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em compras (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAEXCLUSIVAML`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
+    # Novos 08/12/2026 (busca rápida 15:40) — confirmados hoje pelo Tecnoblog (atualizado 08/12 às 13:04), resgate na página oficial de cupons do ML
+    ("SUPERPROMO35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`SUPERPROMO35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFERTAS35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAS35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFFPRAVC30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFFPRAVC30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 29,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
