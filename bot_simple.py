@@ -124,6 +124,10 @@ PRODUTOS = [
     ("mala-bordo-sweet-studio-bege", "🔥 Mala de Bordo Rígida Sweet Studio Bege para Viagem 55 cm com Rodas Duplas e Cadeado - R$ 176,70\n\nhttps://meli.la/1QkpK3e"),
     ("mochila-jiesipote-expansivel", "🔥 Mochila Jiesipote À Prova D'água Reforçada Expansível Preta - R$ 84,59\n\nhttps://meli.la/1Dcst22"),
     ("relogio-casio-aq230a", "🔥 Relógio Casio Unissex Vintage Prata AQ-230A - R$ 97,81\n\nhttps://meli.la/2oFk6Xr"),
+    # Novos 08/12/2026 (busca rápida 16:41) — verificados AO VIVO no navegador às 16:35–16:41
+    ("robo-aspirador-kabum-k800", "🔥 Robô Aspirador e Passa Pano KABUM! smart K800, Mapeia a Laser, 5 Modos de Limpeza, 5000Pa, APP, Recarga Automática, Preto KSAR800PT - R$ 599,99\n-Cupom: LASTCHANCE (20% OFF)\n\nhttps://www.kabum.com.br/produto/1007404/robo-aspirador-e-passa-pano-kabum-smart-k800-mapeia-a-laser-5-modos-de-limpeza-5000pa-app-recarga-automatica-preto-ksar800pt"),
+    ("kit-ventoinhas-acegeek-rw12", "🔥 Kit Ventoinhas Acegeek RW12 5x1, Rainbow, 5x120mm, Preto, AG-RW12-5X1-BK - R$ 62,90\n\nhttps://shopee.com.br/product/627750190/22299280606"),
+    ("carregador-bateria-woosh", "🔥 Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh - R$ 36,53\n\nhttps://meli.la/2kvvTLm"),
 ]
 
 
@@ -188,6 +192,8 @@ CUPONS = [
     ("INFLU200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em R$ 2.000\n\nCupom para copiar:\n`INFLU200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("INFLU300", "🔥 Cupom Magalu\n\n🏷️ R$ 300 OFF em R$ 3.000\n\nCupom para copiar:\n`INFLU300`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://meli.la/1KaDzpQ"),
+    # Novo 08/12/2026 (busca rápida 16:41) — cupom novo no Nerd Ofertas (16:03); 20% OFF confirmado AO VIVO na página KaBuM do robô K800 às 16:35 (válido 08/12–11/12, 100 unidades); R$ 749,99 × 0,8 = R$ 599,99 confere com o anunciado
+    ("LASTCHANCE", "🔥 Cupom KaBuM!\n\n🏷️ 20% OFF em selecionados\n\nCupom para copiar:\n`LASTCHANCE`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
 ]
 
 
