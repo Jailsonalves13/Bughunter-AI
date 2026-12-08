@@ -109,7 +109,9 @@ PRODUTOS = [
     # Novos 08/12/2026 (busca rápida 15:43) — 40%+ OFF, preço conferido hoje no ComprarHD (-59,3% na Amazon BR)
     ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),
     # Novos 08/12/2026 (busca rápida 16:04) — BUG DE PREÇO verificado AO VIVO no navegador às 16:05 (R$ 97,72, 72% OFF, "Antes: R$ 349", sem cupom), confirmado por 3 contas independentes no Bluesky hoje
-    ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://meli.la/1aJf8cb"),]
+    ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://meli.la/1aJf8cb"),
+    # Novo 08/12/2026 (busca rápida 16:08) — 45% OFF, preço conferido AO VIVO no navegador às 16:10 (R$ 59,94, de R$ 109,90, selo -45% na página)
+    ("escorredor-louca-19-pratos", "🔥 Escorredor De Louça 19 Pratos 2 Andares com Porta Copos Talheres e Bandeja - R$ 59,94\n\nhttps://s.shopee.com.br/1155bKqf1c"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
