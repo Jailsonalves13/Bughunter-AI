@@ -23,14 +23,14 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 PRODUTOS = [
-    ("mop-spray", "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 95,00 por R$ 39,90 - 58% OFF\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx"),
-    ("lixeira-suspensa", "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 91,15 por R$ 30,99 - 66% OFF\n\n🛒 https://s.shopee.com.br/2LaTmhTI4B"),
-    ("mini-chapinha", "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 53,81 por R$ 13,99 - 74% OFF\n\n🛒 https://s.shopee.com.br/LpOo4yTSa"),
-    ("mochila-notebook", "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 199,67 por R$ 59,90 - 70% OFF\n\n🛒 https://s.shopee.com.br/4qHo61F8o2"),
-    ("liquidificador-philco", "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 160,15 por R$ 108,90 - 32% OFF\n\n🛒 https://s.shopee.com.br/LpPYgF3zP"),
-    ("escorredor-louca", "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 108,98 por R$ 59,94 - 45% OFF\n\n🛒 https://s.shopee.com.br/1155bKqf1c"),
-    ("caixinha-som", "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 55,86 por R$ 32,96 - 41% OFF\n\n🛒 https://s.shopee.com.br/BVyimLiLL"),
-    ("nivea-labial", "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n🏷 Desconto na finalização ou com o cupom, se tiver disponível para esse produto dessa categoria\nDe R$ 27,85 por R$ 16,99 - 39% OFF\n\n🛒 https://s.shopee.com.br/2qWjsDhZuZ"),
+    ("mop-spray", "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n\n🛒 https://s.shopee.com.br/5LE5VvlXpx"),
+    ("lixeira-suspensa", "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n\n🛒 https://s.shopee.com.br/2LaTmhTI4B"),
+    ("mini-chapinha", "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n\n🛒 https://s.shopee.com.br/LpOo4yTSa"),
+    ("mochila-notebook", "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n\n🛒 https://s.shopee.com.br/4qHo61F8o2"),
+    ("liquidificador-philco", "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n\n🛒 https://s.shopee.com.br/LpPYgF3zP"),
+    ("escorredor-louca", "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n\n🛒 https://s.shopee.com.br/1155bKqf1c"),
+    ("caixinha-som", "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n\n🛒 https://s.shopee.com.br/BVyimLiLL"),
+    ("nivea-labial", "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n\n🛒 https://s.shopee.com.br/2qWjsDhZuZ"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
