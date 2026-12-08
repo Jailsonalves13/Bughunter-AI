@@ -82,22 +82,24 @@ class Telegram:
                     data=data,
                     headers={"Content-Type": "application/json"},
                 )
-                with urllib.request.urlopen(req, timeout=35) as resp:
+                with urllib.request.urlopen(req, timeout=15) as resp:
                     return json.loads(resp.read().decode())
             except Exception as e:
                 last_err = e
                 print(f"Tentativa {tentativa}/3 {method} falhou: {e}", flush=True)
-                time.sleep(2 * tentativa)
+                time.sleep(1 * tentativa)
         raise last_err
 
-    def get_updates(self, offset=None, timeout=30):
+    def get_updates(self, offset=None, timeout=10):
         payload = {"timeout": timeout}
         if offset:
             payload["offset"] = offset
         return self._post("getUpdates", payload)
 
     def send(self, chat_id, text):
-        return self._post("sendMessage", {"chat_id": chat_id, "text": text, "parse_mode": "Markdown"})
+        result = self._post("sendMessage", {"chat_id": chat_id, "text": text, "parse_mode": "Markdown"})
+        print(f"Resposta enviada para {chat_id}: ok={result.get('ok')}", flush=True)
+        return result
 
     def delete_webhook(self):
         try:
@@ -226,7 +228,7 @@ def main():
     offset = None
     while True:
         try:
-            data = tg.get_updates(offset=offset, timeout=30)
+            data = tg.get_updates(offset=offset, timeout=10)
             if not data.get("ok"):
                 print(f"getUpdates não-ok: {data}", flush=True)
                 time.sleep(2)
@@ -240,7 +242,10 @@ def main():
                 text = msg.get("text", "")
                 if chat_id and text:
                     print(f"Mensagem de {user.get('username')}: {text[:120]}", flush=True)
-                    responder(tg, chat_id, user.get("id"), text)
+                    try:
+                        responder(tg, chat_id, user.get("id"), text)
+                    except Exception as e:
+                        print(f"Erro ao responder {user.get('username')}: {e}", flush=True)
         except Exception as e:
             print(f"Erro no polling, tentando de novo em 3s: {e}", flush=True)
             time.sleep(3)
