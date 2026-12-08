@@ -117,6 +117,13 @@ PRODUTOS = [
     ("jogo-death-stranding-2-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Death Stranding 2: On The Beach, PS5 - R$ 106,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/726389/jogo-death-stranding-2-on-the-beach-ps5-1000047637"),
     ("jogo-pacman-world-2-repac-ps5", "🔥 Jogo PAC-MAN WORLD 2 Re-PAC, PS5 - R$ 95,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/947294/jogo-pac-man-world-2-re-pac-ps5-nb000259ps5"),
     ("jogo-final-fantasy-ix-switch", "🔥 Jogo Final Fantasy IX, Nintendo Switch - R$ 158,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/1017068/jogo-final-fantasy-ix-nintendo-switch-se000294nsw"),
+    # Novos 08/12/2026 (busca rápida 16:28) — 40%+ OFF, preços conferidos AO VIVO nas páginas ML às 16:29–16:32 (anúncios ativos, sem indicação de esgotado; página do produto exigiu login p/ confirmar estoque)
+    ("vestido-longo-soltinho", "🔥 Vestido Longo Feminino Soltinho Com Alças Verão Moda Casual - R$ 56,42\n\nhttps://meli.la/2ofn42q"),
+    ("racao-colosso-gatos-10kg", "🔥 Ração Seca para Gatos Castrados Frango Arroz 10,1 Kg Premium Colosso - R$ 104,31\n\nhttps://meli.la/32BrB95"),
+    ("moedor-cafe-inox", "🔥 Moedor De Café Grãos Manual Compacto em Inox Ajuste De Moagem - R$ 46,99\n\nhttps://meli.la/1aCL6hf"),
+    ("mala-bordo-sweet-studio-bege", "🔥 Mala de Bordo Rígida Sweet Studio Bege para Viagem 55 cm com Rodas Duplas e Cadeado - R$ 176,70\n\nhttps://meli.la/1QkpK3e"),
+    ("mochila-jiesipote-expansivel", "🔥 Mochila Jiesipote À Prova D'água Reforçada Expansível Preta - R$ 84,59\n\nhttps://meli.la/1Dcst22"),
+    ("relogio-casio-aq230a", "🔥 Relógio Casio Unissex Vintage Prata AQ-230A - R$ 97,81\n\nhttps://meli.la/2oFk6Xr"),
 ]
 
 
@@ -176,6 +183,11 @@ CUPONS = [
     ("JOGONAMAO", "🔥 Cupom KaBuM!\n\n🏷️ 50% OFF em jogos selecionados\n\nCupom para copiar:\n`JOGONAMAO`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
     # Novo 08/12/2026 (busca rápida 16:25) — cupom novo no bot, verificado ativo hoje na página oficial da Magalu (botão "R$ 200 OFF — LU200" na página da Lavadora Midea, lido no navegador às 16:25) e no post do Nerd Ofertas de hoje; a conta confere: R$ 1.799 − R$ 200 = R$ 1.599, o preço anunciado no post
     ("LU200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em ofertas selecionadas\n\nCupom para copiar:\n`LU200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    # Novos 08/12/2026 (busca rápida 16:28) — INFLU trio: Tecnoblog atualizado hoje 12:52 + Nerd Ofertas 16:28 + Bluesky 07/12 (reativados p/ Natal); MELIIY: 2 fontes Bluesky de hoje
+    ("INFLU100", "🔥 Cupom Magalu\n\n🏷️ R$ 100 OFF em R$ 1.000\n\nCupom para copiar:\n`INFLU100`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    ("INFLU200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em R$ 2.000\n\nCupom para copiar:\n`INFLU200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    ("INFLU300", "🔥 Cupom Magalu\n\n🏷️ R$ 300 OFF em R$ 3.000\n\nCupom para copiar:\n`INFLU300`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
+    ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://meli.la/1KaDzpQ"),
 ]
 
 
