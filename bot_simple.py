@@ -23,14 +23,14 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "alertas.db")
 # Formato Shopee: ➡️ Nome + ✅ R$ preço + 🏷 Desconto na finalização + 🛒 link específico
 # Cupons abaixo são os de hoje, 08/12/2026, encontrados em busca pública — não são dos prints.
 PRODUTOS = [
-    "🔥Mop Spray Rodo Mágico com Reservatório - R$ 39,90\n\nDe R$ 95,00 por R$ 39,90 - 58% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mop%20spray%20rodo%20magico",
-    "🔥Lixeira Suspensa 9 Litros com Tampa - R$ 30,99\n\nDe R$ 91,15 por R$ 30,99 - 66% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=lixeira%20suspensa%209%20litros",
-    "🔥Mini Chapinha Prancha de Cabelo Portátil - R$ 13,99\n\nDe R$ 53,81 por R$ 13,99 - 74% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mini%20chapinha%20prancha%20cabelo",
-    "🔥Mochila Grande Unissex Impermeável para Notebook - R$ 59,90\n\nDe R$ 199,67 por R$ 59,90 - 70% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=mochila%20grande%20impermeavel%20notebook",
-    "🔥Liquidificador Philco 1200W 3L PH900 - R$ 108,90\n\nDe R$ 160,15 por R$ 108,90 - 32% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=liquidificador%20philco%201200w%20ph900",
-    "🔥Escorredor de Louça 19 Pratos 2 Andares - R$ 59,94\n\nDe R$ 108,98 por R$ 59,94 - 45% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=escorredor%20louca%2019%20pratos",
-    "🔥Caixinha de Som Bluetooth Portátil Speaker - R$ 32,96\n\nDe R$ 55,86 por R$ 32,96 - 41% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=caixinha%20som%20bluetooth%20portatil",
-    "🔥NIVEA Hidratante Labial Amora Shine 4,8g - R$ 16,99\n\nDe R$ 27,85 por R$ 16,99 - 39% OFF\nShopee\n\n🛒 https://shopee.com.br/search?keyword=nivea%20hidratante%20labial%20amora",
+    "➡️ Mop Spray Rodo Mágico com Reservatório\n\n✅ R$ 39,90 😱😱\n🏷 Desconto na finalização\nDe R$ 95,00 por R$ 39,90 - 58% OFF\n\n🛒 https://shopee.com.br/search?keyword=mop%20spray%20rodo%20magico",
+    "➡️ Lixeira Suspensa 9 Litros com Tampa\n\n✅ R$ 30,99 😱😱\n🏷 Desconto na finalização\nDe R$ 91,15 por R$ 30,99 - 66% OFF\n\n🛒 https://shopee.com.br/search?keyword=lixeira%20suspensa%209%20litros",
+    "➡️ Mini Chapinha Prancha de Cabelo Portátil\n\n✅ R$ 13,99 😱😱\n🏷 Desconto na finalização\nDe R$ 53,81 por R$ 13,99 - 74% OFF\n\n🛒 https://shopee.com.br/search?keyword=mini%20chapinha%20prancha%20cabelo",
+    "➡️ Mochila Grande Unissex Impermeável para Notebook\n\n✅ R$ 59,90 😱😱\n🏷 Desconto na finalização\nDe R$ 199,67 por R$ 59,90 - 70% OFF\n\n🛒 https://shopee.com.br/search?keyword=mochila%20grande%20impermeavel%20notebook",
+    "➡️ Liquidificador Philco 1200W 3L PH900\n\n✅ R$ 108,90 😱😱\n🏷 Desconto na finalização\nDe R$ 160,15 por R$ 108,90 - 32% OFF\n\n🛒 https://shopee.com.br/search?keyword=liquidificador%20philco%201200w%20ph900",
+    "➡️ Escorredor de Louça 19 Pratos 2 Andares\n\n✅ R$ 59,94 😱😱\n🏷 Desconto na finalização\nDe R$ 108,98 por R$ 59,94 - 45% OFF\n\n🛒 https://shopee.com.br/search?keyword=escorredor%20louca%2019%20pratos",
+    "➡️ Caixinha de Som Bluetooth Portátil Speaker\n\n✅ R$ 32,96 😱😱\n🏷 Desconto na finalização\nDe R$ 55,86 por R$ 32,96 - 41% OFF\n\n🛒 https://shopee.com.br/search?keyword=caixinha%20som%20bluetooth%20portatil",
+    "➡️ NIVEA Hidratante Labial Amora Shine 4,8g\n\n✅ R$ 16,99 😱😱\n🏷 Desconto na finalização\nDe R$ 27,85 por R$ 16,99 - 39% OFF\n\n🛒 https://shopee.com.br/search?keyword=nivea%20hidratante%20labial%20amora",
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
