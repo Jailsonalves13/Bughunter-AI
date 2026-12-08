@@ -82,7 +82,22 @@ PRODUTOS = [
     ("camiseta-termica-puma", "🔥 Camiseta Térmica Feminina UV50+ Puma Manga Curta Original - R$ 69,00\n\nhttps://meli.la/1Dqj7tD"),
     ("kit-camisetas-academia-dryfit", "🔥 Kit 3 Camisetas Masculina Academia Dry Fit UV+ Anti Suor - R$ 105,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1G67eFv"),
     ("kit-cronograma-lola", "🔥 Kit Cronograma Capilar Lola Cosmetics Be(m) Dita Ghee 3 Produtos - R$ 36,18\n-Cupom: PORTO15OFF\n\nhttps://www.amazon.com.br/dp/B0DKVJ1HWB"),
-    ("racao-origens-gatos-10kg", "🔥 Ração Origens Class Gatos Castrados Salmão e Frango 10 Kg - R$ 149,98\n\nhttps://meli.la/1Sw5rS7"),]
+    ("racao-origens-gatos-10kg", "🔥 Ração Origens Class Gatos Castrados Salmão e Frango 10 Kg - R$ 149,98\n\nhttps://meli.la/1Sw5rS7"),
+    # Novos 08/12/2026 (busca rápida 15:28) — todos com 40%+ OFF, preços conferidos hoje no Honest Price
+    ("tenis-fila-racer-speedzone", "🔥 Tênis Fila Racer Speedzone Feminino Corrida - R$ 288,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1ry1Sxr"),
+    ("kit-camisetas-gola-v-polo", "🔥 Kit 3 Camisetas Gola V Polo Wear - R$ 80,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/24mFsdo"),
+    ("deo-parfum-natura-homem-absoluto", "🔥 Deo Parfum Natura Homem Absoluto Masculino 100ml - R$ 139,00\n\nhttps://meli.la/1Ndj7nP"),
+    ("kit-shorts-dryfit-2em1", "🔥 Kit 4 Shorts 2 Em 1 Duplo Dryfit Masculino - R$ 69,00\n\nhttps://meli.la/2fLwaQK"),
+    ("perfume-polo-blue-125ml", "🔥 Perfume Masculino Ralph Lauren Polo Blue 125ml - R$ 487,00\n\nhttps://meli.la/16YpWZ1"),
+    ("tenis-puma-flyer-lite-3", "🔥 Tênis Puma Flyer Lite 3 All Black - R$ 179,00\n-Cupom: LOOKDODIA\n\nhttps://meli.la/1KmsxKG"),
+    ("rechaud-inox-3-cubas", "🔥 Rechaud Inox Retangular 3 Cubas 11L - R$ 179,90\n\nhttps://meli.la/2Kv1zsZ"),
+    ("camisa-gola-polo-pique", "🔥 Camisa Gola Polo Masculina Pique Premium Algodão - R$ 31,00\n\nhttps://meli.la/2FrXkMG"),
+    ("sache-gran-plus-caes", "🔥 Sachê Gran Plus Carne Cães Adultos 18 Sachês 100g - R$ 42,00\n\nhttps://meli.la/1J2L7K5"),
+    ("relogio-dumont-berlim", "🔥 Relógio Masculino Dumont Berlim Analógico Aço Dourado e Preto - R$ 119,00\n\nhttps://meli.la/2zXAvg4"),
+    ("moschino-toy-boy-30ml", "🔥 Moschino Toy Boy Eau De Parfum Masculino 30ml - R$ 239,00\n-Cupom: MELI4J\n\nhttps://meli.la/1VbMNXo"),
+    ("espelho-organico-70x30", "🔥 Espelho Orgânico 70x30cm Moldura de Couro Café - R$ 75,00\n\nhttps://meli.la/1dxzsXS"),
+    ("mascara-matrix-food-soft", "🔥 Matrix Food For Soft Máscara Capilar Hidratante - R$ 99,00\n\nhttps://www.amazon.com.br/dp/B0C8BLTX28"),
+    ("secador-gama-eleganza-plus", "🔥 Secador de Cabelo GA.MA Italy Eleganza Plus Ceramic Ion 2100W 220v - R$ 118,73\n\nhttps://www.amazon.com.br/dp/B0C9G9KG7N"),]
 
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
