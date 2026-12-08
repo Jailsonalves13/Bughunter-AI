@@ -56,7 +56,7 @@ PRODUTOS = [
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
-    ("DEZESPORTE15OFF", "Cupom Shopee em Esportes e Lazer\n\n🏷️ R$ 15,00 OFF em R$ 89,00 em Vendedores nacionais\n🏷️ Cupom: DEZESPORTE15OFF\n\n🔗 Lista: https://s.shopee.com.br/8pnxyPmVKl\n\nResgate aqui:\nhttps://s.shopee.com.br/5q0DxVuTin\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/5fgnlCv73k"),
+    ("DEZESPORTE15OFF", "Cupom Shopee em Esportes e Lazer\n🏷️ R$ 15,00 OFF em R$ 89,00 em Vendedores nacionais\n🏷️ Cupom: DEZESPORTE15OFF\n\n🔗 Lista: https://s.shopee.com.br/8pnxyPmVKl\n\nResgate aqui:\nhttps://s.shopee.com.br/5q0DxVuTin\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/5fgnlCv73k"),
     ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\n🏷️ R$ 15 OFF em R$ 89\n\nCupom para copiar:\n`DEZEMBROSH0AF`\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
     ("CASANATAL40", "🔥 Cupom Amazon\n\n🏷️ 40% OFF Casa/Natal\n\nCupom para copiar:\n`CASANATAL40`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("ACELERA45", "🔥 Cupom Amazon\n\n🏷️ 45% OFF Presenteáveis de Natal\n\nCupom para copiar:\n`ACELERA45`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
