@@ -110,6 +110,14 @@ PRODUTOS = [
     ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),
     # Novos 08/12/2026 (busca rápida 16:04) — BUG DE PREÇO verificado AO VIVO no navegador às 16:05 (R$ 97,72, 72% OFF, "Antes: R$ 349", sem cupom), confirmado por 3 contas independentes no Bluesky hoje
     ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://meli.la/1aJf8cb"),
+    # Novo 08/12/2026 (busca rápida 16:08) — 45% OFF, preço conferido AO VIVO no navegador às 16:10 (R$ 59,94, de R$ 109,90, selo -45% na página)
+    ("escorredor-louca-19-pratos", "🔥 Escorredor De Louça 19 Pratos 2 Andares com Porta Copos Talheres e Bandeja - R$ 59,94\n\nhttps://s.shopee.com.br/1155bKqf1c"),
+    # Novos 08/12/2026 (busca rápida 16:13) — jogos KaBuM com cupom JOGONAMAO (50% OFF em jogos selecionados), preços conferidos AO VIVO nas páginas KaBuM às 16:18–16:19; links diretos kabum.com.br/produto (sem afiliado)
+    ("jogo-wwe-2k25-ps5", "🚨 BUG DE PREÇO 🔥 Jogo WWE 2K25, PS5 - R$ 72,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/714258/jogo-wwe-2k25-ps5-tt000263ps5"),
+    ("jogo-borderlands-4-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Borderlands 4, PS5 - R$ 102,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/908152/jogo-borderlands-4-ps5-tt000265ps5"),
+    ("jogo-death-stranding-2-ps5", "🚨 BUG DE PREÇO 🔥 Jogo Death Stranding 2: On The Beach, PS5 - R$ 106,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/726389/jogo-death-stranding-2-on-the-beach-ps5-1000047637"),
+    ("jogo-pacman-world-2-repac-ps5", "🔥 Jogo PAC-MAN WORLD 2 Re-PAC, PS5 - R$ 95,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/947294/jogo-pac-man-world-2-re-pac-ps5-nb000259ps5"),
+    ("jogo-final-fantasy-ix-switch", "🔥 Jogo Final Fantasy IX, Nintendo Switch - R$ 158,00\n-Cupom: JOGONAMAO (50% OFF em jogos selecionados)\n\nhttps://www.kabum.com.br/produto/1017068/jogo-final-fantasy-ix-nintendo-switch-se000294nsw"),
 ]
 
 
@@ -165,6 +173,8 @@ CUPONS = [
     # Novos 08/12/2026 (busca rápida 16:04) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + TudoCelular/Bluesky), resgate na página oficial de cupons do ML
     ("SAMSUNG10OFF", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF em R$ 900,00 (limite R$ 200 OFF)\n\nCupom para copiar:\n`SAMSUNG10OFF`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("15OFFWATCH", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 1.000,00 (limite R$ 210 OFF)\n\nCupom para copiar:\n`15OFFWATCH`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 08/12/2026 (busca rápida 16:13) — cupom novo de hoje no Nerd Ofertas (16:06); 50% OFF confirmado por 5 pares de preço KaBuM (R$ 145,49→72 / R$ 204,50→102 / R$ 212,97→106 / R$ 190,20→95 / R$ 316,11→158), sem mínimo informado
+    ("JOGONAMAO", "🔥 Cupom KaBuM!\n\n🏷️ 50% OFF em jogos selecionados\n\nCupom para copiar:\n`JOGONAMAO`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
 ]
 
 
