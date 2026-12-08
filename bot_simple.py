@@ -47,6 +47,16 @@ PRODUTOS = [
     ("bone-rabo-cavalo", "🔥 Boné De Beisebol De Rabo De Cavalo Alto - R$ 19,98\n\nhttps://s.shopee.com.br/9pgUwnPHWB"),
     ("detergente-percarbonato-1kg", "🔥 Detergente em Pó Lava Louça c/ Percarbonato 1kg - R$ 18,00\n\nhttps://s.shopee.com.br/7AfixwWXRt"),
     ("octopath-traveler-2-switch2", "🔥 Octopath Traveler II Nintendo Switch 2 - R$ 149,00\n-Somente no APP (assinante Prime)\n\nhttps://link.amazon/B08ecQn8u"),
+    ("play-doh-dentista", "🔥 Play-Doh Massinha Dentista com Acessórios e 2 Potes - R$ 23,00\n\nhttps://link.amazon/B02AryWuE"),
+    ("play-doh-mini-safari", "🔥 Conjunto de Massinha Play-Doh Mini Safari - R$ 19,00\n\nhttps://link.amazon/B02brrd6i"),
+    ("kit-chocotone-panettone", "🔥 Kit Chocotone 400g + Panettone Frutas Bauducco 400g - R$ 32,99\n\nhttps://s.shopee.com.br/1gK3uFot5H"),
+    ("carrinho-graco-outpace", "🔥 Carrinho de Bebê Graco Outpace LX Cohen Cinza - R$ 658,00\n\nhttps://link.amazon/B0f0xih0m"),
+    ("headphone-i2go-550", "🔥 Headphone Bass 550 i2GO ANC 33h de bateria - R$ 78,00\n\nhttps://link.amazon/B0gKBxxhv"),
+    ("balanca-digital-sf400", "🚨 BUG DE PREÇO 🔥 Balança Digital de Cozinha SF-400 até 10kg - R$ 1,00\n\nhttps://link.amazon/B09u4hzeS"),
+    ("lattafa-khamrah", "🔥 Lattafa Khamrah Qahwa Eau de Parfum 100ml - R$ 173,00\n\nhttps://link.amazon/B01WYzljY"),
+    ("camisa-puma-teamrise", "🔥 Camisa Puma Team Rise Masculina - R$ 31,00\n\nhttps://ofertou.ai/XNdy-Magalu"),
+    ("fritadeira-oster-6l", "🔥 Fritadeira DiamondTech Oster 6L com Visor Transparente 220V - R$ 348,00\n\nhttps://link.amazon/B0dZk1ykf"),
+    ("escova-secadora-dfjn", "🔥 Escova Secadora Profissional Seca Alisa E Modela Cabelo Com Cabo - R$ 30,00\n-Cupom: CUPOMESCOVA10\n-Somente no APP\n\nhttps://ofertou.ai/wt37-Magalu"),
     # Novos 08/12/2026 (busca rápida 15:14) — 40%+ OFF, verificados em posts de hoje
     ("casa-barbie-sonhos", "🔥 Casa dos Sonhos da Barbie - R$ 829,00\n\nhttps://link.amazon/B0ecNl7WF"),
 
@@ -91,6 +101,10 @@ CUPONS = [
     ("BUMELI", "🔥 Cupom Mercado Livre em Esportes\n\n🏷️ 10% OFF acima de R$ 999 (limite R$ 150 OFF)\n\nCupom para copiar:\n`BUMELI`\n\nResgate aqui\nhttps://meli.la/151oSEQ"),
     # Novo 08/12/2026 (busca rápida 15:18) — confirmado hoje por 3 fontes públicas, com link de resgate
     ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199 (limite R$ 100 OFF)\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://meli.la/1TR7yTR"),
+    ("3U4M0MU1T0", "Cupom Shopee em Selecionados\n\n🏷️ R$ 20,00 OFF em R$ 60,00\n🏷️ Cupom: 3U4M0MU1T0\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
+    ("GOOGLE10", "Cupom Shopee em Gift Card Google Play\n\n🏷️ 10% OFF em R$ 100,00\n🏷️ Cupom: GOOGLE10\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A"),
+    ("MELIUM", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 159,00, limite R$ 30,00 OFF\n🏷️ Cupom: MELIUM\n\nResgate aqui:\nhttps://meli.la/2riBDzd"),
+    ("ETMELI", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 299,00, limite R$ 80,00 OFF\n🏷️ Cupom: ETMELI\n\nResgate aqui:\nhttps://meli.la/322frGy"),
 ]
 
 
