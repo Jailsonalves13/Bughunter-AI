@@ -132,6 +132,8 @@ PRODUTOS = [
     ("carregador-bateria-woosh", "🔥 Carregador Inteligente Bateria Automotiva 12v 6a Bivolt Recupera Baterias 4ah A 100ah Todos Veículos Moto Carro Caminhão Barco Woosh - R$ 36,53\n\nhttps://meli.la/2kvvTLm"),
     # Novo 08/12/2026 (busca rápida 16:58) — 41% OFF, preço conferido hoje pelo Tekimobile às 16:52 (R$ 949,05 à vista no Pix / R$ 999 no cartão, vendido pela Amazon, em estoque; loja oficial Samsung R$ 1.599)
     ("galaxy-buds-4", "🔥 Samsung Galaxy Buds 4 com ANC - R$ 949,05\n-à vista no Pix\n\nhttps://www.amazon.com.br/dp/B0GMKWQPH1"),
+    # Novo 08/12/2026 (busca rápida 17:07) — BUG DE PREÇO verificado AO VIVO no navegador às 17:09 (R$ 32,99, de R$ 169, -80%, botão Comprar + entrega digital); cupom NUUGOTY NÃO existe no site (busca retornou "Sem resultados") — produto adicionado sem cupom
+    ("resident-evil-4-remake-pc", "🚨 BUG DE PREÇO 🔥 Resident Evil 4 Remake (PC, Steam) - R$ 32,99\n\nhttps://www.nuuvem.com/br-pt/item/resident-evil-4-remake"),
 ]
 
 
@@ -202,6 +204,8 @@ CUPONS = [
     ("MAISOFERTAS20", "🔥 Cupom Mercado Livre\n\n🏷️ 20% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`MAISOFERTAS20`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("ECONOMIACOMMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`ECONOMIACOMMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("OFERTANACOMPRA", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTANACOMPRA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 08/12/2026 (busca rápida 17:07) — cupom novo no Nerd Ofertas (19:49 UTC); confirmado hoje por 4 contas independentes no Bluesky (promosincriveis, ofertasclt, chinacuponsbr, tomniemand)
+    ("CLASSICO50", "Cupom Shopee em Selecionados\n\n🏷️ R$ 50,00 OFF em R$ 249,00\n🏷️ Cupom: CLASSICO50\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
 ]
 
 
