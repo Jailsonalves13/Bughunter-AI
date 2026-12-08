@@ -198,8 +198,6 @@ CUPONS = [
     ("PRECOESPECIAL", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PRECOESPECIAL`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
     ("OFERTAEXCLUSIVAML", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em compras (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAEXCLUSIVAML`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
     # Novos 08/12/2026 (busca rápida 15:40) — confirmados hoje pelo Tecnoblog (atualizado 08/12 às 13:04), resgate na página oficial de cupons do ML
-    ("SUPERPROMO35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`SUPERPROMO35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
-    ("OFERTAS35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAS35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("OFFPRAVC30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFFPRAVC30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 29,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 15:43) — confirmado hoje pelo Tecnoblog (atualizado 08/12) e Seletronic (válido até 28/12/2026)
@@ -240,8 +238,6 @@ CUPONS = [
     ("SUPER15NATAL", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 199,00 (limite R$ 40 OFF)\n\nCupom para copiar:\n`SUPER15NATAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("SEUNATAL", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`SEUNATAL`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
     ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://meli.la/1ykx5ou"),
-    # Novo 08/12/2026 (busca rápida 18:33) — 35% OFF confirmado hoje por 3 fontes públicas (Seletronic, válido até 23/12/2026, limite R$ 500; Honest Price; Bluesky cupomepromocao)
-    ("OFERTAJA35", "🔥 Cupom Mercado Livre\n\n🏷️ 35% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAJA35`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
@@ -366,9 +362,10 @@ def texto_aviso_automatico(idx):
 
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
-    Primeiro aviso 30 segundos depois de ligar, depois 1x a cada 1 minuto, em rodízio."""
-    print("Avisos automáticos ligados: primeiro em 30s, depois a cada 1 min", flush=True)
-    time.sleep(30)
+    Primeiro aviso 5 segundos depois de ligar, depois 1x a cada 10 segundos, em rodízio.
+    NÃO mudar este intervalo: o dono pediu entrega rápida (outros grupos mandam vários cupons de uma vez)."""
+    print("Avisos automáticos ligados: primeiro em 5s, depois a cada 10s", flush=True)
+    time.sleep(5)
     idx = 0
     while True:
         try:
@@ -377,7 +374,7 @@ def auto_poster(tg):
                 texto, idx, codigo_cupom, pid_produto = proximo_aviso(idx)
                 if texto is None:
                     print("Tudo já enviado uma vez só: aguardando novos produtos/cupons, sem repetir", flush=True)
-                    time.sleep(60)
+                    time.sleep(10)
                     continue
                 if codigo_cupom:
                     marcar_cupom_enviado(codigo_cupom)
@@ -402,7 +399,7 @@ def auto_poster(tg):
                 print("Avisos automáticos: ninguém inscrito ainda, aguardando /start", flush=True)
         except Exception as e:
             print(f"Erro no auto_poster: {e}", flush=True)
-        time.sleep(60)
+        time.sleep(10)
 
 def salvar_alerta(user_id, produto, preco):
     con = sqlite3.connect(DB_PATH)
