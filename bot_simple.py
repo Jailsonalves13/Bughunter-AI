@@ -174,6 +174,8 @@ CUPONS = [
     ("15OFFWATCH", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 1.000,00 (limite R$ 210 OFF)\n\nCupom para copiar:\n`15OFFWATCH`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 16:13) — cupom novo de hoje no Nerd Ofertas (16:06); 50% OFF confirmado por 5 pares de preço KaBuM (R$ 145,49→72 / R$ 204,50→102 / R$ 212,97→106 / R$ 190,20→95 / R$ 316,11→158), sem mínimo informado
     ("JOGONAMAO", "🔥 Cupom KaBuM!\n\n🏷️ 50% OFF em jogos selecionados\n\nCupom para copiar:\n`JOGONAMAO`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
+    # Novo 08/12/2026 (busca rápida 16:25) — cupom novo no bot, verificado ativo hoje na página oficial da Magalu (botão "R$ 200 OFF — LU200" na página da Lavadora Midea, lido no navegador às 16:25) e no post do Nerd Ofertas de hoje; a conta confere: R$ 1.799 − R$ 200 = R$ 1.599, o preço anunciado no post
+    ("LU200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em ofertas selecionadas\n\nCupom para copiar:\n`LU200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
 ]
 
 
