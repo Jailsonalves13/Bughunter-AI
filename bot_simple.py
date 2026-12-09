@@ -420,6 +420,8 @@ CUPONS = [
     ("MELI81", "🔥 Cupom Mercado Livre 12.12\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n🏷️ Cupom: `MELI81`\n\nVálido para uso a partir da meia-noite de hoje (09/12). Resgate no app, na seção \"Cupons do 12.12\".\n\nResgate no app:\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé\n3️⃣ Depois \"Cupons do 12.12\"\n4️⃣ Resgate o cupom"),
     # Novo 09/12/2026 (busca rápida 00:42) — cupom novo no bot; 20% OFF confirmado hoje por 2 fontes explícitas (Oficina da Net e LucianaViuIsso) + Tecnoblog lista o código (só no app) + a conta confere (Moto G86: base ~R$ 2.011,60 × 0,8 = R$ 1.609,28); promosincriveis dizia 10% (minoria, sem conta que confira). Usado hoje em posts do CahPromos (09/12 01:47/01:49 UTC). Código digitado na finalização da compra, somente no APP.
     ("ELETRONATAL", "🔥 Cupom Amazon\n\n🏷️ 20% OFF em Eletrônicos e Eletrodomésticos — somente no APP\n\nCupom para copiar:\n`ELETRONATAL`\n\nDigite o código na finalização da compra, somente no APP.\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
+    # Novo 09/12/2026 (busca rápida 01:44) — 10% OFF em livros da Editora Arqueiro; confirmado hoje por 3 fontes públicas (Oferta D'Livros 09/12 00:00 UTC, Lilianverso 07/12 e 08/12, Expedito Paz 08/12); por tempo limitado, sem mínimo informado. Link da seleção link.amazon/B07FZJe12.
+    ("ARQ10OFF", "🔥 Cupom Amazon\n\n🏷️ 10% OFF em livros da Editora Arqueiro\n\nCupom para copiar:\n`ARQ10OFF`\n\nResgate aqui\nhttps://link.amazon/B07FZJe12"),
 ]
 
 
