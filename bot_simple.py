@@ -241,18 +241,18 @@ CUPONS = [
     ("TDP3", "🔥 Cupom AliExpress\n\n🏷️ R$ 45 OFF em R$ 350\n\nCupom para copiar:\n`TDP3`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP1", "🔥 Cupom AliExpress\n\n🏷️ R$ 12 OFF em R$ 95\n\nCupom para copiar:\n`TDP1`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     # Novo 08/12/2026 (busca rápida 15:10) — confirmado hoje por 2 canais independentes, com link de resgate
-    ("5YMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 100 OFF em R$ 999\n\nCupom para copiar:\n`5YMELI`\n\nResgate aqui\nhttps://meli.la/2dVyj6X"),
+    ("5YMELI", "🔥 Cupom Mercado Livre\n\n🏷️ R$ 100 OFF em R$ 999\n\nCupom para copiar:\n`5YMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novos 08/12/2026 (busca rápida 15:14) — confirmados hoje por 2 fontes públicas cada, com link de resgate
-    ("MELIIS", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF acima de R$ 200 (limite R$ 60 OFF)\n\nCupom para copiar:\n`MELIIS`\n\nResgate aqui\nhttps://meli.la/1faecRr"),
-    ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199 (limite R$ 150 OFF)\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://meli.la/2Dzc3RN"),
-    ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119 (limite R$ 40 OFF)\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://meli.la/1ks7xPY"),
-    ("BUMELI", "🔥 Cupom Mercado Livre em Esportes\n\n🏷️ 10% OFF acima de R$ 999 (limite R$ 150 OFF)\n\nCupom para copiar:\n`BUMELI`\n\nResgate aqui\nhttps://meli.la/151oSEQ"),
+    ("MELIIS", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF acima de R$ 200 (limite R$ 60 OFF)\n\nCupom para copiar:\n`MELIIS`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFFPRATECHCASA", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 199 (limite R$ 150 OFF)\n\nCupom para copiar:\n`OFFPRATECHCASA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("USMELI", "🔥 Cupom Mercado Livre\n\n🏷️ 10% OFF acima de R$ 119 (limite R$ 40 OFF)\n\nCupom para copiar:\n`USMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("BUMELI", "🔥 Cupom Mercado Livre em Esportes\n\n🏷️ 10% OFF acima de R$ 999 (limite R$ 150 OFF)\n\nCupom para copiar:\n`BUMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 15:18) — confirmado hoje por 3 fontes públicas, com link de resgate
-    ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199 (limite R$ 100 OFF)\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://meli.la/1TR7yTR"),
+    ("OFERTAS", "🔥 Cupom Mercado Livre\n\n🏷️ 8% OFF acima de R$ 199 (limite R$ 100 OFF)\n\nCupom para copiar:\n`OFERTAS`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("3U4M0MU1T0", "Cupom Shopee em Selecionados\n\n🏷️ R$ 20,00 OFF em R$ 60,00\n🏷️ Cupom: `3U4M0MU1T0`\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
     ("GOOGLE10", "Cupom Shopee em Gift Card Google Play\n\n🏷️ 10% OFF em R$ 100,00\n🏷️ Cupom: `GOOGLE10`\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A"),
-    ("MELIUM", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 159,00, limite R$ 30,00 OFF\n🏷️ Cupom: `MELIUM`\n\nResgate aqui:\nhttps://meli.la/2riBDzd"),
-    ("ETMELI", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 299,00, limite R$ 80,00 OFF\n🏷️ Cupom: `ETMELI`\n\nResgate aqui:\nhttps://meli.la/322frGy"),
+    ("MELIUM", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 159,00, limite R$ 30,00 OFF\n🏷️ Cupom: `MELIUM`\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
+    ("ETMELI", "Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em R$ 299,00, limite R$ 80,00 OFF\n🏷️ Cupom: `ETMELI`\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
     # Novos 08/12/2026 (busca rápida 15:22) — AliExpress Temporada de Presentes 07/12–13/12, confirmados hoje por chinacuponsbr (15:08) e Seletronic (TDP2/4/5)
     ("TDP2", "🔥 Cupom AliExpress\n\n🏷️ R$ 25 OFF em R$ 200\n\nCupom para copiar:\n`TDP2`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP4", "🔥 Cupom AliExpress\n\n🏷️ R$ 95 OFF em R$ 750\n\nCupom para copiar:\n`TDP4`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
@@ -260,8 +260,8 @@ CUPONS = [
     ("TDP6", "🔥 Cupom AliExpress\n\n🏷️ R$ 260 OFF em R$ 2100\n\nCupom para copiar:\n`TDP6`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP7", "🔥 Cupom AliExpress\n\n🏷️ R$ 340 OFF em R$ 2780\n\nCupom para copiar:\n`TDP7`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     # Novos 08/12/2026 (busca rápida 15:40) — confirmados hoje por 2 fontes públicas cada, com link de resgate
-    ("PRECOESPECIAL", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PRECOESPECIAL`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
-    ("OFERTAEXCLUSIVAML", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em compras (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAEXCLUSIVAML`\n\nResgate aqui\nhttps://mercadolivre.com/sec/17XpNDj"),
+    ("PRECOESPECIAL", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PRECOESPECIAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("OFERTAEXCLUSIVAML", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em compras (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFERTAEXCLUSIVAML`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novos 08/12/2026 (busca rápida 15:40) — confirmados hoje pelo Tecnoblog (atualizado 08/12 às 13:04), resgate na página oficial de cupons do ML
     ("OFFPRAVC30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`OFFPRAVC30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("LEVEAGORA", "🔥 Cupom Mercado Livre\n\n🏷️ 25% OFF em R$ 29,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`LEVEAGORA`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
@@ -292,7 +292,7 @@ CUPONS = [
     ("PAYDAY100OFF", "🔥 Cupom Magalu\n\n🏷️ R$ 100 OFF em R$ 1.200 (vendedores terceiros)\n\nCupom para copiar:\n`PAYDAY100OFF`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("PAYDAY200", "🔥 Cupom Magalu\n\n🏷️ R$ 200 OFF em R$ 2.200 (vendedores terceiros)\n\nCupom para copiar:\n`PAYDAY200`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
     ("300PAYDAY", "🔥 Cupom Magalu\n\n🏷️ R$ 300 OFF em R$ 3.200 (vendedores terceiros)\n\nCupom para copiar:\n`300PAYDAY`\n\nResgate aqui\nhttps://www.magazineluiza.com.br/"),
-    ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://meli.la/1KaDzpQ"),
+    ("MELIIY", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 200 (limite R$ 80 OFF)\n\nCupom para copiar:\n`MELIIY`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 08/12/2026 (busca rápida 16:41) — cupom novo no Nerd Ofertas (16:03); 20% OFF confirmado AO VIVO na página KaBuM do robô K800 às 16:35 (válido 08/12–11/12, 100 unidades); R$ 749,99 × 0,8 = R$ 599,99 confere com o anunciado
     ("LASTCHANCE", "🔥 Cupom KaBuM!\n\n🏷️ 20% OFF em selecionados\n\nCupom para copiar:\n`LASTCHANCE`\n\nResgate aqui\nhttps://www.kabum.com.br/"),
     # Novos 08/12/2026 (busca rápida 16:54) — confirmados hoje por 2 fontes públicas cada (Tecnoblog atualizado 08/12 às 13:04 + Bluesky iPhoneDicas hoje), resgate na página oficial de cupons do ML
@@ -304,7 +304,7 @@ CUPONS = [
     # Novos 08/12/2026 (busca rápida 18:20) — confirmados hoje por 2 fontes públicas cada: SUPER15NATAL (Tecnoblog atualizado 17:44 + Bluesky tonhaopromo); SEUNATAL (Nerd Ofertas 12:00 + Bluesky baixoupreco/promosnafaixa, 40% OFF só no APP); MEGADESCONTO (Nerd Ofertas 18:17 + Bluesky esquerdabrasileira, 18% OFF limite R$ 500)
     ("SUPER15NATAL", "🔥 Cupom Mercado Livre\n\n🏷️ 15% OFF em R$ 199,00 (limite R$ 40 OFF)\n\nCupom para copiar:\n`SUPER15NATAL`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("SEUNATAL", "🔥 Cupom Amazon\n\n🏷️ 40% OFF em itens selecionados — somente no APP\n\nCupom para copiar:\n`SEUNATAL`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
-    ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://meli.la/1ykx5ou"),
+    ("MEGADESCONTO", "🔥 Cupom Mercado Livre\n\n🏷️ 18% OFF (limite R$ 500 OFF)\n\nCupom para copiar:\n`MEGADESCONTO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Reativado 12.12 — 08/12/2026, pedido do dono: anunciado para usar às 00h, entra antes de sair. Código MELIXY já enviado antes; novo id para a reativação do 12.12. Sem link de terceiro: resgate é no app.
     ("melixy-1212", "Cupom Mercado Livre 12.12\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n🏷️ Cupom: `MELIXY`\n\nResgate agora para usar à meia-noite.\nDisponível no app, na seção \"Cupons do 12.12\".\n\nResgate no app:\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé\n3️⃣ Depois \"Cupons do 12.12\"\n4️⃣ Resgate o cupom"),
     # REATIVADO 08/12/2026 20:55 — dono ordenou mandar de novo: cupom reativado pode mandar de novo (regra dele). Mesmo MELIXY R$ 40 OFF, anunciado de novo como "Próximo Cupom" (Nerd post 159042), resgate até 23h59 p/ usar após a meia-noite. Novo id p/ reenviar sem repetir o id antigo.
