@@ -290,6 +290,8 @@ PRODUTOS = [
     ("cronograma-capilar-wella-500g", "🚨 BUG DE PREÇO 🔥 Cronograma Capilar Wella Professionals 500g - R$ 7,70\n\nhttps://www.drogaraia.com.br/cronograma-capilar-wella-professionals-500g-824665.html", "https://product-data.raiadrogasil.io/images/4096863.webp"),
     ("kit-cadiveu-bye-bye-frizz-3-produtos", "🚨 BUG DE PREÇO 🔥 Kit Cadiveu Professional Bye Bye Frizz Shampoo Selagem Gradativa e Açaí Oil 110 (3 Produtos) - R$ 13,80\n\nhttps://www.drogaraia.com.br/kit-cadiveu-professional-bye-bye-frizz-shampoo-selagem-gradativa-e-acai-oil-110-3-produtos-994478.html", "https://product-data.raiadrogasil.io/images/6744956.webp"),
     ("mascara-wella-oil-reflections-500ml", "🔥 Wella Professionals Oil Reflections Luminous Reboost - Máscara Capilar 500ml - R$ 28,00\n\nhttps://www.drogaraia.com.br/wella-professionals-oil-reflections-luminous-reboost-mascara-capilar-500ml-777180.html", "https://product-data.raiadrogasil.io/images/4110936.webp"),
+    # Novo 08/12/2026 (busca rápida 23:45) — 40% OFF, preço conferido AO VIVO na página Nuuvem às 23:47 (de R$ 269,90 por R$ 161,94, selo -40%, chave Steam); foto da capa conferida visualmente (arte oficial TEKKEN 8, banner Nuuvem). Descartados: boné Shopee R$ 17,35 (ao vivo só -35%, de R$ 26,69); Espanador AliExpress R$ 4,99 (Welcome deal só p/ novos, sem foto grande); WD_BLACK SN850X 2TB R$ 2.623 (~27% OFF vs R$ 3.610, cupom sem código, Amazon bloqueia).
+    ("tekken-8-pc-nuuvem", "🔥 TEKKEN 8 (PC, Steam) - R$ 161,94\n\nhttps://www.nuuvem.com/br-pt/item/tekken-8", "https://assets.nuuvem.com/image/upload/t_banner_big/v1/products/64778de7906ce600160145df/banners/ggqjdsyjcgb3k6iypcr6.jpg"),
 ]
 
 
