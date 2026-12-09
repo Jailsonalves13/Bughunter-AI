@@ -302,6 +302,8 @@ PRODUTOS = [
     ("undertale-steam", "🚨 BUG DE PREÇO 🔥 Undertale (PC, Steam) - R$ 3,99\n\nhttps://store.steampowered.com/app/391540/Undertale/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg"),
     ("limbo-steam", "🚨 BUG DE PREÇO 🔥 LIMBO (PC, Steam) - R$ 3,64\n\nhttps://store.steampowered.com/app/48000/LIMBO/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg"),
     ("green-hell-steam", "🚨 BUG DE PREÇO 🔥 Green Hell (PC, Steam) - R$ 4,74\n\nhttps://store.steampowered.com/app/815370/Green_Hell/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/header.jpg"),
+    # Novo 09/12/2026 (busca rápida 00:42) — 46% OFF (de R$ 2.999 por R$ 1.609,30 no Pix com cupom ELETRONATAL 20% OFF, só no app); preço confirmado hoje por 3 fontes públicas (TudoCelular atualizado 08/12 23:34, Promobit e Tecnoblog 07/12; CahPromos repostou hoje 09/12). Amazon bloqueou a verificação ao vivo (bot wall, 2 navegadores, 00:42–00:46); ASIN B0FCYJ336S resolvido do link curto. Foto conferida visualmente: Moto G86 (imagem principal do artigo do TudoCelular sobre esta oferta; a foto mostra a cor rosa/magenta e a oferta é Verde Escuro — mesmo modelo).
+    ("moto-g86-512gb", "🔥 Smartphone Motorola Moto G86 5G 512GB 8GB RAM Tela pOLED 120Hz Câmera 50MP Sony OIS - R$ 1.609,30\n-à vista no Pix\n-Cupom: `ELETRONATAL` (20% OFF, somente no APP) — o valor de R$ 1.609,30 no Pix só aparece depois de aplicar o cupom\n\nhttps://www.amazon.com.br/dp/B0FCYJ336S", "https://t2.tudocdn.net/845591?w=646&h=284"),
 ]
 
 
@@ -407,6 +409,8 @@ CUPONS = [
     ("TOPACHADO", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em produtos selecionados (mínimo R$ 29,00, limite R$ 500,00 OFF)\n\nCupom para copiar:\n`TOPACHADO`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 09/12/2026 (busca rápida 00:10) — código novo do 12.12, anunciado pelo Nerd Ofertas à 00:00 de hoje (post 159064): R$ 40 OFF em R$ 199, código MELI81. A promoção "R$ 40 OFF em R$ 199, resgate agora e use à meia-noite" para 09/12 é confirmada hoje por várias fontes públicas independentes (Baixou Preço: uso válido 09/12 00h; Suricate, omelhornasuacasa, fucandopromos). Resgate no app, seção "Cupons do 12.12" — mesmo padrão do MELIXY, pedido pelo dono. Link de terceiro (mercadolivre.com/sec/1gt4QNF) NÃO postado.
     ("MELI81", "🔥 Cupom Mercado Livre 12.12\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n🏷️ Cupom: `MELI81`\n\nVálido para uso a partir da meia-noite de hoje (09/12). Resgate no app, na seção \"Cupons do 12.12\".\n\nResgate no app:\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé\n3️⃣ Depois \"Cupons do 12.12\"\n4️⃣ Resgate o cupom"),
+    # Novo 09/12/2026 (busca rápida 00:42) — cupom novo no bot; 20% OFF confirmado hoje por 2 fontes explícitas (Oficina da Net e LucianaViuIsso) + Tecnoblog lista o código (só no app) + a conta confere (Moto G86: base ~R$ 2.011,60 × 0,8 = R$ 1.609,28); promosincriveis dizia 10% (minoria, sem conta que confira). Usado hoje em posts do CahPromos (09/12 01:47/01:49 UTC). Código digitado na finalização da compra, somente no APP.
+    ("ELETRONATAL", "🔥 Cupom Amazon\n\n🏷️ 20% OFF em Eletrônicos e Eletrodomésticos — somente no APP\n\nCupom para copiar:\n`ELETRONATAL`\n\nDigite o código na finalização da compra, somente no APP.\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
 ]
 
 
