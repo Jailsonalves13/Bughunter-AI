@@ -594,6 +594,8 @@ CUPONS = [
     ("VEMPROMELI", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF acima de R$ 1,00 (limite R$ 500,00 OFF)\n\nCupom para copiar:\n`VEMPROMELI`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 09/12/2026 (busca rápida 18:10) — cupom novo da KaBuM, 50% OFF em jogos selecionados; confirmado hoje por 4 fontes públicas: Nerd Ofertas post 159150 (17:53) + Crowman Tech Bluesky + Promotec Games Bluesky (Monster Hunter Wilds R$ 125,54 e SAROS R$ 106,49 c/ R2L2) + páginas de produto e hotsite de cupons da KaBuM (diálogo "Condições do cupom": válido 09/12/2026–15/12/2026, 500 unidades, 1 por CPF, 1 unidade por produto, exceto Openbox). Substitui na prática o JOGONAMAO (mesmo desconto, mesmos jogos — Borderlands 4 R$ 102,25, Horizon R$ 102,95, FF IX R$ 158 — preços conferidos ao vivo nas páginas KaBuM).
     ("R2L2", "🔥 Cupom KaBuM!\n\n🏷️ 50% OFF em jogos selecionados\n\nCupom para copiar:\n`R2L2`\n\nVálido de 09/12 a 15/12/2026 (500 unidades).\n\nResgate aqui\nhttps://www.kabum.com.br/"),
+    # Novo 09/12/2026 (busca rápida 18:47) — 15% OFF, limite R$ 145 OFF, em produtos selecionados (Avène); confirmado hoje por 3 fontes públicas (Nerd Ofertas post 159151 às 21:12 UTC + omelhornasuacasa e nerdsmix no Bluesky, mesmos termos). Sem mínimo informado. Links meli.la de outro afiliado NÃO postados — resgate na página limpa de cupons do ML. DUCRAY15 e ISDIN15, do mesmo post, seguem com 1 fonte só — ficam p/ próxima.
+    ("AVENE15", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF (limite R$ 145,00 OFF)\n\nCupom para copiar:\n`AVENE15`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
