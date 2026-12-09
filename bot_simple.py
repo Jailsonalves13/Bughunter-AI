@@ -502,6 +502,8 @@ CUPONS = [
     ("MELIM1", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 20% OFF acima de R$ 119,00, limite R$ 40,00 OFF\n\nCupom para copiar:\n`MELIM1`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 09/12/2026 (busca rápida 12:56) — 15% OFF acima de R$ 89, limite R$ 40 OFF; confirmado hoje por 2 fontes públicas (Nerd Ofertas post 159121 às 13:00 + Baixou Preço Bluesky às 13:02, mesmos termos exatos). Link curto do Nerd (meli.la/2RvsK26, outro afiliado) NÃO postado — resgate na página limpa de cupons do ML.
     ("MELIFY", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIFY`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 09/12/2026 (busca rápida 13:20) — R$ 10 OFF em R$ 40; confirmado hoje por 2 fontes públicas (Nerd Ofertas post 159117 às 12:00 + promosincriveis Bluesky 12:05 + chinacuponsbr). Resgate/carrinho = links genéricos Shopee já usados por outros cupons do bot (70AlZWfj1A / 7KnbyAmn8b).
+    ("J4T3VI", "🔥 Cupom Shopee\n\n🏷️ R$ 10,00 OFF em R$ 40,00\n\nCupom para copiar:\n`J4T3VI`\n\nResgate aqui\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
 ]
 
 
