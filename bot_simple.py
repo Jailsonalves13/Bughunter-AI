@@ -240,6 +240,10 @@ PRODUTOS = [
     ("uno-all-wild-112-cartas", "🔥 UNO Jogo de Cartas All Wild com 112 cartas Mattel - R$ 15,39\n\nhttps://www.amazon.com.br/dp/B09MSB4X2G"),
     # Novo 08/12/2026 (busca rápida 21:24) — 59% OFF, verificado AO VIVO na página Shopee às 21:25 (R$ 40,89, de R$ 99,90, selo -59% Ofertas Relâmpago, em estoque, 8mil+ vendidos, 4,8); link direto product/ resolvido do s.shopee.com.br/9pgVdoqHd6
     ("rodo-mop-magico-limpeza-geral-plus", "🔥 Rodo Mop Mágico Fácil Limpeza Geral Plus Lava E Seca REFORÇADO - R$ 40,89\n\nhttps://shopee.com.br/product/338166673/19098878376"),
+    # Novos 08/12/2026 (busca rápida 21:28) — 40%+ OFF, preços conferidos hoje em fontes públicas + ao vivo no navegador; TODOS com foto conferida visualmente (regra da foto obrigatória do dono, 21:27): Torradeira R$ 80,92 (de R$ 179,90, −55%, POD verificado hoje 20:38 + Bluesky POD 11:20; ASIN B09LD7YKGZ); Toyster R$ 30,36 (de R$ 54,90, −45%, POD verificado hoje 19:02; ASIN B0BYL159CY); Sanduicheira R$ 64,89 (de R$ 199,90, −68%, conferida AO VIVO na página Shopee às 21:33 — em estoque; preço da 127V, 220V indisponível; link direto product/ resolvido do s.shopee.com.br/7AfkLkzKWR). Fotos: Torradeira e Toyster conferidas abrindo a imagem (torradeira inox Oster; jogo de encaixe de números em madeira); Sanduicheira conferida abrindo a imagem (grill com 2 sanduíches). Links dp/ limpos, sem tag de afiliado de terceiros. Descartados: Mouse Vertical R$ 38,99 (mesmo produto já no bot mais barato, R$ 34,95, link 4VexhRArJf); iPhone Air R$ 5.414 c/ DESCONTABF300 (TudoCelular bloqueou com Cloudflare Turnstile, 6 tentativas — sem link específico, sem foto, sem verificação; fica p/ próxima); MELIVIP35 (termos — mínimo/limite — não confirmados em nenhuma fonte de hoje); I2GO Sound Go R$ 79,90 (sem "de" p/ confirmar 40%+); Cadeira Longarina R$ 115 (Nerd 159052, sem "de" e sem foto).
+    ("torradeira-oster-simple-life-otor600", "🔥 Torradeira Simple Life Oster 220V Inox 650W OTOR600 - R$ 80,92\n\nhttps://www.amazon.com.br/dp/B09LD7YKGZ", "https://promocaoofertaedesconto.com.br/img/products/28029.jpg"),
+    ("toyster-encaixando-numeros-madeira", "🔥 Toyster Encaixando Números Jogo de Encaixe Madeira - R$ 30,36\n\nhttps://www.amazon.com.br/dp/B0BYL159CY", "https://promocaoofertaedesconto.com.br/img/products/2809.jpg"),
+    ("sanduicheira-grill-2em1-750w", "🔥 Sanduicheira Grill Elétrica Antiaderente 2 em 1 110V Ou 220V 750W - R$ 64,89\n-Somente 127V\n\nhttps://shopee.com.br/product/1251375938/53618323813", "https://down-br.img.susercontent.com/file/br-11134207-820li-mth341vplkhva2"),
 ]
 
 
@@ -335,6 +339,8 @@ CUPONS = [
     # Novos 08/12/2026 (busca rápida 21:24) — AliExpress Temporada de Presentes 07/12–13/12, confirmados hoje por chinacuponsbr (lista TDP1–TDP9 + uso do TDP9 hoje às 20:07) e Ignição Total (09:19); válidos até 13/12/2026 (Seletronic, mesma campanha)
     ("TDP8", "🔥 Cupom AliExpress\n\n🏷️ R$ 470 OFF em R$ 3800\n\nCupom para copiar:\n`TDP8`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
     ("TDP9", "🔥 Cupom AliExpress\n\n🏷️ R$ 560 OFF em R$ 4500\n\nCupom para copiar:\n`TDP9`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    # Novo 08/12/2026 (busca rápida 21:28) — 30% OFF, min R$ 1, limite R$ 500; confirmado hoje por 2 fontes públicas (Tecnoblog atualizado 08/12 às 17:44 + iPhoneDicas Bluesky hoje, "CUPONS LIBERADOS"). ATENÇÃO: a página da Seletronic diz "Válido até 04/12/2026" — conflito com as 2 fontes de hoje; se o cupom não funcionar, remover na próxima rodada.
+    ("PEGUEISEU30", "🔥 Cupom Mercado Livre\n\n🏷️ 30% OFF em R$ 1,00 (limite R$ 500 OFF)\n\nCupom para copiar:\n`PEGUEISEU30`\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
