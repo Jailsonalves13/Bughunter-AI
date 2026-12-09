@@ -238,6 +238,8 @@ PRODUTOS = [
     ("jogo-utensilios-cozinha-silicone", "🔥 Jogo Completo de Utensílios de Cozinha de Silicone Itens Essenciais para sua Casa KITC/12 - R$ 34,98\n\nhttps://shopee.com.br/product/1748958014/58206542430"),
     ("garrafa-termica-romantic-crown-800ml", "🔥 Garrafa Térmica ROMANTIC CROWN 800ml Aço Inox 304 com 2 Formas de Beber - R$ 44,99\n\nhttps://shopee.com.br/product/1350045638/55666184367"),
     ("uno-all-wild-112-cartas", "🔥 UNO Jogo de Cartas All Wild com 112 cartas Mattel - R$ 15,39\n\nhttps://www.amazon.com.br/dp/B09MSB4X2G"),
+    # Novo 08/12/2026 (busca rápida 21:24) — 59% OFF, verificado AO VIVO na página Shopee às 21:25 (R$ 40,89, de R$ 99,90, selo -59% Ofertas Relâmpago, em estoque, 8mil+ vendidos, 4,8); link direto product/ resolvido do s.shopee.com.br/9pgVdoqHd6
+    ("rodo-mop-magico-limpeza-geral-plus", "🔥 Rodo Mop Mágico Fácil Limpeza Geral Plus Lava E Seca REFORÇADO - R$ 40,89\n\nhttps://shopee.com.br/product/338166673/19098878376"),
 ]
 
 
@@ -330,6 +332,9 @@ CUPONS = [
     ("APROVEITA50", "🔥 Cupom Amazon\n\n🏷️ 50% OFF em itens selecionados vendidos e entregues pela Amazon\n\nCupom para copiar:\n`APROVEITA50`\n\nResgate aqui\nhttps://link.amazon/B09tjLPaw"),
     # Novo 08/12/2026 (busca rápida 20:47) — cupom novo, confirmado hoje por 3 fontes públicas (promosdopolvo 18:13, aplicativosandroid conferido 18:01, Pelando; TudoCelular 02/12 e 29/11); 15% OFF em eletrônicos, exclusivo Prime, resgate na página do produto. Tom Niemand hoje cita PRIMEELETRO para o mesmo desconto no P20i — só 1 fonte, não adicionado.
     ("15OFFELETRO", "🔥 Cupom Amazon\n\n🏷️ 15% OFF em eletrônicos — exclusivo Prime\n\nCupom para copiar:\n`15OFFELETRO`\n\nResgate na página do produto:\nhttps://www.amazon.com.br/dp/B0BTYCRJSS"),
+    # Novos 08/12/2026 (busca rápida 21:24) — AliExpress Temporada de Presentes 07/12–13/12, confirmados hoje por chinacuponsbr (lista TDP1–TDP9 + uso do TDP9 hoje às 20:07) e Ignição Total (09:19); válidos até 13/12/2026 (Seletronic, mesma campanha)
+    ("TDP8", "🔥 Cupom AliExpress\n\n🏷️ R$ 470 OFF em R$ 3800\n\nCupom para copiar:\n`TDP8`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    ("TDP9", "🔥 Cupom AliExpress\n\n🏷️ R$ 560 OFF em R$ 4500\n\nCupom para copiar:\n`TDP9`\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
 ]
 
 
