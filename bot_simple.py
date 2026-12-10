@@ -702,6 +702,8 @@ CUPONS = [
     ("ZFMELI", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 20% OFF acima de R$ 119,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`ZFMELI`\n\nVálido até 10/12/2026.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 10/12/2026 (busca rápida 00:12) — R$ 90 OFF em R$ 899, Todas as Lojas; cupom sem código, resgate pela página (link de hoje, Nerd Ofertas post 159171 às 00:01); confirmado por várias fontes (nerdsmix, chinacuponsbr, promosnafaixa, baixoupreco, omelhornasuacasa, Pelando — mesmos termos). Não confundir com o SHOPEE30-299, que já estava no bot. Sem código digitável — só o link de resgate.
     ("SHOPEE90-899", "🔥 Cupom Shopee\n\n🏷️ R$ 90 OFF em R$ 899\n\nResgate aqui\nhttps://s.shopee.com.br/7fUL4R8BZy"),
+    # Novo 10/12/2026 (busca rápida 02:20) — 25% OFF em Eletrônicos, exclusivo Prime, resgate na página do produto; confirmado ativo hoje por 2 fontes públicas (TudoCelular, Moto G67, atualizado 10/12 00:17 + ConexaoTC, Vivobook 16, atualizado 09/12 23:58); sem mínimo informado. Link de resgate link.amazon/B06C9kk01 (lista da CahPromos, 06/12).
+    ("25IMPERDIVEL", "🔥 Cupom Amazon em Eletrônicos\n\n🏷️ 25% OFF — exclusivo Prime\n\nCupom para copiar:\n`25IMPERDIVEL`\n\nResgate o cupom na página do produto.\n\nResgate aqui\nhttps://link.amazon/B06C9kk01"),
 ]
 
 
