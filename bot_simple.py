@@ -776,12 +776,9 @@ CUPONS = [
     # Novos 10/12/2026 (busca rápida 08:56) — cupons ML em Selecionados anunciados hoje pelo Nerd Ofertas post 159182 às 08:52 (editado). Códigos novos, desconto/mínimo/limite confirmados no post; links meli.la do post (outro afiliado) NÃO postados — resgate na página limpa de cupons do ML, como nos demais cupons de lista do bot.
     ("VALEAGORA35", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF acima de R$ 1,00, limite R$ 500,00 OFF\n🏷️ Cupom: `VALEAGORA35`\n\nSomente no APP. Resgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
     ("BENEFICIONOML", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, limite R$ 500,00 OFF\n🏷️ Cupom: `BENEFICIONOML`\n\nResgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
-    ("ECONOMIANOAPP", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF, limite R$ 500,00 OFF\n🏷️ Cupom: `ECONOMIANOAPP`\n\nResgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
-    ("POUPAAGORA35", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 35% OFF acima de R$ 1,00, limite R$ 500,00 OFF\n🏷️ Cupom: `POUPAAGORA35`\n\nSomente no APP. Resgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
     ("OFFHOJE", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 10% OFF acima de R$ 199,00 (limite R$ 150,00 OFF)\n🏷️ Cupom: `OFFHOJE`\n\nResgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
     ("HORADAPROMO", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 8% OFF acima de R$ 199,00 (limite R$ 100,00 OFF)\n🏷️ Cupom: `HORADAPROMO`\n\nResgate na lista de selecionados.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 10/12/2026 (busca rápida 08:56) — cupom Shopee anunciado hoje pelo Nerd Ofertas post 159179 às 08:07. Código novo, R$ 20 OFF em R$ 60 confirmado no post; mesmos links de resgate/carrinho dos demais cupons Shopee do bot.
-    ("12SH0P3312", "🔥 Cupom Shopee em Selecionados\n\n🏷️ R$ 20,00 OFF em R$ 60,00\n🏷️ Cupom: `12SH0P3312`\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/7KnbyAmn8b"),
 ]
 
 
