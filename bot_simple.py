@@ -99,7 +99,7 @@ PRODUTOS = [
     ("vetnil-condroton-500mg", "🔥 Vetnil regenerador articular para cães Condroton 500mg 60 Cp - R$ 122,00\n\nhttps://www.mercadolivre.com.br/vetnil-regenerador-articular-para-caes-condroton-500mg-60-cp/p/MLB21622250?matt_tool=62475151&matt_word=alvesjailson56"),
     ("whey-isolate-darklab-900g", "🔥 Whey Isolate Protein Fuse 900g Dark Lab Sabor Baunilha - R$ 78,00\n\nhttps://www.mercadolivre.com.br/whey-isolate-protein-fuse-900g-dark-lab-sabor-baunilha/p/MLB19373961?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novos 08/12/2026 (busca rápida 15:43) — 40%+ OFF, preço conferido hoje no ComprarHD (-59,3% na Amazon BR)
-    ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B03dASJsC"),
+    ("hd-toshiba-x300-14tb", "🔥 Disco Rígido Interno Toshiba X300 14TB Performance & Gaming 3,5\" SATA 7200 RPM 512MB - R$ 2.034,79\n\nhttps://www.amazon.com.br/dp/B0CLSXPS6M", "https://m.media-amazon.com/images/I/71LaWw3ySEL._AC_SL400_.jpg"),
     # Novos 08/12/2026 (busca rápida 16:04) — BUG DE PREÇO verificado AO VIVO no navegador às 16:05 (R$ 97,72, 72% OFF, "Antes: R$ 349", sem cupom), confirmado por 3 contas independentes no Bluesky hoje
     ("tenis-vans-ultrarange-vr3", "🚨 BUG DE PREÇO 🔥 Tênis Vans Ultrarange Vr3 Neo Preto Azul Branco 34 Ao 43 - R$ 97,72\n\nhttps://produto.mercadolivre.com.br/MLB-7069019464-tnis-vans-ultrarange-vr3-neo-preto-azul-branco-34-ao-43-_JM?matt_tool=62475151&matt_word=alvesjailson56"),
     # Novo 08/12/2026 (busca rápida 16:08) — 45% OFF, preço conferido AO VIVO no navegador às 16:10 (R$ 59,94, de R$ 109,90, selo -45% na página)
