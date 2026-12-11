@@ -1280,6 +1280,8 @@ CUPONS = [
     ("ARNOPRECINHO", "🔥 Cupom KaBuM! em Produtos Arno Selecionados\n\n🏷️ 12% OFF em produtos Arno selecionados\n\nCupom para copiar:\n`ARNOPRECINHO`\n\nVálido somente hoje (11/12/2026).\n\nResgate aqui\nhttps://www.kabum.com.br/"),
     ("FORTNITE5", "🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 5% OFF em itens selecionados\n\nCupom para copiar:\n`FORTNITE5`\n\nVálido somente hoje (11/12/2026).\n\nResgate aqui\nhttps://www.kabum.com.br/"),
     ("NOVO1", "🔥 Cupom AliExpress\n\n🏷️ R$ 620 OFF em R$ 5.000\n\nCupom para copiar:\n`NOVO1`\n\nCupom novo de hoje (11/12) — resgate antes que esgote.\n\nResgate aqui\nhttps://pt.aliexpress.com/"),
+    # Novo 11/12/2026 (busca rápida 19:16) — Nerd Ofertas post das 19:01 hoje, lido ao vivo: cupom Shopee ainda não ativo, válido a partir das 00h de 12/12, cashback de 50% até às 02h do dia 12.12, até R$ 15 em moedas de volta; mínimo não informado no post. Não está no bot nem na lista negra. Cupom anunciado como próximo entra na hora, antes de sair (regra do dono). Descartados: Whey Atlhetica R$ 189,61 (desconto <40% vs referências); notebook/ventiladores <40%; PRECOREDUZIDO/DESCONTODAHORA (mesmos termos 30%/25% limite R$ 500 já enviados hoje).
+    ("H0HOSH0527", "🔥 Cupom Shopee\n\n🏷️ 50% de cashback, até R$ 15,00 em moedas de volta\n🏷️ Cupom: `H0HOSH0527`\n\n⏰ Resgate agora para usar à meia-noite — válido das 00h às 02h de 12/12.\n\nResgate aqui:\nhttps://s.shopee.com.br/70AlZWfj1A"),
 ]
 
 
