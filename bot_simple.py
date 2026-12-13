@@ -1987,6 +1987,8 @@ CUPONS = [
     # Novos 13/12/2026 (busca rápida 09:06) — cupons ML novos de hoje 09:00, confirmados por 2 fontes públicas de hoje com mesmos termos: Nerd Ofertas post 160069 (lido ao vivo 09:07-09:09) e @cupons-do-dia Bluesky 09:00. Não estão no bot nem na lista negra; termos distintos dos já enviados. Validade exata não informada — texto diz só "cupom novo de hoje". Links meli.la das fontes (outro afiliado) NÃO postados — resgate na página limpa de cupons do ML.
     ("MELI8T", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 15% OFF em compras acima de R$ 299,00 (limite R$ 80,00 OFF)\n\nCupom para copiar:\n`MELI8T`\n\nCupom novo de hoje (13/12) — ative em um produto da lista antes que esgote.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     ("W9MELI", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 10% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`W9MELI`\n\nCupom novo de hoje (13/12) — ative em um produto da lista antes que esgote.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 13/12/2026 (busca rápida 09:34) — Nerd Ofertas post 160070 de hoje às 09:26, lido ao vivo, confirmado por @cupons-do-dia Bluesky hoje 09:27 com mesmos termos. Não está no bot nem na lista negra; limite R$ 50 distinto do MELHORESOFERTAS (R$ 80). Validade exata não informada — texto diz só "cupom novo de hoje". Link meli.la do canal NÃO postado — resgate na página limpa de cupons do ML.
+    ("PARABABYS", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 12% OFF em compras acima de R$ 129,00 (limite R$ 50,00 OFF)\n\nCupom para copiar:\n`PARABABYS`\n\nCupom novo de hoje (13/12) — ative em um produto da lista antes que esgote.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
