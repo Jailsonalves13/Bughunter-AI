@@ -1551,6 +1551,7 @@ PRODUTOS = [
     ("super-woden-gp-2-steam", "🔥 Super Woden GP 2 (PC, Steam) - R$ 19,99\n-De R$ 39,99 (-50%)\n-Promoção termina hoje — corre!\n\nhttps://store.steampowered.com/app/2083210/Super_Woden_GP_2/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2083210/header.jpg"),
     ("greedfall-the-dying-world-steam", "🔥 GreedFall: The Dying World (PC, Steam) - R$ 62,99\n-De R$ 179,99 (-65%)\n-Promoção até 16/12\n\nhttps://store.steampowered.com/app/1997660/GreedFall_The_Dying_World/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1997660/header.jpg"),
     ("no-more-room-in-hell-2-steam", "🔥 No More Room in Hell 2 (PC, Steam) - R$ 53,39\n-De R$ 88,99 (-40%)\n-Promoção por tempo limitado\n\nhttps://store.steampowered.com/app/292000/No_More_Room_in_Hell_2/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292000/header.jpg"),
+    ("7-days-to-die-steam", "🔥 7 Days to Die (PC, Steam) - R$ 67,09\n-De R$ 121,99 (-45%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/251570/7_Days_to_Die/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
