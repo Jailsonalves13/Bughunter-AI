@@ -1533,6 +1533,7 @@ PRODUTOS = [
     ("the-mooseman-steam", "🚨 BUG DE PREÇO 🔥 The Mooseman (PC, Steam) - R$ 6,62\n-De R$ 26,49 (-75%)\n-Promoção até 17/12\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://store.steampowered.com/app/574310/The_Mooseman/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/574310/header.jpg?t=1746280820"),
     ("xpand-rally-steam", "🚨 BUG DE PREÇO 🔥 Xpand Rally (PC, Steam) - R$ 2,71\n-De R$ 16,99 (-84%)\n-Promoção até 17/12\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://store.steampowered.com/app/3010/Xpand_Rally/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010/header.jpg?t=1729249898"),
     ("technotopia-steam", "🚨 BUG DE PREÇO 🔥 Technotopia (PC, Steam) - R$ 4,24\n-De R$ 16,99 (-75%)\n-Promoção até 17/12\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://store.steampowered.com/app/2825110/Technotopia/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2825110/header.jpg?t=1769408118"),
+    ("momodora-reverie-steam", "🚨 BUG DE PREÇO 🔥 Momodora: Reverie Under The Moonlight (PC, Steam) - R$ 3,99\n-De R$ 19,99 (-80%)\n-Promoção até 14/12\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://store.steampowered.com/app/428550/Momodora_Reverie_Under_The_Moonlight/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/428550/header.jpg?t=1734415917"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
