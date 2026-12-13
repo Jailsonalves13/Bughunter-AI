@@ -1679,6 +1679,8 @@ CUPONS = [
     ("EMMELI", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 25,00 OFF em compras acima de R$ 119,00\n\nCupom para copiar:\n`EMMELI`\n\nCupom novo de hoje (12/12) — ative em um produto da lista antes que esgote.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 12/12/2026 (busca rápida 19:18) — Nerd Ofertas post 160021 de hoje às 19:17, lido ao vivo; código novo, não está no bot nem na lista negra. PRIEVELLYN4 Shopee R$ 10 de cashback em compras de R$ 40. Validade não informada no post — texto diz só "cupom novo de hoje (12/12)". Próximo cupom ML R$ 40 em R$ 199 (post 160020) NÃO entrou: sem código divulgado, não dá para verificar/postar copiável — entra quando o código sair.
     ("PRIEVELLYN4", "🔥 Cupom Shopee\n\n🏷️ R$ 10,00 de cashback em compras de R$ 40,00\n\nCupom para copiar:\n`PRIEVELLYN4`\n\nCupom novo de hoje (12/12) — resgate antes que esgote.\n\nResgate aqui\nhttps://s.shopee.com.br/70AlZWfj1A\n\n🛒 Link do Carrinho: https://s.shopee.com.br/7KnbyAmn8b"),
+    # Novo 12/12/2026 (busca rápida 22:03) — PEGAOSWITCH conferido AO VIVO na página oficial de cupons do KaBuM! às 22:05-22:07: R$ 100 OFF em consoles selecionados, 1 por CPF, enquanto durarem os cupons (sem data exibida). Não estava no bot. Descartados: Nerd 160046/160047 cupons Shopee sem código (só link do canal — mesmo padrão rejeitado antes); CINEKABUM/MONITOR10/10KABUM não aparecem na página oficial do KaBuM! (não verificados).
+    ("PEGAOSWITCH", "🔥 Cupom KaBuM! em Consoles Selecionados\n\n🏷️ R$ 100,00 OFF em consoles selecionados\n\nCupom para copiar:\n`PEGAOSWITCH`\n\nVálido enquanto durarem os cupons — 1 por CPF, aplique no carrinho.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/"),
 ]
 
 
