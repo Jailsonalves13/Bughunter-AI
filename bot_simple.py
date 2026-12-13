@@ -1312,6 +1312,7 @@ PRODUTOS = [
     ("mixer-processador-amvox-apr400", "🚨 BUG DE PREÇO 🔥 Mixer/Processador de Alimentos 2 em 1 Amvox APR 400 2 veloc. 400W Triturador e Processador - R$ 49,90\n-De R$ 179,90\n-Variação 127V (220V esgotada)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://shopee.com.br/product/806378220/18299097923", "https://down-br.img.susercontent.com/file/br-11134207-81ztn-mkjigz64zrwg9a"),
     # Novo 12/12/2026 (busca rápida 21:24) — Nerd Ofertas sem post novo após 160044 (21:00, MELIRC = mesma oferta do BTMELI já no bot, não entrou); Deep Rock Galactic Steam conferido AO VIVO na página 21:25-21:29 (R$ 22,19, De R$ 73,99, -70%, promoção até 17/12) + foto header da própria página do jogo (app 548430, arte Season 07). Link direto Steam, sem afiliado de terceiros. Cupons ML/Shopee/Amazon/KaBuM achados hoje já estão no bot ou foram rejeitados antes como mesma oferta.
     ("deep-rock-galactic-steam", "🚨 BUG DE PREÇO 🔥 Deep Rock Galactic (PC, Steam) - R$ 22,19\n-De R$ 73,99\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/548430/Deep_Rock_Galactic/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/6af5eee1b5ac1cdb9ddc6fb6400d285cfdc34056/header_alt_assets_31_portuguese.jpg?t=1796390924"),
+    ("slime-rancher-steam", "🚨 BUG DE PREÇO 🔥 Slime Rancher (PC, Steam) - R$ 11,99\n-De R$ 59,99 (-80%)\n-Promoção termina 13/12, ~15h\n\nhttps://store.steampowered.com/app/433340/Slime_Rancher/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/433340/header.jpg?t=1758651509"),
 ]
 
 
