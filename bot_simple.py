@@ -1330,6 +1330,10 @@ PRODUTOS = [
     # Novos 12/12/2026 (busca rápida 22:23) — Nerd Ofertas sem post novo acima de 160047 (22:02, cupom Shopee VIP sem código, já processado); jogos Steam conferidos AO VIVO nas páginas 22:25-22:26 (preço/De/desconto/término e capa header da própria página conferida visualmente). Cupons ML/Shopee de hoje já no bot ou sem código verificável.
     ("blasphemous-steam", "🚨 BUG DE PREÇO 🔥 Blasphemous (PC, Steam) - R$ 13,39\n-De R$ 133,90 (-90%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/774361/Blasphemous/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368"),
     ("inscryption-steam", "🚨 BUG DE PREÇO 🔥 Inscryption (PC, Steam) - R$ 12,49\n-De R$ 49,99 (-75%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/1092790/Inscryption/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925"),
+    # Novos 12/12/2026 (busca rápida 22:29) — Nerd Ofertas sem post novo acima de 160047 (22:02); jogos Steam conferidos AO VIVO 22:31-22:34 (preço/De/desconto/término e capa header conferida visualmente, título na arte). theHunter descartado: R$ 59,99 sem desconto ao vivo.
+    ("tribes-of-midgard-steam", "🚨 BUG DE PREÇO 🔥 Tribes of Midgard (PC, Steam) - R$ 9,99\n-De R$ 39,99 (-75%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/858820/Tribes_of_Midgard/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858820/header.jpg?t=1781819055"),
+    ("mega-man-11-steam", "🚨 BUG DE PREÇO 🔥 Mega Man 11 (PC, Steam) - R$ 19,35\n-De R$ 129,00 (-85%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/742300/Mega_Man_11/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/742300/header.jpg?t=1787717265"),
+    ("resident-evil-2-steam", "🚨 BUG DE PREÇO 🔥 Resident Evil 2 (PC, Steam) - R$ 33,80\n-De R$ 169,00 (-80%)\n-Promoção até 17/12\n\nhttps://store.steampowered.com/app/883710/Resident_Evil_2/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/883710/header.jpg?t=1779433152"),
 ]
 
 
