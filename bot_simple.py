@@ -2625,11 +2625,19 @@ def loja_do_cupom(texto):
 def proximo_aviso(idx_produto):
     """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None, foto_produto_ou_None) ou (None, idx, None, None, None) se tudo já foi enviado.
     NADA repete: produto e cupom, uma vez só.
-    Ordem do MAIS NOVO para o mais antigo: o cupom/produto novo sai na velocidade da luz, sem esperar a fila. NÃO mudar esta ordem.
+    PRIORIDADE DO DONO (14/12/2026): cupons e bugs de preço SEMPRE na frente dos produtos normais
+    (cupom estava chegando atrasado). Ordem: 1º cupom mais novo, 2º BUG DE PREÇO mais novo,
+    3º produto normal mais novo. Dentro de cada grupo, do MAIS NOVO para o mais antigo,
+    sem esperar a fila. NÃO mudar esta ordem.
     FOTO DO PRODUTO: o produto pode ter um 3º elemento com a URL da foto (og:image da página, capturada quando o produto foi adicionado). O bot NÃO busca a foto na hora de enviar: a página do ML barra o servidor com captcha/login e a API pública dá 403 — por isso a foto tem que vir gravada no item."""
     for codigo, texto in reversed(CUPONS):
         if not cupom_ja_enviado(codigo):
             return texto, idx_produto, codigo, None, None
+    for item in reversed(PRODUTOS):
+        pid, texto = item[0], item[1]
+        if "BUG DE PREÇO" in texto and not produto_ja_enviado(pid):
+            foto = item[2] if len(item) > 2 else None
+            return texto, idx_produto, None, pid, foto
     for item in reversed(PRODUTOS):
         pid, texto = item[0], item[1]
         foto = item[2] if len(item) > 2 else None
@@ -2699,20 +2707,26 @@ def aplicar_link_afiliado_shopee(texto):
 
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
-    Primeiro aviso 5 segundos depois de ligar, depois 1x a cada 10 segundos, em rodízio.
-    NÃO mudar este intervalo: o dono pediu entrega rápida (outros grupos mandam vários cupons de uma vez)."""
-    print("Avisos automáticos ligados: primeiro em 5s, depois a cada 10s", flush=True)
+    Primeiro aviso 5 segundos depois de ligar. Produto normal: 1x a cada 10 segundos.
+    PRIORIDADE DO DONO (14/12/2026): cupom e BUG DE PREÇO furam a fila e saem NA HORA,
+    sem esperar os 10 segundos (cupom estava chegando atrasado). A fila é conferida a cada 2s."""
+    print("Avisos automáticos ligados: primeiro em 5s, normal a cada 10s, cupom/bug na hora", flush=True)
     time.sleep(5)
     idx = 0
+    ultimo_envio = 0
     while True:
         try:
             inscritos = listar_inscritos()
             if inscritos:
                 texto, idx, codigo_cupom, pid_produto, foto_produto = proximo_aviso(idx)
                 if texto is None:
-                    print("Tudo já enviado uma vez só: aguardando novos produtos/cupons, sem repetir", flush=True)
-                    time.sleep(10)
+                    time.sleep(2)
                     continue
+                prioritario = bool(codigo_cupom) or "BUG DE PREÇO" in texto
+                if not prioritario and time.time() - ultimo_envio < 10:
+                    time.sleep(2)
+                    continue
+                ultimo_envio = time.time()
                 if codigo_cupom:
                     marcar_cupom_enviado(codigo_cupom)
                     print(f"Cupom enviado uma vez só: {codigo_cupom} - não vai repetir", flush=True)
@@ -2747,7 +2761,7 @@ def auto_poster(tg):
                 print("Avisos automáticos: ninguém inscrito ainda, aguardando /start", flush=True)
         except Exception as e:
             print(f"Erro no auto_poster: {e}", flush=True)
-        time.sleep(10)
+        time.sleep(2)
 
 def salvar_alerta(user_id, produto, preco):
     con = sqlite3.connect(DB_PATH)
