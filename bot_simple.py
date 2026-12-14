@@ -2384,6 +2384,12 @@ CUPONS = [
     ("JBL25", "🔥 Cupom KaBuM! em Produtos JBL\n\n🏷️ 25% OFF em produtos JBL selecionados\n\nCupom para copiar:\n`JBL25`\n\nVálido até 14/12/2026 — aplique no carrinho antes que esgote.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/"),
     # Novo 14/12/2026 (busca rápida 00:02) — cupom ML da meia-noite: Nerd Ofertas anunciou 13/12 à noite "Próximo Cupom Mercado Livre R$ 40 OFF em R$ 199, resgate válido até 23h59 para utilizar após a meia-noite" (post 160093) e o código 4EMELI foi publicado à 00:00 de 14/12 pelo @cupons-do-dia (Bluesky, 2026-12-14T03:00Z) com os mesmos termos; Baixou Preço e Mangás Lu confirmaram a mesma oferta na noite de 13/12 (uso válido 14/12 00h). Código novo, não está no bot nem na lista negra. Link de resgate de outro afiliado NÃO postado — resgate na página limpa de cupons do ML. Kit Fran Love Combo R$ 31,12 do Nerd descartado: mesmo kit já enviado (love-kit-franciny-ehlke-shopee). VANTAGEMHOJE/EQUILIBRIOML válidos só em 13/12 — vencidos, fora.
     ("4EMELI", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\nCupom para copiar:\n`4EMELI`\n\nCupom novo de hoje (14/12), liberado à meia-noite — ative em um produto da lista antes que esgote.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novos 14/12/2026 (pedido do dono 00:07) — cupons Shopee Tech sem código, resgate pelo link.
+    # O link que ele mandou era de outro afiliado (an_18341740613) e NÃO é postado: o marcador
+    # {{SHOPEE_AFILIADO:...}} vira, na hora do envio, o link curto de afiliado do próprio Jailson
+    # gerado pela API oficial (generateShortLink) apontando para a página limpa da Shopee.
+    ("SHOPEE-TECH-100-999-1412", "🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom novo de hoje (14/12) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/espaco-tecnologia}}"),
+    ("SHOPEE-TECH-50-450-1412", "🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 50,00 OFF em compras acima de R$ 450,00\n\nCupom novo de hoje (14/12) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}"),
 ]
 
 
@@ -2532,6 +2538,42 @@ def corrigir_link_ml(texto):
         return url + sep + ML_TAG
     return re.sub(r"https?://\S+", fix_url, texto)
 
+_cache_link_shopee = {}
+
+def aplicar_link_afiliado_shopee(texto):
+    """AUTOCORREÇÃO na hora do envio: marcador {{SHOPEE_AFILIADO:<url limpa da Shopee>}}
+    vira o link curto de afiliado do Jailson, gerado pela API oficial da Shopee
+    (generateShortLink) com as credenciais dele. Assim cupom sem código sai com o
+    link de resgate DELE, nunca com link de outro afiliado. Se a API falhar, sai a
+    URL limpa da Shopee (sem afiliado nenhum). NÃO remover."""
+    if "{{SHOPEE_AFILIADO:" not in texto:
+        return texto
+    app_id = os.environ.get("SHOPEE_APP_ID", "").strip()
+    secret = os.environ.get("SHOPEE_APP_SECRET", "").strip()
+    def troca(m):
+        url_limpa = m.group(1).strip()
+        if url_limpa in _cache_link_shopee:
+            return _cache_link_shopee[url_limpa]
+        link = url_limpa
+        if app_id and secret:
+            try:
+                query = ("mutation { generateShortLink(input: { originUrl: "
+                         + json.dumps(url_limpa) + " }) { shortLink } }")
+                resp = _shopee_query(app_id, secret, query)
+                curto = (((resp.get("data") or {}).get("generateShortLink") or {})
+                         .get("shortLink"))
+                if curto and "shopee" in curto:
+                    link = curto
+                    print(f"Link de afiliado Shopee gerado para {url_limpa}", flush=True)
+                else:
+                    print(f"Shopee generateShortLink sem shortLink p/ {url_limpa}: "
+                          f"{str(resp)[:200]}", flush=True)
+            except Exception as e:
+                print(f"Shopee generateShortLink falhou p/ {url_limpa}: {e}", flush=True)
+        _cache_link_shopee[url_limpa] = link
+        return link
+    return re.sub(r"\{\{SHOPEE_AFILIADO:([^}]+)\}\}", troca, texto)
+
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
     Primeiro aviso 5 segundos depois de ligar, depois 1x a cada 10 segundos, em rodízio.
@@ -2551,6 +2593,8 @@ def auto_poster(tg):
                 if codigo_cupom:
                     marcar_cupom_enviado(codigo_cupom)
                     print(f"Cupom enviado uma vez só: {codigo_cupom} - não vai repetir", flush=True)
+                # Autocorreção na hora do envio: marcador Shopee vira o link de afiliado do Jailson.
+                texto = aplicar_link_afiliado_shopee(texto)
                 if pid_produto:
                     # Autocorreção na hora do envio: garante a etiqueta de afiliado do Jailson no link ML.
                     texto = corrigir_link_ml(texto)
