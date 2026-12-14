@@ -2777,11 +2777,15 @@ import unicodedata
 # (itemId no SQLite + nome já existente em PRODUTOS + blocklist).
 
 SHOPEE_KEYWORDS = [
+    "celular", "smartphone", "maquina de lavar", "geladeira", "fogao",
+    "smart tv", "notebook", "iphone", "samsung galaxy", "xiaomi",
     "fone bluetooth", "smartwatch", "air fryer", "panela eletrica",
     "tenis corrida", "perfume importado", "skincare", "maquiagem",
     "cadeira gamer", "teclado mecanico", "mouse gamer", "controle ps5",
     "aspirador robo", "ventilador", "mochila", "relogio masculino",
     "vestido feminino", "kit ferramentas", "power bank", "caixa de som",
+    "micro-ondas", "ar condicionado", "aspirador de po", "liquidificador",
+    "cafeteira", "sofa", "colchao", "guarda-roupa", "bicicleta", "patinete eletrico",
 ]
 
 # Produtos que o dono mandou nunca postar (comparação por nome normalizado).
