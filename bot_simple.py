@@ -1919,6 +1919,12 @@ PRODUTOS = [
     ("fallout-3-game-of-the-year-edition-gog", "🚨 BUG DE PREÇO 🔥 Fallout 3: Game of the Year Edition (PC, GOG) - R$ 9,99\n-De R$ 39,99 (-75%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/fallout_3_game_of_the_year_edition", "https://images.gog-statics.com/ba4ee4cbc04910b91f58115d2dbb5a0fecb6819b7d8abe6176e6300e9200ca48_product_tile_extended_432x243.webp"),
     ("star-wars-knights-of-the-old-republic-2-gog", "🔥 STAR WARS Knights of the Old Republic II: The Sith Lords (PC, GOG) - R$ 16,49\n-De R$ 32,99 (-50%)\n-Promoção até 03/01/2027\n\nhttps://www.gog.com/en/game/star_wars_knights_of_the_old_republic_ii_the_sith_lords", "https://images.gog-statics.com/a5764bc4f089ed5616cfa22c1426f3f808b58e2d48f6a7b8f61ab774531a2643_product_tile_extended_432x243.webp"),
     ("the-elder-scrolls-v-skyrim-special-edition-gog", "🚨 BUG DE PREÇO 🔥 The Elder Scrolls V: Skyrim Special Edition (PC, GOG) - R$ 29,79\n-De R$ 149,00 (-80%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/the_elder_scrolls_v_skyrim_special_edition", "https://images.gog-statics.com/7a75d49946cb5ff732f0a889f44dd49fb3bede3ad7212c84b7c34a6d29aeff77_product_tile_extended_432x243.webp"),
+    # Novos 13/12/2026 (busca rápida 20:52) — Nerd Ofertas até post 160091, sem post novo aproveitável; cupons recentes já no bot ou repetições (PEGAESSEDESCONTO/POUPAAGORA/COMPRINHASML/MELIOFF18/MELI21/RNMELI/NKMELI). GOG Winter Sale conferidos AO VIVO 20:53-21:01 nas páginas oficiais em R$ (preço/De/desconto/término 03/01/2027) + capas oficiais da própria GOG abertas e conferidas visualmente (Romancing SaGa 2: logo branco e "2" laranja, elmo dourado; Trials of Mana: heróis anime e fadinha, logo; Octopath Traveler: oito viajantes sobre mapa sépia, título sem "II"; Sleeping Dogs Definitive: protagonista tatuado c/ machadinhas em Hong Kong, brasão e faixa DEFINITIVE EDITION; Rayman Origins: Rayman e Globox em fundo amarelo, logo — produtos certos). Nenhum dos 5 estava no bot. Links diretos GOG, sem afiliado de terceiros.
+    ("romancing-saga-2-gog", "🚨 BUG DE PREÇO 🔥 Romancing SaGa 2 (PC, GOG) - R$ 9,49\n-De R$ 47,49 (-80%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/romancing_saga_2", "https://images.gog-statics.com/520155baa8c21078199dc4a4fd3d527ccb1ab6abacad9002bc4a471541e46c78_product_tile_extended_432x243.webp"),
+    ("trials-of-mana-gog", "🚨 BUG DE PREÇO 🔥 Trials of Mana (PC, GOG) - R$ 47,99\n-De R$ 159,99 (-70%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/trials_of_mana", "https://images.gog-statics.com/bb1971178dced5bf12b8c1a3c460cdb36c78512465719e0ac6484b06124ada3e_product_tile_extended_432x243.webp"),
+    ("octopath-traveler-gog", "🚨 BUG DE PREÇO 🔥 OCTOPATH TRAVELER (PC, GOG) - R$ 68,09\n-De R$ 226,99 (-70%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/octopath_traveler", "https://images.gog-statics.com/18a1b2f8a2a641631320c21bb5f710712c6258a3ad16f4e753e71a7f57afb2bf_product_tile_extended_432x243.webp"),
+    ("sleeping-dogs-definitive-edition-gog", "🚨 BUG DE PREÇO 🔥 Sleeping Dogs: Definitive Edition (PC, GOG) - R$ 8,39\n-De R$ 55,99 (-85%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/sleeping_dogs_definitive_edition", "https://images.gog-statics.com/809c14faae9bdd30d35f5a8e75b8abc7227b33aebdd06517f56fe400cb5a24e7_product_tile_extended_432x243.webp"),
+    ("rayman-origins-gog", "🚨 BUG DE PREÇO 🔥 Rayman Origins (PC, GOG) - R$ 17,99\n-De R$ 59,99 (-70%)\n-Promoção até 03/01/2027\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.gog.com/en/game/rayman_origins", "https://images.gog-statics.com/e6d3961aa89d2e9a297e40aea8a23b2ea9a82b7c9b6ceee345140d6133a665b4_product_tile_extended_432x243.webp"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -2705,59 +2711,210 @@ def responder(tg, chat_id, user_id, texto, username=None):
     tg.send(chat_id, "Posso buscar pra você. Use /buscar <produto> ou me mande assim:\n`fone 299 99` (nome, preço original, preço atual)")
 
 
-def testar_shopee_api():
-    """Teste único de conexão com a Shopee Affiliate Open API (13/12/2026).
+import unicodedata
 
-    Só loga o resultado — não posta nada no Telegram e nunca loga
-    App ID, Secret, assinatura ou offerLink. Credenciais vêm das
-    Railway Variables (SHOPEE_APP_ID / SHOPEE_APP_SECRET).
-    """
+# ---------- Feed automático Shopee (Affiliate Open API) ----------
+# Polling a cada 60s: posta ofertas novas da Shopee com o offerLink já
+# carimbado com o afiliado do Jailson, sem depender de busca/deploy.
+# Regras do dono: desconto >= 40% (senão não posta), >= 70% = BUG DE
+# PREÇO com aviso de cancelamento, foto obrigatória, nunca repetir
+# (itemId no SQLite + nome já existente em PRODUTOS + blocklist).
+
+SHOPEE_KEYWORDS = [
+    "fone bluetooth", "smartwatch", "air fryer", "panela eletrica",
+    "tenis corrida", "perfume importado", "skincare", "maquiagem",
+    "cadeira gamer", "teclado mecanico", "mouse gamer", "controle ps5",
+    "aspirador robo", "ventilador", "mochila", "relogio masculino",
+    "vestido feminino", "kit ferramentas", "power bank", "caixa de som",
+]
+
+# Produtos que o dono mandou nunca postar (comparação por nome normalizado).
+SHOPEE_BLOCKLIST = [
+    "escorredor de louca 19 pratos",
+    "caixinha de som al-006",
+    "caixinha de som bluetooth al 006",
+    "mop spray",
+    "lixeira suspensa",
+    "mini chapinha",
+    "mochila notebook",
+    "liquidificador philco",
+    "nivea labial",
+]
+
+def _normalizar_nome(texto):
+    texto = unicodedata.normalize("NFKD", str(texto or ""))
+    texto = "".join(c for c in texto if not unicodedata.combining(c))
+    texto = re.sub(r"[^a-z0-9 ]+", " ", texto.lower())
+    return re.sub(r"\s+", " ", texto).strip()
+
+def _nomes_produtos_existentes():
+    nomes = set()
+    for item in PRODUTOS:
+        texto = item[1] if len(item) > 1 else ""
+        primeira = texto.split("\n")[0]
+        primeira = re.sub(r"🔥|🚨|BUG DE PREÇO", "", primeira)
+        primeira = re.sub(r"\s*-\s*R\$.*$", "", primeira)
+        nome = _normalizar_nome(primeira)
+        if len(nome) >= 8:
+            nomes.add(nome)
+    return nomes
+
+def _shopee_query(app_id, secret, query):
+    payload = json.dumps({"query": query}, separators=(",", ":"))
+    timestamp = str(int(time.time()))
+    assinatura = hashlib.sha256(
+        (app_id + timestamp + payload + secret).encode("utf-8")).hexdigest()
+    req = urllib.request.Request(
+        "https://open-api.affiliate.shopee.com.br/graphql",
+        data=payload.encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "Authorization": (f"SHA256 Credential={app_id}, "
+                              f"Timestamp={timestamp}, Signature={assinatura}"),
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
+def _desconto_pct(valor):
+    """priceDiscountRate pode vir como 50, '50', '50%' ou fração 0.5."""
+    try:
+        v = float(str(valor).strip().rstrip("%"))
+    except (TypeError, ValueError):
+        return None
+    if 0 < v <= 1:
+        v *= 100
+    return v
+
+def _preco_br(valor):
+    v = float(valor)
+    return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+def feed_shopee(tg):
     app_id = os.environ.get("SHOPEE_APP_ID", "").strip()
     secret = os.environ.get("SHOPEE_APP_SECRET", "").strip()
     if not app_id or not secret:
-        print("Shopee API: variáveis ausentes", flush=True)
+        print("Shopee feed: variáveis ausentes, feed desligado", flush=True)
         return
 
     def limpar(texto):
-        # Garante que nenhum erro ecoado pela API vaze credencial no log.
         return str(texto).replace(app_id, "***").replace(secret, "***")[:300]
 
     try:
-        query = ("query { productOfferV2(page: 1, limit: 5, sortType: 2) "
-                 "{ nodes { itemId productName priceMin offerLink } "
-                 "pageInfo { page limit hasNextPage } } }")
-        payload = json.dumps({"query": query}, separators=(",", ":"))
-        timestamp = str(int(time.time()))
-        assinatura = hashlib.sha256(
-            (app_id + timestamp + payload + secret).encode("utf-8")).hexdigest()
-        req = urllib.request.Request(
-            "https://open-api.affiliate.shopee.com.br/graphql",
-            data=payload.encode("utf-8"),
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": (f"SHA256 Credential={app_id}, "
-                                  f"Timestamp={timestamp}, Signature={assinatura}"),
-            },
-            method="POST",
+        con = sqlite3.connect(DB_PATH)
+        con.execute(
+            """CREATE TABLE IF NOT EXISTS shopee_feed_enviados (
+                item_id TEXT PRIMARY KEY,
+                nome TEXT, preco TEXT, enviado_em TEXT
+            )"""
         )
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            corpo = resp.read().decode("utf-8", "replace")
-        dados = json.loads(corpo)
-        if dados.get("errors"):
-            msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
-            print(f"Shopee API ERRO: {msgs}", flush=True)
-            return
-        nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
-        print(f"Shopee API OK: {len(nodes)} ofertas recebidas", flush=True)
-    except urllib.error.HTTPError as e:
-        detalhe = ""
-        try:
-            detalhe = limpar(e.read().decode("utf-8", "replace"))
-        except Exception:
-            pass
-        print(f"Shopee API ERRO: HTTP {e.code} {detalhe}", flush=True)
+        con.commit()
+        con.close()
     except Exception as e:
-        print(f"Shopee API ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
+        print(f"Shopee feed ERRO ao criar tabela: {limpar(e)}", flush=True)
+        return
+
+    nomes_existentes = _nomes_produtos_existentes()
+    print("Shopee feed ativo: polling a cada 60s, máx. 3 produtos/ciclo", flush=True)
+    time.sleep(20)
+    ciclo = 0
+    while True:
+        try:
+            keyword = SHOPEE_KEYWORDS[ciclo % len(SHOPEE_KEYWORDS)]
+            ciclo += 1
+            query = (
+                'query { productOfferV2(page: 1, limit: 50, sortType: 2, '
+                f'keyword: {json.dumps(keyword)}) '
+                '{ nodes { itemId productName imageUrl priceMin priceMax '
+                'priceDiscountRate offerLink sales ratingStar commissionRate } '
+                'pageInfo { page limit hasNextPage } } }'
+            )
+            dados = _shopee_query(app_id, secret, query)
+            if dados.get("errors"):
+                msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
+                print(f"Shopee feed ERRO API: {msgs}", flush=True)
+                time.sleep(60)
+                continue
+            nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+
+            con = sqlite3.connect(DB_PATH)
+            ja_postados = {r[0] for r in con.execute(
+                "SELECT item_id FROM shopee_feed_enviados").fetchall()}
+            con.close()
+
+            candidatos = []
+            for n in nodes:
+                item_id = str(n.get("itemId") or "")
+                nome = (n.get("productName") or "").strip()
+                foto = (n.get("imageUrl") or "").strip()
+                link = (n.get("offerLink") or "").strip()
+                desconto = _desconto_pct(n.get("priceDiscountRate"))
+                if not item_id or not nome or not foto or not link:
+                    continue
+                if desconto is None or desconto < 40:
+                    continue
+                try:
+                    preco = float(n.get("priceMin"))
+                except (TypeError, ValueError):
+                    continue
+                if preco <= 0 or item_id in ja_postados:
+                    continue
+                nome_norm = _normalizar_nome(nome)
+                if any(b in nome_norm for b in SHOPEE_BLOCKLIST):
+                    continue
+                if nome_norm in nomes_existentes:
+                    continue
+                if any(len(e) >= 12 and (e in nome_norm or nome_norm in e)
+                       for e in nomes_existentes):
+                    continue
+                candidatos.append((desconto, n.get("sales") or 0, item_id,
+                                   nome, foto, link, preco))
+
+            candidatos.sort(key=lambda c: (c[0], c[1]), reverse=True)
+            postados = 0
+            for desconto, _sales, item_id, nome, foto, link, preco in candidatos:
+                if postados >= 3:
+                    break
+                inscritos = listar_inscritos()
+                if not inscritos:
+                    break
+                nome_limpo = nome.replace("*", "").replace("`", "")[:180].strip()
+                if desconto >= 70:
+                    texto = (f"🚨 BUG DE PREÇO\n"
+                             f"🔥 {nome_limpo} - R$ {_preco_br(preco)}\n"
+                             f"-Pode ser erro de preço e ser cancelado — corre!\n\n"
+                             f"{link}")
+                else:
+                    texto = f"🔥 {nome_limpo} - R$ {_preco_br(preco)}\n\n{link}"
+                # Marca ANTES de enviar: nunca repetir, mesmo se cair no meio.
+                con = sqlite3.connect(DB_PATH)
+                con.execute(
+                    "INSERT OR IGNORE INTO shopee_feed_enviados "
+                    "(item_id, nome, preco, enviado_em) VALUES (?, ?, ?, ?)",
+                    (item_id, nome_limpo, str(preco), datetime.now().isoformat()),
+                )
+                con.commit()
+                con.close()
+                nomes_existentes.add(_normalizar_nome(nome))
+                for user_id in inscritos:
+                    try:
+                        try:
+                            tg.send_photo(user_id, foto, texto)
+                        except Exception:
+                            tg.send(user_id, texto)
+                    except Exception as e:
+                        print(f"Shopee feed: erro ao enviar para {user_id}: {limpar(e)}",
+                              flush=True)
+                    time.sleep(1)
+                postados += 1
+                print(f"Shopee feed postou: {nome_limpo[:60]} "
+                      f"R$ {_preco_br(preco)} (-{desconto:.0f}%)", flush=True)
+            print(f"Shopee feed: '{keyword}' {len(nodes)} ofertas, "
+                  f"{len(candidatos)} candidatas, {postados} postadas", flush=True)
+        except Exception as e:
+            print(f"Shopee feed ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
+        time.sleep(60)
 
 def main():
     os.environ["NO_PROXY"] = "localhost,127.0.0.1"
@@ -2776,7 +2933,7 @@ def main():
         print(f"Aviso getMe: {e}", flush=True)
     tg.delete_webhook()
     threading.Thread(target=auto_poster, args=(tg,), daemon=True).start()
-    threading.Thread(target=testar_shopee_api, daemon=True).start()
+    threading.Thread(target=feed_shopee, args=(tg,), daemon=True).start()
 
     offset = None
     while True:
