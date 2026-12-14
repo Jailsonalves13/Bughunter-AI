@@ -5,6 +5,7 @@ do proxy deste ambiente. É a versão que fica ligada aqui para teste.
 
 Mesmos comandos da v1: /start /buscar /cupons /alerta /meusalertas /ofertas
 """
+import hashlib
 import json
 import os
 import re
@@ -2703,6 +2704,61 @@ def responder(tg, chat_id, user_id, texto, username=None):
 
     tg.send(chat_id, "Posso buscar pra você. Use /buscar <produto> ou me mande assim:\n`fone 299 99` (nome, preço original, preço atual)")
 
+
+def testar_shopee_api():
+    """Teste único de conexão com a Shopee Affiliate Open API (13/12/2026).
+
+    Só loga o resultado — não posta nada no Telegram e nunca loga
+    App ID, Secret, assinatura ou offerLink. Credenciais vêm das
+    Railway Variables (SHOPEE_APP_ID / SHOPEE_APP_SECRET).
+    """
+    app_id = os.environ.get("SHOPEE_APP_ID", "").strip()
+    secret = os.environ.get("SHOPEE_APP_SECRET", "").strip()
+    if not app_id or not secret:
+        print("Shopee API: variáveis ausentes", flush=True)
+        return
+
+    def limpar(texto):
+        # Garante que nenhum erro ecoado pela API vaze credencial no log.
+        return str(texto).replace(app_id, "***").replace(secret, "***")[:300]
+
+    try:
+        query = ("query { productOfferV2(page: 1, limit: 5, sortType: 2) "
+                 "{ nodes { itemId productName priceMin offerLink } "
+                 "pageInfo { page limit hasNextPage } } }")
+        payload = json.dumps({"query": query}, separators=(",", ":"))
+        timestamp = str(int(time.time()))
+        assinatura = hashlib.sha256(
+            (app_id + timestamp + payload + secret).encode("utf-8")).hexdigest()
+        req = urllib.request.Request(
+            "https://open-api.affiliate.shopee.com.br/graphql",
+            data=payload.encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": (f"SHA256 Credential={app_id}, "
+                                  f"Timestamp={timestamp}, Signature={assinatura}"),
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            corpo = resp.read().decode("utf-8", "replace")
+        dados = json.loads(corpo)
+        if dados.get("errors"):
+            msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
+            print(f"Shopee API ERRO: {msgs}", flush=True)
+            return
+        nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+        print(f"Shopee API OK: {len(nodes)} ofertas recebidas", flush=True)
+    except urllib.error.HTTPError as e:
+        detalhe = ""
+        try:
+            detalhe = limpar(e.read().decode("utf-8", "replace"))
+        except Exception:
+            pass
+        print(f"Shopee API ERRO: HTTP {e.code} {detalhe}", flush=True)
+    except Exception as e:
+        print(f"Shopee API ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
+
 def main():
     os.environ["NO_PROXY"] = "localhost,127.0.0.1"
     os.environ["no_proxy"] = "localhost,127.0.0.1"
@@ -2720,6 +2776,7 @@ def main():
         print(f"Aviso getMe: {e}", flush=True)
     tg.delete_webhook()
     threading.Thread(target=auto_poster, args=(tg,), daemon=True).start()
+    threading.Thread(target=testar_shopee_api, daemon=True).start()
 
     offset = None
     while True:
