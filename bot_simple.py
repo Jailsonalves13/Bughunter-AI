@@ -6,6 +6,7 @@ do proxy deste ambiente. É a versão que fica ligada aqui para teste.
 Mesmos comandos da v1: /start /buscar /cupons /alerta /meusalertas /ofertas
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -3432,6 +3433,255 @@ def feed_ml(tg):
         time.sleep(90)
 
 
+# ---------------------------------------------------------------------------
+# LEITOR AUTOMÁTICO DE CUPONS (dono, 14/12/2026): o bot vigia sozinho os
+# canais públicos de ofertas a cada 45s, reconhece cupom novo e posta na
+# hora, com prioridade — sem depender de Muse e sem gastar crédito.
+# Regras duras preservadas: nunca repetir (código e mesma oferta com código
+# diferente contam como repetição), nunca postar link de afiliado de outro
+# canal (resgate sai pela página oficial da loja ou com o link do Jailson),
+# código sempre entre crases. Na primeira vez que roda, só marca os posts
+# atuais como vistos — não posta nada antigo. Código permanente: NÃO remover.
+LEITOR_CANAIS = ["nerdofertas"]
+
+LEITOR_LOJAS = [
+    ("mercado livre", "Mercado Livre", "https://www.mercadolivre.com.br/cupons"),
+    ("shopee", "Shopee", None),
+    ("amazon", "Amazon", "https://www.amazon.com.br/promocoes"),
+    ("aliexpress", "AliExpress", "https://pt.aliexpress.com/"),
+    ("magalu", "Magalu", "https://www.magazineluiza.com.br/"),
+    ("magazine luiza", "Magalu", "https://www.magazineluiza.com.br/"),
+    ("kabum", "KaBuM!", "https://www.kabum.com.br/hotsite/cupons/"),
+    ("casas bahia", "Casas Bahia", "https://www.casasbahia.com.br/"),
+    ("americanas", "Americanas", "https://www.americanas.com.br/"),
+    ("centauro", "Centauro", "https://www.centauro.com.br/"),
+    ("dafiti", "Dafiti", "https://www.dafiti.com.br/"),
+    ("amobeleza", "Amobeleza", "https://www.amobeleza.com.br/"),
+    ("renner", "Renner", "https://www.lojasrenner.com.br/"),
+    ("nike", "Nike", "https://www.nike.com.br/"),
+    ("adidas", "Adidas", "https://www.adidas.com.br/"),
+    ("netshoes", "Netshoes", "https://www.netshoes.com.br/"),
+    ("ponto", "Ponto", "https://www.pontofrio.com.br/"),
+    ("extra", "Extra", "https://www.extra.com.br/"),
+]
+
+LEITOR_CODIGOS_PROIBIDOS = {
+    "MELIOFF35", "CUPOMPARAVOCE", "MELIPROMOJA", "MELIXY", "OFERTA10",
+    "OFERTAJA35", "SUPERPROMO35", "OFERTAS35", "MODA1212", "VANTAGEMHOJE",
+    "CONFEREAPROMO",
+}
+
+def _leitor_baixar(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) "
+                      "AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 "
+                      "Mobile/15E148 Safari/604.1",
+        "Accept-Language": "pt-BR,pt;q=0.9",
+    })
+    with urllib.request.urlopen(req, timeout=25) as resp:
+        return resp.read().decode("utf-8", "ignore"), resp.geturl()
+
+def _leitor_posts(pagina_html, canal):
+    """Extrai [(post_id, texto)] da página pública t.me/s/<canal>."""
+    posts = []
+    partes = re.split(r'data-post="%s/(\d+)"' % re.escape(canal), pagina_html)
+    for i in range(1, len(partes) - 1, 2):
+        pid, trecho = int(partes[i]), partes[i + 1]
+        m = re.search(r'tgme_widget_message_text[^>]*>(.*?)</div>', trecho, re.S)
+        if not m:
+            continue
+        texto = re.sub(r'<br\s*/?>', '\n', m.group(1))
+        texto = re.sub(r'<[^>]+>', '', texto)
+        texto = html.unescape(texto).strip()
+        if texto:
+            posts.append((pid, texto))
+    return posts
+
+def _leitor_loja(texto):
+    baixo = texto.lower()
+    for chave, nome, resgate in LEITOR_LOJAS:
+        if chave in baixo:
+            return nome, resgate
+    return None, None
+
+def _leitor_cupons_do_post(texto):
+    """Reconhece post de cupom (título 'Cupom/Cupons <Loja>') e extrai os
+    cupons: lista de dicts {codigo ou None, desconto, minimo, limite}.
+    Post de produto com linha 'Cupom: X' NÃO entra aqui."""
+    linhas = [l.strip() for l in texto.split("\n") if l.strip()]
+    if not linhas:
+        return []
+    titulo = " ".join(linhas[:2]).lower()
+    if "cupom" not in titulo and "cupons" not in titulo:
+        return []
+    # Cupom exclusivo de outro canal (ativador/link direto deles): não serve.
+    if "exclusivo" in titulo or "nosso link" in titulo:
+        return []
+    cupons = []
+    for linha in linhas:
+        # "🏷 Cupom: CODIGO" / "Cupom: CODIGO ou CODIGO2"
+        m = re.search(r'cupom:\s*`?([A-Za-z0-9]{4,24})`?', linha, re.I)
+        if m and "off" not in linha.lower().split("cupom:")[0][-12:]:
+            for cod in re.findall(r'[A-Z0-9]{4,24}', linha.split(":", 1)[1].upper()):
+                cupons.append({"codigo": cod, "linha": linha})
+            continue
+        # "🏷 25% OFF, limite R$ 500 OFF: CODIGO" / "15% OFF acima de R$ 200: COD"
+        m = re.search(r'(\d+%\s*OFF|R\$\s*[\d.,]+\s*OFF)[^:]*:\s*`?([A-Z0-9]{4,24})`?',
+                      linha, re.I)
+        if m:
+            cupons.append({"codigo": m.group(2).upper(), "linha": linha})
+    if cupons:
+        # desconto/mínimo do post valem para os códigos sem linha própria
+        desc = re.search(r'(R\$\s*[\d.,]+|\d+%)\s*OFF', texto, re.I)
+        minimo = re.search(r'(?:acima de|em|comprando mais de|a partir de)\s*R\$\s*([\d.]+(?:,\d{2})?)',
+                           texto, re.I)
+        for c in cupons:
+            d = re.search(r'(R\$\s*[\d.,]+|\d+%)\s*OFF', c["linha"], re.I)
+            c["desconto"] = (d.group(1) if d else (desc.group(1) if desc else "")).replace(" ", "")
+            mn = re.search(r'(?:acima de|em|comprando mais de|a partir de)\s*R\$\s*([\d.]+(?:,\d{2})?)',
+                           c["linha"], re.I) or minimo
+            c["minimo"] = mn.group(1) if mn else ""
+            lim = re.search(r'limite\s*R\$\s*([\d.]+(?:,\d{2})?)', c["linha"], re.I)
+            c["limite"] = lim.group(1) if lim else ""
+        return cupons
+    # Cupom sem código (resgate por link): só Shopee, pela regra do dono.
+    loja, _ = _leitor_loja(texto)
+    if loja == "Shopee" and "resgate" in texto.lower():
+        desc = re.search(r'(R\$\s*[\d.,]+|\d+%)\s*OFF', texto, re.I)
+        minimo = re.search(r'(?:acima de|em)\s*R\$\s*([\d.]+(?:,\d{2})?)', texto, re.I)
+        link = re.search(r'https?://s\.shopee\.com\.br/\S+', texto)
+        if desc and link:
+            return [{"codigo": None, "linha": "",
+                     "desconto": desc.group(1).replace(" ", ""),
+                     "minimo": minimo.group(1) if minimo else "",
+                     "limite": "", "link_resgate": link.group(0)}]
+    return []
+
+def leitor_cupons(tg):
+    try:
+        con = sqlite3.connect(DB_PATH)
+        con.execute("""CREATE TABLE IF NOT EXISTS leitor_estado (
+            canal TEXT PRIMARY KEY, ultimo_post INTEGER)""")
+        con.execute("""CREATE TABLE IF NOT EXISTS leitor_cupons_enviados (
+            chave TEXT PRIMARY KEY, enviado_em TEXT)""")
+        con.commit()
+        con.close()
+    except Exception as e:
+        print(f"Leitor de cupons ERRO ao criar tabelas: {e}", flush=True)
+        return
+    # Códigos que já estão no bot (busca do Muse) nunca repetem pelo leitor.
+    codigos_no_bot = set()
+    for _cid, texto in CUPONS:
+        codigos_no_bot.update(re.findall(r'`([A-Z0-9]{4,24})`', texto))
+    print("Leitor de cupons ativo: canais públicos a cada 45s, sem Muse", flush=True)
+    time.sleep(30)
+    while True:
+        for canal in LEITOR_CANAIS:
+            try:
+                pagina, _ = _leitor_baixar(f"https://t.me/s/{canal}")
+                posts = _leitor_posts(pagina, canal)
+                if not posts:
+                    continue
+                con = sqlite3.connect(DB_PATH)
+                row = con.execute("SELECT ultimo_post FROM leitor_estado WHERE canal=?",
+                                  (canal,)).fetchone()
+                ultimo = row[0] if row else None
+                maior = max(p for p, _ in posts)
+                if ultimo is None:
+                    # Primeira vez: só marca como visto, não posta nada antigo.
+                    con.execute("INSERT OR REPLACE INTO leitor_estado VALUES (?, ?)",
+                                (canal, maior))
+                    con.commit()
+                    con.close()
+                    print(f"Leitor de cupons: {canal} inicializado no post {maior}",
+                          flush=True)
+                    continue
+                novos = [(p, t) for p, t in posts if p > ultimo]
+                con.execute("INSERT OR REPLACE INTO leitor_estado VALUES (?, ?)",
+                            (canal, maior))
+                con.commit()
+                con.close()
+                for pid, texto in sorted(novos):
+                    loja, resgate_padrao = _leitor_loja(texto)
+                    for cupom in _leitor_cupons_do_post(texto):
+                        codigo = cupom["codigo"]
+                        if codigo and (codigo in LEITOR_CODIGOS_PROIBIDOS
+                                       or codigo in codigos_no_bot):
+                            continue
+                        # Mesma oferta com código diferente = repetição.
+                        chave_oferta = (f"{loja}|{cupom['desconto']}|{cupom['minimo']}"
+                                        f"|{cupom['limite']}")
+                        chave_codigo = f"codigo|{codigo}" if codigo else chave_oferta
+                        con = sqlite3.connect(DB_PATH)
+                        ja = con.execute(
+                            "SELECT 1 FROM leitor_cupons_enviados WHERE chave IN (?, ?)",
+                            (chave_codigo, chave_oferta)).fetchone()
+                        if ja:
+                            con.close()
+                            continue
+                        # Marca ANTES de enviar: nunca repetir.
+                        con.execute("INSERT OR IGNORE INTO leitor_cupons_enviados "
+                                    "VALUES (?, ?)",
+                                    (chave_codigo, datetime.now().isoformat()))
+                        con.execute("INSERT OR IGNORE INTO leitor_cupons_enviados "
+                                    "VALUES (?, ?)",
+                                    (chave_oferta, datetime.now().isoformat()))
+                        con.commit()
+                        con.close()
+                        inscritos = listar_inscritos()
+                        if not inscritos:
+                            continue
+                        desc = cupom["desconto"]
+                        cond = f" em R$ {cupom['minimo']}" if cupom["minimo"] else ""
+                        if cupom["limite"]:
+                            cond += f", limite R$ {cupom['limite']} OFF"
+                        if codigo:
+                            linha_desc = f"🏷️ {desc} OFF{cond}\n" if desc else ""
+                            corpo = (f"🔥 Cupom {loja or 'Loja'}\n\n"
+                                     f"{linha_desc}"
+                                     f"🏷️ Cupom: `{codigo}`\n")
+                            if resgate_padrao:
+                                corpo += f"\nResgate aqui:\n{resgate_padrao}"
+                        else:
+                            # Shopee sem código: resolve até a página limpa e
+                            # posta com o link de afiliado do Jailson.
+                            try:
+                                _pag, final = _leitor_baixar(cupom["link_resgate"])
+                            except Exception:
+                                final = ""
+                            limpa = final.split("?")[0] if "shopee.com.br" in final else ""
+                            if not limpa:
+                                continue
+                            corpo = (f"🔥 Cupom Shopee\n\n"
+                                     f"🏷️ {desc} OFF{cond}\n"
+                                     f"-Resgate o cupom no link abaixo — o desconto "
+                                     f"só aparece depois de resgatar\n\n"
+                                     f"Resgate aqui:\n"
+                                     f"{{{{SHOPEE_AFILIADO:{limpa}}}}}")
+                        corpo = aplicar_link_afiliado_shopee(corpo)
+                        corpo = corrigir_link_amazon(corpo)
+                        foto = FOTOS_LOJA.get(loja or "")
+                        for user_id in inscritos:
+                            try:
+                                if foto:
+                                    try:
+                                        tg.send_photo(user_id, foto, corpo)
+                                    except Exception:
+                                        tg.send(user_id, corpo)
+                                else:
+                                    tg.send(user_id, corpo)
+                            except Exception as e:
+                                print(f"Leitor de cupons: erro p/ {user_id}: {e}",
+                                      flush=True)
+                            time.sleep(1)
+                        print(f"Leitor de cupons postou: {loja} {codigo or 'resgate'} "
+                              f"{desc} OFF{cond} (post {pid} de {canal})", flush=True)
+            except Exception as e:
+                print(f"Leitor de cupons ERRO {canal}: {type(e).__name__}: {e}",
+                      flush=True)
+        time.sleep(45)
+
+
 def main():
     os.environ["NO_PROXY"] = "localhost,127.0.0.1"
     os.environ["no_proxy"] = "localhost,127.0.0.1"
@@ -3451,6 +3701,7 @@ def main():
     threading.Thread(target=auto_poster, args=(tg,), daemon=True).start()
     threading.Thread(target=feed_shopee, args=(tg,), daemon=True).start()
     threading.Thread(target=feed_ml, args=(tg,), daemon=True).start()
+    threading.Thread(target=leitor_cupons, args=(tg,), daemon=True).start()
 
     offset = None
     while True:
