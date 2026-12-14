@@ -3578,8 +3578,18 @@ def leitor_cupons(tg):
         return
     # Códigos que já estão no bot (busca do Muse) nunca repetem pelo leitor.
     codigos_no_bot = set()
+    ofertas_no_bot = set()
     for _cid, texto in CUPONS:
         codigos_no_bot.update(re.findall(r'`([A-Z0-9]{4,24})`', texto))
+        loja_c, _ = _leitor_loja(texto)
+        d = re.search(r'(R\$\s*[\d.]+(?:,\d{2})?|\d+%)\s*OFF', texto, re.I)
+        mn = re.search(r'(?:acima de|em|comprando mais de|a partir de)\s*R\$\s*([\d.]+(?:,\d{2})?)',
+                       texto, re.I)
+        lim = re.search(r'limite\s*R\$\s*([\d.]+(?:,\d{2})?)', texto, re.I)
+        if loja_c and d:
+            ofertas_no_bot.add(f"{loja_c}|{d.group(1).replace(' ', '')}|"
+                               f"{mn.group(1) if mn else ''}|"
+                               f"{lim.group(1) if lim else ''}")
     print("Leitor de cupons ativo: canais públicos a cada 45s, sem Muse", flush=True)
     time.sleep(30)
     while True:
@@ -3619,6 +3629,8 @@ def leitor_cupons(tg):
                         chave_oferta = (f"{loja}|{cupom['desconto']}|{cupom['minimo']}"
                                         f"|{cupom['limite']}")
                         chave_codigo = f"codigo|{codigo}" if codigo else chave_oferta
+                        if chave_oferta in ofertas_no_bot:
+                            continue
                         con = sqlite3.connect(DB_PATH)
                         ja = con.execute(
                             "SELECT 1 FROM leitor_cupons_enviados WHERE chave IN (?, ?)",
