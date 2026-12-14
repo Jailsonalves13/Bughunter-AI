@@ -2711,210 +2711,59 @@ def responder(tg, chat_id, user_id, texto, username=None):
     tg.send(chat_id, "Posso buscar pra você. Use /buscar <produto> ou me mande assim:\n`fone 299 99` (nome, preço original, preço atual)")
 
 
-import unicodedata
+def testar_shopee_api():
+    """Teste único de conexão com a Shopee Affiliate Open API (13/12/2026).
 
-# ---------- Feed automático Shopee (Affiliate Open API) ----------
-# Polling a cada 60s: posta ofertas novas da Shopee com o offerLink já
-# carimbado com o afiliado do Jailson, sem depender de busca/deploy.
-# Regras do dono: desconto >= 40% (senão não posta), >= 70% = BUG DE
-# PREÇO com aviso de cancelamento, foto obrigatória, nunca repetir
-# (itemId no SQLite + nome já existente em PRODUTOS + blocklist).
-
-SHOPEE_KEYWORDS = [
-    "fone bluetooth", "smartwatch", "air fryer", "panela eletrica",
-    "tenis corrida", "perfume importado", "skincare", "maquiagem",
-    "cadeira gamer", "teclado mecanico", "mouse gamer", "controle ps5",
-    "aspirador robo", "ventilador", "mochila", "relogio masculino",
-    "vestido feminino", "kit ferramentas", "power bank", "caixa de som",
-]
-
-# Produtos que o dono mandou nunca postar (comparação por nome normalizado).
-SHOPEE_BLOCKLIST = [
-    "escorredor de louca 19 pratos",
-    "caixinha de som al-006",
-    "caixinha de som bluetooth al 006",
-    "mop spray",
-    "lixeira suspensa",
-    "mini chapinha",
-    "mochila notebook",
-    "liquidificador philco",
-    "nivea labial",
-]
-
-def _normalizar_nome(texto):
-    texto = unicodedata.normalize("NFKD", str(texto or ""))
-    texto = "".join(c for c in texto if not unicodedata.combining(c))
-    texto = re.sub(r"[^a-z0-9 ]+", " ", texto.lower())
-    return re.sub(r"\s+", " ", texto).strip()
-
-def _nomes_produtos_existentes():
-    nomes = set()
-    for item in PRODUTOS:
-        texto = item[1] if len(item) > 1 else ""
-        primeira = texto.split("\n")[0]
-        primeira = re.sub(r"🔥|🚨|BUG DE PREÇO", "", primeira)
-        primeira = re.sub(r"\s*-\s*R\$.*$", "", primeira)
-        nome = _normalizar_nome(primeira)
-        if len(nome) >= 8:
-            nomes.add(nome)
-    return nomes
-
-def _shopee_query(app_id, secret, query):
-    payload = json.dumps({"query": query}, separators=(",", ":"))
-    timestamp = str(int(time.time()))
-    assinatura = hashlib.sha256(
-        (app_id + timestamp + payload + secret).encode("utf-8")).hexdigest()
-    req = urllib.request.Request(
-        "https://open-api.affiliate.shopee.com.br/graphql",
-        data=payload.encode("utf-8"),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": (f"SHA256 Credential={app_id}, "
-                              f"Timestamp={timestamp}, Signature={assinatura}"),
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8", "replace"))
-
-def _desconto_pct(valor):
-    """priceDiscountRate pode vir como 50, '50', '50%' ou fração 0.5."""
-    try:
-        v = float(str(valor).strip().rstrip("%"))
-    except (TypeError, ValueError):
-        return None
-    if 0 < v <= 1:
-        v *= 100
-    return v
-
-def _preco_br(valor):
-    v = float(valor)
-    return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
-
-def feed_shopee(tg):
+    Só loga o resultado — não posta nada no Telegram e nunca loga
+    App ID, Secret, assinatura ou offerLink. Credenciais vêm das
+    Railway Variables (SHOPEE_APP_ID / SHOPEE_APP_SECRET).
+    """
     app_id = os.environ.get("SHOPEE_APP_ID", "").strip()
     secret = os.environ.get("SHOPEE_APP_SECRET", "").strip()
     if not app_id or not secret:
-        print("Shopee feed: variáveis ausentes, feed desligado", flush=True)
+        print("Shopee API: variáveis ausentes", flush=True)
         return
 
     def limpar(texto):
+        # Garante que nenhum erro ecoado pela API vaze credencial no log.
         return str(texto).replace(app_id, "***").replace(secret, "***")[:300]
 
     try:
-        con = sqlite3.connect(DB_PATH)
-        con.execute(
-            """CREATE TABLE IF NOT EXISTS shopee_feed_enviados (
-                item_id TEXT PRIMARY KEY,
-                nome TEXT, preco TEXT, enviado_em TEXT
-            )"""
+        query = ("query { productOfferV2(page: 1, limit: 5, sortType: 2) "
+                 "{ nodes { itemId productName priceMin offerLink } "
+                 "pageInfo { page limit hasNextPage } } }")
+        payload = json.dumps({"query": query}, separators=(",", ":"))
+        timestamp = str(int(time.time()))
+        assinatura = hashlib.sha256(
+            (app_id + timestamp + payload + secret).encode("utf-8")).hexdigest()
+        req = urllib.request.Request(
+            "https://open-api.affiliate.shopee.com.br/graphql",
+            data=payload.encode("utf-8"),
+            headers={
+                "Content-Type": "application/json",
+                "Authorization": (f"SHA256 Credential={app_id}, "
+                                  f"Timestamp={timestamp}, Signature={assinatura}"),
+            },
+            method="POST",
         )
-        con.commit()
-        con.close()
-    except Exception as e:
-        print(f"Shopee feed ERRO ao criar tabela: {limpar(e)}", flush=True)
-        return
-
-    nomes_existentes = _nomes_produtos_existentes()
-    print("Shopee feed ativo: polling a cada 60s, máx. 3 produtos/ciclo", flush=True)
-    time.sleep(20)
-    ciclo = 0
-    while True:
+        with urllib.request.urlopen(req, timeout=30) as resp:
+            corpo = resp.read().decode("utf-8", "replace")
+        dados = json.loads(corpo)
+        if dados.get("errors"):
+            msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
+            print(f"Shopee API ERRO: {msgs}", flush=True)
+            return
+        nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+        print(f"Shopee API OK: {len(nodes)} ofertas recebidas", flush=True)
+    except urllib.error.HTTPError as e:
+        detalhe = ""
         try:
-            keyword = SHOPEE_KEYWORDS[ciclo % len(SHOPEE_KEYWORDS)]
-            ciclo += 1
-            query = (
-                'query { productOfferV2(page: 1, limit: 50, sortType: 2, '
-                f'keyword: {json.dumps(keyword)}) '
-                '{ nodes { itemId productName imageUrl priceMin priceMax '
-                'priceDiscountRate offerLink sales ratingStar commissionRate } '
-                'pageInfo { page limit hasNextPage } } }'
-            )
-            dados = _shopee_query(app_id, secret, query)
-            if dados.get("errors"):
-                msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
-                print(f"Shopee feed ERRO API: {msgs}", flush=True)
-                time.sleep(60)
-                continue
-            nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
-
-            con = sqlite3.connect(DB_PATH)
-            ja_postados = {r[0] for r in con.execute(
-                "SELECT item_id FROM shopee_feed_enviados").fetchall()}
-            con.close()
-
-            candidatos = []
-            for n in nodes:
-                item_id = str(n.get("itemId") or "")
-                nome = (n.get("productName") or "").strip()
-                foto = (n.get("imageUrl") or "").strip()
-                link = (n.get("offerLink") or "").strip()
-                desconto = _desconto_pct(n.get("priceDiscountRate"))
-                if not item_id or not nome or not foto or not link:
-                    continue
-                if desconto is None or desconto < 40:
-                    continue
-                try:
-                    preco = float(n.get("priceMin"))
-                except (TypeError, ValueError):
-                    continue
-                if preco <= 0 or item_id in ja_postados:
-                    continue
-                nome_norm = _normalizar_nome(nome)
-                if any(b in nome_norm for b in SHOPEE_BLOCKLIST):
-                    continue
-                if nome_norm in nomes_existentes:
-                    continue
-                if any(len(e) >= 12 and (e in nome_norm or nome_norm in e)
-                       for e in nomes_existentes):
-                    continue
-                candidatos.append((desconto, n.get("sales") or 0, item_id,
-                                   nome, foto, link, preco))
-
-            candidatos.sort(key=lambda c: (c[0], c[1]), reverse=True)
-            postados = 0
-            for desconto, _sales, item_id, nome, foto, link, preco in candidatos:
-                if postados >= 3:
-                    break
-                inscritos = listar_inscritos()
-                if not inscritos:
-                    break
-                nome_limpo = nome.replace("*", "").replace("`", "")[:180].strip()
-                if desconto >= 70:
-                    texto = (f"🚨 BUG DE PREÇO\n"
-                             f"🔥 {nome_limpo} - R$ {_preco_br(preco)}\n"
-                             f"-Pode ser erro de preço e ser cancelado — corre!\n\n"
-                             f"{link}")
-                else:
-                    texto = f"🔥 {nome_limpo} - R$ {_preco_br(preco)}\n\n{link}"
-                # Marca ANTES de enviar: nunca repetir, mesmo se cair no meio.
-                con = sqlite3.connect(DB_PATH)
-                con.execute(
-                    "INSERT OR IGNORE INTO shopee_feed_enviados "
-                    "(item_id, nome, preco, enviado_em) VALUES (?, ?, ?, ?)",
-                    (item_id, nome_limpo, str(preco), datetime.now().isoformat()),
-                )
-                con.commit()
-                con.close()
-                nomes_existentes.add(_normalizar_nome(nome))
-                for user_id in inscritos:
-                    try:
-                        try:
-                            tg.send_photo(user_id, foto, texto)
-                        except Exception:
-                            tg.send(user_id, texto)
-                    except Exception as e:
-                        print(f"Shopee feed: erro ao enviar para {user_id}: {limpar(e)}",
-                              flush=True)
-                    time.sleep(1)
-                postados += 1
-                print(f"Shopee feed postou: {nome_limpo[:60]} "
-                      f"R$ {_preco_br(preco)} (-{desconto:.0f}%)", flush=True)
-            print(f"Shopee feed: '{keyword}' {len(nodes)} ofertas, "
-                  f"{len(candidatos)} candidatas, {postados} postadas", flush=True)
-        except Exception as e:
-            print(f"Shopee feed ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
-        time.sleep(60)
+            detalhe = limpar(e.read().decode("utf-8", "replace"))
+        except Exception:
+            pass
+        print(f"Shopee API ERRO: HTTP {e.code} {detalhe}", flush=True)
+    except Exception as e:
+        print(f"Shopee API ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
 
 def main():
     os.environ["NO_PROXY"] = "localhost,127.0.0.1"
@@ -2933,7 +2782,7 @@ def main():
         print(f"Aviso getMe: {e}", flush=True)
     tg.delete_webhook()
     threading.Thread(target=auto_poster, args=(tg,), daemon=True).start()
-    threading.Thread(target=feed_shopee, args=(tg,), daemon=True).start()
+    threading.Thread(target=testar_shopee_api, daemon=True).start()
 
     offset = None
     while True:
