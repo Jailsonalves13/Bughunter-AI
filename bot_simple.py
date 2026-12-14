@@ -2858,6 +2858,20 @@ def corrigir_link_amazon(texto):
         return url + sep + AMAZON_TAG
     return re.sub(r"https?://\S+", fix_url, texto)
 
+def corrigir_link_kabum(texto):
+    """AUTOCORREÇÃO na hora do envio: todo link kabum.com.br num aviso sai como
+    deep link da Awin com o publisher ID do Jailson (3188369) e o anunciante
+    Kabum BR (17729), para gerar comissão dele. Link já da Awin fica como está.
+    Conta Awin criada em 14/12/2026; participação no Kabum BR em análise.
+    NÃO remover."""
+    def fix_url(m):
+        url = m.group(0)
+        if "kabum.com.br" not in url or "awin1.com" in url:
+            return url
+        return ("https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3188369&ued="
+                + urllib.parse.quote(url, safe=""))
+    return re.sub(r"https?://\S+", fix_url, texto)
+
 _cache_link_shopee = {}
 
 def aplicar_link_afiliado_shopee(texto):
@@ -2923,6 +2937,8 @@ def auto_poster(tg):
                 texto = aplicar_link_afiliado_shopee(texto)
                 # Autocorreção na hora do envio: etiqueta de Associado Amazon do Jailson.
                 texto = corrigir_link_amazon(texto)
+                # Autocorreção na hora do envio: link KaBuM! vira deep link Awin do Jailson.
+                texto = corrigir_link_kabum(texto)
                 if pid_produto:
                     # Autocorreção na hora do envio: garante a etiqueta de afiliado do Jailson no link ML.
                     texto = corrigir_link_ml(texto)
@@ -3794,6 +3810,7 @@ def leitor_cupons(tg):
                                      f"{{{{SHOPEE_AFILIADO:{limpa}}}}}")
                         corpo = aplicar_link_afiliado_shopee(corpo)
                         corpo = corrigir_link_amazon(corpo)
+                        corpo = corrigir_link_kabum(corpo)
                         foto = FOTOS_LOJA.get(loja or "")
                         for user_id in inscritos:
                             try:
