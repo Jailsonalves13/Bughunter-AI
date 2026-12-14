@@ -2700,6 +2700,25 @@ def corrigir_link_ml(texto):
         return url + sep + ML_TAG
     return re.sub(r"https?://\S+", fix_url, texto)
 
+AMAZON_TAG = "tag=bughunterai-20"
+
+def corrigir_link_amazon(texto):
+    """AUTOCORREÇÃO na hora do envio: todo link da Amazon num aviso tem que
+    sair com a etiqueta de Associado do Jailson (bughunterai-20, conta criada
+    em 14/12/2026). Se o link não tem etiqueta, ou tem a de outro afiliado,
+    corrige sozinho. NÃO remover."""
+    def fix_url(m):
+        url = m.group(0)
+        if "amazon.com.br" not in url:
+            return url
+        url = re.sub(r"([?&])tag=[^&\s]*", r"\1", url)
+        url = re.sub(r"[?&]+$", "", url)
+        if "?" not in url and "&" in url:
+            url = url.replace("&", "?", 1)
+        sep = "&" if "?" in url else "?"
+        return url + sep + AMAZON_TAG
+    return re.sub(r"https?://\S+", fix_url, texto)
+
 _cache_link_shopee = {}
 
 def aplicar_link_afiliado_shopee(texto):
@@ -2763,6 +2782,8 @@ def auto_poster(tg):
                     print(f"Cupom enviado uma vez só: {codigo_cupom} - não vai repetir", flush=True)
                 # Autocorreção na hora do envio: marcador Shopee vira o link de afiliado do Jailson.
                 texto = aplicar_link_afiliado_shopee(texto)
+                # Autocorreção na hora do envio: etiqueta de Associado Amazon do Jailson.
+                texto = corrigir_link_amazon(texto)
                 if pid_produto:
                     # Autocorreção na hora do envio: garante a etiqueta de afiliado do Jailson no link ML.
                     texto = corrigir_link_ml(texto)
