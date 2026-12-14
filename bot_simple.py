@@ -3157,27 +3157,31 @@ def feed_shopee(tg):
         return
 
     nomes_existentes = _nomes_produtos_existentes()
-    print("Shopee feed ativo: polling a cada 60s, máx. 3 produtos/ciclo", flush=True)
+    print("Shopee feed ativo: polling a cada 60s, 5 categorias/ciclo, máx. 3 produtos/ciclo", flush=True)
     time.sleep(20)
     ciclo = 0
     while True:
         try:
-            keyword = SHOPEE_KEYWORDS[ciclo % len(SHOPEE_KEYWORDS)]
-            ciclo += 1
-            query = (
-                'query { productOfferV2(page: 1, limit: 50, sortType: 2, '
-                f'keyword: {json.dumps(keyword)}) '
-                '{ nodes { itemId productName imageUrl priceMin priceMax '
-                'priceDiscountRate offerLink sales ratingStar commissionRate } '
-                'pageInfo { page limit hasNextPage } } }'
-            )
-            dados = _shopee_query(app_id, secret, query)
-            if dados.get("errors"):
-                msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
-                print(f"Shopee feed ERRO API: {msgs}", flush=True)
-                time.sleep(60)
-                continue
-            nodes = ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
+            # Dono (14/12/2026): 5 categorias por minuto — volta completa nas
+            # 150 categorias em 30 min (antes 2h30), mantendo máx. 3 postados/min.
+            keywords = [SHOPEE_KEYWORDS[(ciclo + i) % len(SHOPEE_KEYWORDS)]
+                        for i in range(5)]
+            ciclo += 5
+            nodes = []
+            for keyword in keywords:
+                query = (
+                    'query { productOfferV2(page: 1, limit: 50, sortType: 2, '
+                    f'keyword: {json.dumps(keyword)}) '
+                    '{ nodes { itemId productName imageUrl priceMin priceMax '
+                    'priceDiscountRate offerLink sales ratingStar commissionRate } '
+                    'pageInfo { page limit hasNextPage } } }'
+                )
+                dados = _shopee_query(app_id, secret, query)
+                if dados.get("errors"):
+                    msgs = "; ".join(limpar(e.get("message", e)) for e in dados["errors"])
+                    print(f"Shopee feed ERRO API '{keyword}': {msgs}", flush=True)
+                    continue
+                nodes += ((dados.get("data") or {}).get("productOfferV2") or {}).get("nodes") or []
 
             con = sqlite3.connect(DB_PATH)
             ja_postados = {r[0] for r in con.execute(
@@ -3185,8 +3189,12 @@ def feed_shopee(tg):
             con.close()
 
             candidatos = []
+            vistos_ciclo = set()
             for n in nodes:
                 item_id = str(n.get("itemId") or "")
+                if item_id in vistos_ciclo:
+                    continue
+                vistos_ciclo.add(item_id)
                 nome = (n.get("productName") or "").strip()
                 foto = (n.get("imageUrl") or "").strip()
                 link = (n.get("offerLink") or "").strip()
@@ -3251,7 +3259,7 @@ def feed_shopee(tg):
                 postados += 1
                 print(f"Shopee feed postou: {nome_limpo[:60]} "
                       f"R$ {_preco_br(preco)} (-{desconto:.0f}%)", flush=True)
-            print(f"Shopee feed: '{keyword}' {len(nodes)} ofertas, "
+            print(f"Shopee feed: {keywords} {len(nodes)} ofertas, "
                   f"{len(candidatos)} candidatas, {postados} postadas", flush=True)
         except Exception as e:
             print(f"Shopee feed ERRO: {type(e).__name__}: {limpar(e)}", flush=True)
