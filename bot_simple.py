@@ -3572,6 +3572,15 @@ def feed_shopee(tg):
                 nome TEXT, preco TEXT, enviado_em TEXT
             )"""
         )
+        # Posição da rotação de categorias persistida em /data: sem isso,
+        # todo redeploy (a busca rápida sobe item a cada poucos minutos)
+        # reiniciava o ciclo em 0 e o feed só consultava as primeiras
+        # categorias da lista, nunca chegando ao resto da loja.
+        con.execute(
+            """CREATE TABLE IF NOT EXISTS shopee_feed_estado (
+                chave TEXT PRIMARY KEY, valor INTEGER
+            )"""
+        )
         con.commit()
         con.close()
     except Exception as e:
@@ -3579,18 +3588,46 @@ def feed_shopee(tg):
         return
 
     nomes_existentes = _nomes_produtos_existentes()
-    print("Shopee feed ativo: polling a cada 60s, 5 categorias/ciclo, máx. 3 produtos/ciclo", flush=True)
-    time.sleep(20)
     ciclo = 0
+    try:
+        con = sqlite3.connect(DB_PATH)
+        row = con.execute(
+            "SELECT valor FROM shopee_feed_estado WHERE chave='ciclo'"
+        ).fetchone()
+        con.close()
+        if row:
+            ciclo = int(row[0]) % len(SHOPEE_KEYWORDS)
+    except Exception as e:
+        print(f"Shopee feed: sem posição salva, começa do 0: {limpar(e)}", flush=True)
+    print("Shopee feed ativo: polling a cada 60s, 5 categorias/ciclo, "
+          f"máx. 3 produtos/ciclo, retomando da categoria {ciclo}", flush=True)
+    time.sleep(20)
     while True:
         try:
             # Dono (14/12/2026): 5 categorias por minuto — volta completa nas
             # 150 categorias em 30 min (antes 2h30), mantendo máx. 3 postados/min.
             keywords = [SHOPEE_KEYWORDS[(ciclo + i) % len(SHOPEE_KEYWORDS)]
                         for i in range(5)]
-            ciclo += 5
+            ciclo = (ciclo + 5) % len(SHOPEE_KEYWORDS)
+            # Grava a próxima posição ANTES de consultar: se um redeploy
+            # matar o processo no meio do ciclo, o próximo boot continua
+            # de onde parou em vez de repetir as mesmas 5 categorias.
+            try:
+                con = sqlite3.connect(DB_PATH)
+                con.execute(
+                    "INSERT OR REPLACE INTO shopee_feed_estado VALUES ('ciclo', ?)",
+                    (ciclo,),
+                )
+                con.commit()
+                con.close()
+            except Exception as e:
+                print(f"Shopee feed: erro ao salvar posição: {limpar(e)}", flush=True)
             nodes = []
-            for keyword in keywords:
+            for indice, keyword in enumerate(keywords):
+                if indice:
+                    # Espaça as 5 consultas do ciclo (antes iam em rajada,
+                    # sem pausa, a cada restart) para não forçar a API.
+                    time.sleep(2)
                 query = (
                     'query { productOfferV2(page: 1, limit: 50, sortType: 2, '
                     f'keyword: {json.dumps(keyword)}) '
