@@ -2562,6 +2562,8 @@ PRODUTOS = [
     ("shampoo-john-frieda-go-blonder-245ml-amazon", "🔥 Shampoo John Frieda Go Blonder Lightening 245ml - R$ 23,36\n-De R$ 84,15 (-72%)\n-No Pix (R$ 24,59 no cartão)\n\nhttps://www.amazon.com.br/dp/B01KZNQICA", "https://m.media-amazon.com/images/I/61-cb0nd6xL._AC_SL1000_.jpg"),
     ("shampoo-john-frieda-lux-vol-250ml-amazon", "🔥 Shampoo John Frieda Luxurious Volume Touchably Full 250ml - R$ 21,78\n-De R$ 70,95 (-69%)\n-No Pix (R$ 22,69 no cartão)\n\nhttps://www.amazon.com.br/dp/B001BAFQOS", "https://m.media-amazon.com/images/I/61GmOqaA3CL._AC_SL1000_.jpg"),
     ("perfume-maryaj-asrar-100ml-amazon", "🔥 Perfume Maryaj Asrar Eau de Parfum 100ml - R$ 89,32\n-De R$ 239,40 (-63%)\n-No Pix (R$ 94,02 no cartão, 3x sem juros)\n\nhttps://www.amazon.com.br/dp/B0FPCNF4DL", "https://m.media-amazon.com/images/I/61i82xcgTbL._AC_SL1000_.jpg"),
+    # Novo 15/12/2026 (busca rápida 17:23) — Nerd Ofertas post 160236 (17:23), único post novo desde 160235, sem cupom/bug. Amazon conferida via curl iPhone na página dp/ ~17:24: De R$ 99,99 por R$ 31,73 (-68%). Foto principal da própria página baixada e conferida visualmente (caixa Connect 4 Hasbro Games — produto certo). Link dp/ limpo, sem tag de terceiros; etiqueta Amazon do Jailson aplicada no envio por corrigir_link_amazon.
+    ("jogo-connect-4-hasbro-amazon", "🔥 Jogo Connect 4 Hasbro Games (2025) - R$ 31,73\n-De R$ 99,99 (-68%)\n\nhttps://www.amazon.com.br/dp/B0GCB145P5", "https://m.media-amazon.com/images/I/81PWhZ3N-qL._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
