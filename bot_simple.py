@@ -3681,6 +3681,7 @@ CUPONS = [
     ("VARI15", "🔥 Cupom Amazon em Itens Variados — exclusivo Prime\n\n🏷️ 15% OFF em itens variados selecionados\n\nCupom para copiar:\n`VARI15`\n\nCupom novo de hoje (17/12), válido até 31/12/2026 às 23:55, exclusivo para membros Prime — resgate na lista e adicione 1 produto ao carrinho, o desconto de 15% só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A2XP1CIS0VK79D"),
     ("POTTER15", "🔥 Cupom Amazon em Harry Potter — só no app\n\n🏷️ 15% OFF em produtos Harry Potter selecionados\n\nCupom para copiar:\n`POTTER15`\n\nCupom novo de hoje (17/12), só no app — resgate na lista pelo app e adicione 1 produto ao carrinho, o desconto de 15% só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A36UB2GF5GHDEL"),
     ("15OFFCEIA", "🔥 Cupom Amazon em Ceia de Natal — exclusivo Prime\n\n🏷️ 15% OFF em itens de ceia de Natal selecionados\n\nCupom para copiar:\n`15OFFCEIA`\n\nCupom novo de hoje (17/12), exclusivo para membros Prime — resgate na lista e adicione 1 produto ao carrinho, o desconto de 15% só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A69DS786I3EZW"),
+    ("LOOKCEA", "🔥 Cupom C&A em Selecionados\n\n🏷️ 30% OFF sem valor mínimo\n\nCupom para copiar:\n`LOOKCEA`\n\nCupom novo de hoje (17/12) em itens selecionados — aplique na sacola antes que esgote, o desconto só aparece depois de aplicar o cupom.\n\nResgate aqui\nhttps://www.cea.com.br/geral/oferta-especial"),
 ]
 
 
