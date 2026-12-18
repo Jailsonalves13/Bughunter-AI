@@ -3354,6 +3354,8 @@ PRODUTOS = [
     ("the-witness-steam", "🚨 BUG DE PREÇO\n🔥 The Witness (PC, Steam) - R$ 18,24\n-De R$ 72,99 (-75%)\n-⚠️ Pode ser erro de preço e o pedido pode ser cancelado\n\nhttps://store.steampowered.com/app/210970/The_Witness/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/header.jpg?t=1720810823"),
     ("pizza-tower-steam", "🔥 Pizza Tower (PC, Steam) - R$ 18,49\n-De R$ 36,99 (-50%)\n\nhttps://store.steampowered.com/app/2231450/Pizza_Tower/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2231450/header.jpg?t=1732516978"),
     ("tunic-steam", "🔥 TUNIC (PC, Steam) - R$ 44,49\n-De R$ 88,99 (-50%)\n\nhttps://store.steampowered.com/app/553420/TUNIC/", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553420/header.jpg?t=1783359656"),
+    # Novo 18/12/2026 (busca rápida 08:02, prioridade cupom/bug) — Nerd Ofertas lido primeiro: cupons Shopee Dia/FULL/Lojas Oficiais de hoje já no bot, nenhum cupom/bug novo verificado. Oster conferido na página Amazon (curl iPhone) ~08:05: R$ 303,92 De R$ 589,00 (-48%), foto principal conferida visualmente.
+    ("oster-multiprocessador-ompr850-220v-amazon", "🔥 Multiprocessador Oster OMPR850 7 em 1 Preto 220V - R$ 303,92\n-De R$ 589,00 (-48%)\n\nhttps://www.amazon.com.br/dp/B0CY3GX2JY", "https://m.media-amazon.com/images/I/41BrvQB+57L._AC_SL1000_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
