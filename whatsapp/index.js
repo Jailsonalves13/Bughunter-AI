@@ -44,6 +44,7 @@ import {
   priorityOf,
   sortOutboxItems,
   canSendNormal,
+  isGameItem,
 } from './helpers.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -253,6 +254,11 @@ async function processOutbox() {
   // de aquecimento pequeno, produto normal não pode consumir a vaga do cupom.
   for (const item of sortOutboxItems(items)) {
     if (shuttingDown) return;
+    if (isGameItem(item)) {
+      // Dono: WhatsApp sem jogo. Marca como enviado (pula) para nunca ir.
+      for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);
+      continue;
+    }
     if (isStale(item, config.maxAgeHours, now)) {
       // Oferta velha: marca como enviada (pula) para não reenviar nunca.
       for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);

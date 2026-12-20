@@ -214,3 +214,14 @@ export function canSendNormal({ sentToday, cap, now = new Date(), reserveFractio
   if (reserveReleased(now)) return true;
   return sentToday < normalDailyLimit(cap, reserveFraction);
 }
+
+// Dono (20/12/2026): no WhatsApp não manda jogo — economiza vaga do teto
+// para produto que paga comissão e cupom/bug. Jogo é reconhecido pelo link
+// da loja de jogo (Steam/GOG/PlayStation/Epic/Nuuvem/Xbox/Nintendo); produto
+// de loja que paga (Amazon/Shopee/ML...) segue normal, mesmo sendo jogo,
+// porque ali tem comissão. "Jogo de panelas" não é jogo: só o domínio conta.
+const GAME_STORE_RE = /(store\.steampowered\.com|steampowered\.com|gog\.com|playstation\.com|epicgames\.com|nuuvem\.com|xbox\.com|nintendo\.com)/i;
+export function isGameItem(item) {
+  if (!item || item.kind === 'cupom') return false;
+  return GAME_STORE_RE.test(item.texto ?? '');
+}
