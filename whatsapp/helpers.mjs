@@ -221,7 +221,20 @@ export function canSendNormal({ sentToday, cap, now = new Date(), reserveFractio
 // de loja que paga (Amazon/Shopee/ML...) segue normal, mesmo sendo jogo,
 // porque ali tem comissão. "Jogo de panelas" não é jogo: só o domínio conta.
 const GAME_STORE_RE = /(store\.steampowered\.com|steampowered\.com|gog\.com|playstation\.com|epicgames\.com|nuuvem\.com|xbox\.com|nintendo\.com)/i;
+const GAME_TEXT_RE = /\b(ps4|ps5|playstation|xbox series|nintendo switch)\b/i;
 export function isGameItem(item) {
   if (!item || item.kind === 'cupom') return false;
-  return GAME_STORE_RE.test(item.texto ?? '');
+  if (GAME_STORE_RE.test(item.texto ?? '')) return true;
+  // Acessório (controle/headset) não é jogo: segue no WhatsApp.
+  if (/\b(controle|headset|teclado|mouse)\b/i.test(item.texto ?? '')) return false;
+  return GAME_TEXT_RE.test(item.texto ?? '');
+}
+
+// Dono (20/12/2026): livro/mangá/HQ também não vai no WhatsApp, só Telegram.
+// Reconhecido pelo texto do aviso: livro, mangá, HQ, graphic/light novel,
+// "Vol. N"/"volume N" (série de mangá/livro) e box de livros.
+const BOOK_RE = /\b(livro|livros|mangá|manga|hq|graphic novel|light novel|box de livros|edição definitiva)\b|\bvol\.?\s*\d+|\bvolume\s+\d+/i;
+export function isBookItem(item) {
+  if (!item || item.kind === 'cupom') return false;
+  return BOOK_RE.test(item.texto ?? '');
 }
