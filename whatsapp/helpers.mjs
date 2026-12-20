@@ -233,7 +233,7 @@ export function isGameItem(item) {
 // Dono (20/12/2026): livro/mangá/HQ também não vai no WhatsApp, só Telegram.
 // Reconhecido pelo texto do aviso: livro, mangá, HQ, graphic/light novel,
 // "Vol. N"/"volume N" (série de mangá/livro) e box de livros.
-const BOOK_RE = /\b(livro|livros|mangá|manga|hq|graphic novel|light novel|box de livros|edição definitiva)\b|\bvol\.?\s*\d+|\bvolume\s+\d+/i;
+const BOOK_RE = /\b(livro|livros|mangá|manga|hq|graphic novel|light novel|box de livros|edição definitiva)\b|\bvol\.?\s*\d+|\bvolume\s+\d+|dp\/(65|85)\d{8}\b|dp\/978\d{10}\b|\/(livros?|mangas?)\//i;
 export function isBookItem(item) {
   if (!item || item.kind === 'cupom') return false;
   return BOOK_RE.test(item.texto ?? '');
