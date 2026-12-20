@@ -216,11 +216,19 @@ async function sendToRecipient(recipient, item) {
   const text = toWhatsAppText(item.texto);
   const jid = recipient.jid;
   if (item.foto) {
-    if (text.length <= 1024) {
-      await sock.sendMessage(jid, { image: { url: item.foto }, caption: text });
-    } else {
-      // Legenda do WhatsApp: no máximo 1024 caracteres.
-      await sock.sendMessage(jid, { image: { url: item.foto } });
+    try {
+      if (text.length <= 1024) {
+        await sock.sendMessage(jid, { image: { url: item.foto }, caption: text });
+      } else {
+        // Legenda do WhatsApp: no máximo 1024 caracteres.
+        await sock.sendMessage(jid, { image: { url: item.foto } });
+        await sock.sendMessage(jid, { text });
+      }
+    } catch (e) {
+      // Foto que o CDN da loja não entrega (ex.: Magalu anti-hotlink em
+      // 20/12/2026) não pode travar a fila nem disparar o disjuntor:
+      // manda o aviso em texto, igual ao fallback do Telegram.
+      log(`foto não carregou (${item.id}: ${e.message}) — enviando em texto`);
       await sock.sendMessage(jid, { text });
     }
   } else {
