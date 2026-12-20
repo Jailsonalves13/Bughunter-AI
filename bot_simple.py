@@ -4050,6 +4050,8 @@ PRODUTOS = [
     ("dove-fresh-care-pessego-leite-arroz-150ml-amazon", "🔥 Dove Antitranspirante Aerossol Fresh Care Pêssego & Leite de Arroz 150ml - R$ 13,90\n-De R$ 23,99 (-42%)\n\nhttps://www.amazon.com.br/dp/B0F4Y3G6KR", "https://m.media-amazon.com/images/I/414AhJndsRL._AC_SL1500_.jpg"),
     # Novo 20/12/2026 (busca rápida 19:46, prioridade cupom/bug) — Nerd Ofertas até post 160613; cupons ML MELIZN/ZUMELI/MELIZV já no bot. Bugs higiene R$2-7 não reproduziram ao vivo (curl UA iPhone: R$5,99-17,99, <40%); Jack Honey R$88,65 de R$144,90 (-39%), mochilas Flash/Wandinha ao vivo R$102,06/R$125,30 — descartados. Dove Beauty Finish R$13,90 de R$23,99 (-42%) ao vivo na página Amazon, foto da própria página conferida visualmente.
     ("dove-beauty-finish-150ml-amazon", "🔥 Desodorante Antitranspirante Aerosol Dove Beauty Finish Edição Limitada 150ml - R$ 13,90\n-De R$ 23,99 (-42%)\n\nhttps://www.amazon.com.br/dp/B07DKLW3ZQ", "https://m.media-amazon.com/images/I/51bDKmMfJdL._AC_SL1500_.jpg"),
+    # Novo 20/12/2026 (busca rápida 20:02, prioridade bug) — Nerd Ofertas 160607; verificado na página Amazon via curl UA iPhone: R$ 4,83, de R$ 20,30 (-76%), foto principal conferida visualmente. Demais itens de higiene do lote sem desconto confirmado na página (preço Nerd não bateu) — descartados.
+    ("nivea-derma-protect-clinical-150ml-amazon", "🚨 BUG DE PREÇO 🔥 NIVEA Desodorante Antitranspirante Aerossol Derma Protect Clinical 150ml - R$ 4,83\n-De R$ 20,30 (-76%) — pode ser erro de preço e ser cancelado, corre!\n\nhttps://www.amazon.com.br/dp/B0B89LHTP5?smid=AO0DL4XP08QGY", "https://m.media-amazon.com/images/I/31uVoSWrw6L.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
