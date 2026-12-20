@@ -4538,6 +4538,8 @@ CUPONS = [
     ("JSDNFIR", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom para copiar:\n`JSDNFIR`\n\nCupom novo de hoje (19/12) em itens selecionados — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
     # Novo 19/12/2026 (busca rápida 19:01, prioridade cupom) — Nerd Ofertas lido primeiro ao vivo, post 160560 (~19:00): Próximo Cupom Mercado Livre R$ 40 OFF em R$ 199, resgate válido até 23h59 de hoje (19/12) para utilizar após a meia-noite (20/12), sem código, resgate no app em "Cupons de Natal". Confirmado por 2 fontes de hoje ~19:00 BRT com os mesmos termos (Cupons do Dia e Crowman Tech). Oferta de hoje nunca enviada (anúncios R$40/199 anteriores eram de 09-14/12, já vencidos). Link de afiliado de terceiros não usado; resgate na página limpa de cupons ML. Nenhum bug de preço novo nos posts recentes. Produto normal não entra em rodada com cupom novo.
     ("ML-PROXIMO-40-199-1912", "🔥 Próximo Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\n⏰ Resgate agora (até 23h59 de hoje, 19/12) para usar após a meia-noite (20/12) — depois das 23h59 não dá mais para resgatar.\n\nSem código: resgate no app do Mercado Livre\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em \"Mais\" no rodapé do app\n3️⃣ Clique em \"Cupons de Natal\"\n4️⃣ Resgate o cupom\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    # Novo 19/12/2026 (busca rápida 21:59, prioridade cupom) — Nerd Ofertas lido primeiro até post 160561: cupons ML EDJKF88/IDMELI357/BDNUJEN e próximo cupom ML já no bot; Sam's Club conferido na página oficial hoje: ECOMPAR100 R$100 OFF na primeira compra online acima de R$400, campanha de Natal até 23/12/2026, código nunca enviado. Link de terceiro não usado; link oficial da campanha. Produto normal não entra em rodada com cupom novo.
+    ("ECOMPAR100", "🔥 Cupom Sam's Club em Primeira Compra Online\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 400,00\n\nCupom para copiar:\n`ECOMPAR100`\n\nCupom ativo hoje (19/12), válido até 23/12/2026 — exclusivo para a primeira compra no site ou aplicativo do Sam's Club, não vale nos clubes físicos; informe o código no carrinho e confira o desconto antes de finalizar.\n\nResgate aqui\nhttps://sejasocio.samsclub.com.br/index.php/parcerias-natal-50off-100app/"),
 ]
 
 
@@ -4763,6 +4765,27 @@ def aplicar_link_afiliado_shopee(texto):
         return link
     return re.sub(r"\{\{SHOPEE_AFILIADO:([^}]+)\}\}", troca, texto)
 
+def registrar_outbox_whatsapp(item_id, texto, foto_url=None, kind="produto"):
+    """Caixa de saída do WhatsApp (CANAL, código permanente desde 19/12/2026):
+    anexa o aviso que acabou de ser enviado no Telegram, para o serviço
+    whatsapp/ (Baileys) repassar UMA VEZ ao canal de WhatsApp do Bughunter AI.
+    NÃO envia nada — só escreve uma linha JSON em /data/whatsapp_outbox.jsonl.
+    O texto vai já com os links corrigidos (ML/Amazon/KaBuM!/Shopee) e CRU
+    (antes do md_para_html): *negrito* e `código` já são o formato do WhatsApp.
+    Se a escrita falhar, o Telegram não é afetado. Nenhuma rodada pode remover
+    esta função nem a chamada dela no auto_poster."""
+    try:
+        caminho = "/data/whatsapp_outbox.jsonl" if os.path.isdir("/data") else "whatsapp_outbox.jsonl"
+        linha = json.dumps(
+            {"id": item_id, "kind": kind, "texto": texto, "foto": foto_url or None,
+             "ts": datetime.now().isoformat()},
+            ensure_ascii=False,
+        )
+        with open(caminho, "a", encoding="utf-8") as f:
+            f.write(linha + "\n")
+    except Exception as e:
+        print(f"[whatsapp-outbox] falhou (Telegram não afetado): {e}", flush=True)
+
 def auto_poster(tg):
     """Thread que manda avisos automáticos no formato Wolf Ofertas, 24h.
     Primeiro aviso 5 segundos depois de ligar. Produto normal: 1x a cada 10 segundos.
@@ -4799,6 +4822,16 @@ def auto_poster(tg):
                     texto = corrigir_link_ml(texto)
                     marcar_produto_enviado(pid_produto)
                     print(f"Produto enviado uma vez só: {pid_produto} - não vai repetir", flush=True)
+                # CAIXA DE SAÍDA DO WHATSAPP (canal): registra o aviso que acabou
+                # de sair no Telegram para o serviço whatsapp/ repassar UMA VEZ
+                # ao canal. Uma vez por aviso, não por inscrito. Links já
+                # corrigidos acima. Não afeta o Telegram. Código permanente.
+                registrar_outbox_whatsapp(
+                    codigo_cupom or pid_produto,
+                    texto,
+                    foto_url=foto_produto if pid_produto else None,
+                    kind="cupom" if codigo_cupom else "produto",
+                )
                 for user_id in inscritos:
                     try:
                         loja = loja_do_cupom(texto) if codigo_cupom else None
