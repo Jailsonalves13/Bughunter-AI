@@ -4792,6 +4792,112 @@ def loja_do_cupom(texto):
             return loja
     return None
 
+
+# ---------------------------------------------------------------------------
+# FILTRO PERMANENTE LIVRO/JOGO (ordem do dono, 20/12/2026 13:57):
+# NÃO mandar livros nem jogos no Telegram — livro/mangá/HQ/graphic novel/
+# light novel/box de livros/edição definitiva/artbook e jogo de QUALQUER
+# loja e QUALQUER desconto (inclusive físico e -90% ou mais; a regra antiga
+# dos jogos -90% e a pendência dos livros foram substituídas por esta).
+# No WhatsApp os filtros do relay já existiam e continuam como estão.
+# Acessório de game (controle, headset, teclado, mouse, console etc.) e
+# "jogo de panelas/cama/lençol" NÃO são jogo e continuam podendo sair.
+# Cupom geral continua; cupom específico de livro/jogo não sai.
+# Tuplas antigas NÃO são removidas (evita repetição): item pendente que
+# seja livro/jogo é marcado como enviado sem postar, uma vez, no boot.
+# Nenhuma rodada pode remover este filtro nem as chamadas dele
+# (proximo_aviso/auto_poster, feed_shopee, feed_ml, leitor_cupons).
+def _texto_normalizado(texto):
+    import unicodedata as _ud
+    t = _ud.normalize("NFKD", str(texto or ""))
+    t = "".join(c for c in t if not _ud.combining(c))
+    return t.lower()
+
+def eh_livro_ou_jogo(texto):
+    """True se o aviso é livro/mangá/HQ ou jogo (qualquer loja/desconto)."""
+    bruto = str(texto or "")
+    t = _texto_normalizado(bruto)
+    # ISBN na Amazon (dp/9 dígitos+X ou dp/978...) = livro, sem exceção.
+    if re.search(r"amazon\.com\.br/dp/(?:\d{9}[\dx]|978\d{10})\b", t):
+        return True
+    # Caminho de categoria de livro na URL.
+    if re.search(r"/(?:livros?|mangas?|hqs?|quadrinhos)/", t):
+        return True
+    # Acessório/hardware e móvel de livro: não é o livro/jogo em si.
+    acessorio = re.search(
+        r"\b(controle|joystick|gamepad|headset|fone|teclado|mouse|cadeira|"
+        r"monitor|smart tv|\btv\b|ssd|hd externo|carregador|cabo|capa|case|"
+        r"suporte|base|volante|console|videogame|dock|adaptador|bateria|"
+        r"cartao de memoria|memory card|estante|prateleira|marcador de pagina|"
+        r"luminaria de leitura|kindle|leitor digital|e-reader)\b", t)
+    # Livro/mangá/HQ pelo texto.
+    livro = re.search(
+        r"\b(livros?|mangas?|hqs?|graphic novel|light novel|box de livros|"
+        r"box com \d+ livros|edicao definitiva|artbook|art book|gibis?|"
+        r"quadrinhos|volume unico)\b", t) or re.search(
+        r"\bvols?\.?\s*\d+\b|\bvolume\s+\d+\b", t)
+    if livro and not acessorio:
+        return True
+    # "Jogo de panelas/cama/lençol/talheres..." não é jogo.
+    if re.search(r"\bjogo de (panelas|cama|lencol|lencois|toalhas?|talheres|"
+                 r"copos|pratos|ferramentas|chaves|soquetes|mesa|banho|"
+                 r"sobremesa|jantar|cafe|cha|vinho|cerveja)\b", t):
+        return False
+    # Jogo explícito (inclusive tabuleiro/cartas e pré-venda de jogo).
+    if re.search(r"\b(jogos?|games?)\b[^\n]{0,40}\b(ps4|ps5|playstation|"
+                 r"xbox|nintendo|switch|console|pc|tabuleiro|cartas)\b", t) or \
+       re.search(r"\b(jogo|game)\s+(para|de)\s+(ps4|ps5|playstation|xbox|"
+                 r"nintendo|switch|console|pc|tabuleiro)\b", t) or \
+       re.search(r"\bmidia fisica\b", t):
+        return True
+    # Loja de jogo no link = jogo (acessório nessas lojas continua podendo).
+    if re.search(r"(store\.steampowered\.com|steampowered\.com|gog\.com|"
+                 r"playstation\.com|epicgames\.com|nuuvem\.com|xbox\.com|"
+                 r"nintendo\.com)", t) and not acessorio:
+        return True
+    # Jogo físico pelo texto: plataforma no título sem ser acessório/console.
+    if re.search(r"\b(ps4|ps5|playstation\s?[45]|xbox series|"
+                 r"xbox one|nintendo switch)\b", t) and not acessorio:
+        return True
+    return False
+
+def eh_cupom_livro_jogo(texto):
+    """True se o cupom é específico de livro/jogo (categoria no título).
+    Cupom geral, de acessório ou de notebook gamer continua podendo."""
+    primeira = _texto_normalizado(str(texto or "")).split("\n")[0]
+    return bool(re.search(r"\b(livros?|jogos?|games|hqs?|mangas?)\b", primeira))
+
+_filtro_livro_jogo_aplicado = False
+
+def bloquear_livros_jogos_pendentes():
+    """Marca como enviados (sem postar) os produtos/cupons pendentes que
+    sejam livro/jogo, uma vez por boot. Não registra outbox do WhatsApp."""
+    global _filtro_livro_jogo_aplicado
+    if _filtro_livro_jogo_aplicado:
+        return
+    _filtro_livro_jogo_aplicado = True
+    try:
+        con = sqlite3.connect(DB_PATH)
+        enviados_p = {r[0] for r in con.execute(
+            "SELECT produto FROM produtos_enviados").fetchall()}
+        enviados_c = {r[0] for r in con.execute(
+            "SELECT codigo FROM cupons_enviados").fetchall()}
+        con.close()
+    except Exception as e:
+        print(f"Filtro livro/jogo: erro ao ler enviados: {e}", flush=True)
+        return
+    bloqueados = 0
+    for codigo, texto in CUPONS:
+        if codigo not in enviados_c and eh_cupom_livro_jogo(texto):
+            marcar_cupom_enviado(codigo)
+            bloqueados += 1
+    for item in PRODUTOS:
+        if item[0] not in enviados_p and eh_livro_ou_jogo(item[1]):
+            marcar_produto_enviado(item[0])
+            bloqueados += 1
+    print(f"Filtro livro/jogo ativo: {bloqueados} item(ns) pendente(s) "
+          f"bloqueado(s) sem postar (ordem do dono 20/12/2026)", flush=True)
+
 def proximo_aviso(idx_produto):
     """Retorna (texto, novo_idx, codigo_cupom_ou_None, pid_produto_ou_None, foto_produto_ou_None) ou (None, idx, None, None, None) se tudo já foi enviado.
     NADA repete: produto e cupom, uma vez só.
@@ -4800,6 +4906,7 @@ def proximo_aviso(idx_produto):
     3º produto normal mais novo. Dentro de cada grupo, do MAIS NOVO para o mais antigo,
     sem esperar a fila. NÃO mudar esta ordem.
     FOTO DO PRODUTO: o produto pode ter um 3º elemento com a URL da foto (og:image da página, capturada quando o produto foi adicionado). O bot NÃO busca a foto na hora de enviar: a página do ML barra o servidor com captcha/login e a API pública dá 403 — por isso a foto tem que vir gravada no item."""
+    bloquear_livros_jogos_pendentes()
     for codigo, texto in reversed(CUPONS):
         if not cupom_ja_enviado(codigo):
             return texto, idx_produto, codigo, None, None
@@ -4935,6 +5042,7 @@ def auto_poster(tg):
     PRIORIDADE DO DONO (14/12/2026): cupom e BUG DE PREÇO furam a fila e saem NA HORA,
     sem esperar os 10 segundos (cupom estava chegando atrasado). A fila é conferida a cada 2s."""
     print("Avisos automáticos ligados: primeiro em 5s, normal a cada 10s, cupom/bug na hora", flush=True)
+    bloquear_livros_jogos_pendentes()
     time.sleep(5)
     idx = 0
     ultimo_envio = 0
@@ -5416,6 +5524,8 @@ def feed_shopee(tg):
                     continue
                 if preco <= 0 or item_id in ja_postados:
                     continue
+                if eh_livro_ou_jogo(nome + " " + link):
+                    continue
                 nome_norm = _normalizar_nome(nome)
                 if any(b in nome_norm for b in SHOPEE_BLOCKLIST):
                     continue
@@ -5580,6 +5690,8 @@ def feed_ml(tg):
                     continue
                 desconto = (1 - preco / original) * 100
                 if desconto < 40 or item_id in ja_postados:
+                    continue
+                if eh_livro_ou_jogo(nome + " " + permalink):
                     continue
                 nome_norm = _normalizar_nome(nome)
                 if any(b in nome_norm for b in SHOPEE_BLOCKLIST):
@@ -5818,6 +5930,8 @@ def leitor_cupons(tg):
                 con.commit()
                 con.close()
                 for pid, texto in sorted(novos):
+                    if eh_cupom_livro_jogo(texto[:300]):
+                        continue
                     loja, resgate_padrao = _leitor_loja(texto)
                     for cupom in _leitor_cupons_do_post(texto):
                         codigo = cupom["codigo"]
