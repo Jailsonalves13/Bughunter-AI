@@ -138,7 +138,7 @@ export function parseOutboxLine(line) {
   if (typeof obj.texto !== 'string' || !obj.texto.trim()) return null;
   return {
     id: obj.id.trim(),
-    kind: obj.kind === 'cupom' ? 'cupom' : 'produto',
+    kind: obj.kind === 'cupom' ? 'cupom' : (obj.kind === 'bug' ? 'bug' : 'produto'),
     texto: obj.texto,
     foto: typeof obj.foto === 'string' && obj.foto.trim() ? obj.foto.trim() : null,
     ts: typeof obj.ts === 'string' ? obj.ts : null,
@@ -169,4 +169,48 @@ export function maskJid(jid) {
   if (!domain) return '***';
   if (user.length <= 4) return `***@${domain}`;
   return `${user.slice(0, 2)}***${user.slice(-2)}@${domain}`;
+}
+
+// Prioridade no canal WhatsApp (20/12/2026): o teto de aquecimento é pequeno
+// (25/dia no começo) e produto normal de madrugada consumia todas as vagas
+// antes das 06:17, deixando o canal mudo o resto do dia — inclusive para
+// cupom e bug, que são a prioridade do dono. Cupom > bug > produto normal,
+// igual à fila do Telegram. Linhas antigas sem kind="bug" são reconhecidas
+// pelo texto.
+export function priorityOf(item) {
+  if (!item) return 2;
+  if (item.kind === 'cupom') return 0;
+  if (item.kind === 'bug' || /BUG DE PREÇO/.test(item.texto ?? '')) return 1;
+  return 2;
+}
+
+export function sortOutboxItems(items) {
+  return [...items].sort((a, b) => {
+    const p = priorityOf(a) - priorityOf(b);
+    if (p !== 0) return p;
+    // Dentro da mesma prioridade, o mais novo primeiro (oferta velha perde valor).
+    return String(b.ts ?? '').localeCompare(String(a.ts ?? ''));
+  });
+}
+
+// Reserva de vagas: produto normal só usa (1 - reserveFraction) do teto do
+// dia; o resto fica guardado para cupom/bug. A reserva é liberada a partir
+// das 18h (America/Sao_Paulo), 3h antes do reset do teto (21h local = 00h
+// UTC), para não desperdiçar vaga se nenhum cupom aparecer.
+export function normalDailyLimit(cap, reserveFraction = 0.4) {
+  if (!Number.isFinite(cap)) return Infinity;
+  return Math.max(1, Math.floor(cap * (1 - reserveFraction)));
+}
+
+export function reserveReleased(now = new Date(), releaseHourLocal = 18) {
+  const hour = Number(new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Sao_Paulo', hour: 'numeric', hour12: false,
+  }).format(now));
+  return hour >= releaseHourLocal && hour < 21;
+}
+
+export function canSendNormal({ sentToday, cap, now = new Date(), reserveFraction = 0.4 }) {
+  if (sentToday >= cap) return false;
+  if (reserveReleased(now)) return true;
+  return sentToday < normalDailyLimit(cap, reserveFraction);
 }

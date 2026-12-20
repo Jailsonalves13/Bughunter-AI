@@ -1,1 +1,1 @@
-{"maxAgeHours":48,"maxPerHour":25,"maxSentMemory":5000,"pollMs":5000,"sendDelayMaxMs":90000,"sendDelayMinMs":45000,"warmup":{"dailyCaps":[25,40,60,90,130,200],"enabled":true,"startDate":"2026-12-20"}}
+{"maxAgeHours":48,"maxNormalPerHour":20,"maxPerHour":40,"maxSentMemory":5000,"pollMs":5000,"priorityReserveFraction":0.3,"sendDelayMaxMs":30000,"sendDelayMinMs":15000,"warmup":{"dailyCaps":[120,160,200,250,300,300],"enabled":true,"startDate":"2026-12-20"}}

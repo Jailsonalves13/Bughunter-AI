@@ -41,6 +41,9 @@ import {
   dayKey,
   hourKey,
   maskJid,
+  priorityOf,
+  sortOutboxItems,
+  canSendNormal,
 } from './helpers.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -61,6 +64,8 @@ const DEFAULT_CONFIG = {
   sendDelayMinMs: 60000, // 1 min entre envios (mínimo)
   sendDelayMaxMs: 150000, // 2,5 min entre envios (máximo, com jitter)
   maxPerHour: 15,
+  maxNormalPerHour: 4, // produto normal espalhado pelo dia; cupom/bug furam
+  priorityReserveFraction: 0.4, // fração do teto diário guardada p/ cupom/bug
   maxAgeHours: 48, // oferta mais velha que isso não vai (já acabou)
   maxSentMemory: 5000,
   warmup: {
@@ -114,6 +119,7 @@ function defaultState() {
     sent: [], // ["<itemId>::<jid>", ...] — cada aviso, uma vez por destinatário
     sentToday: { date: dayKey(), count: 0 },
     sentThisHour: { hour: hourKey(), count: 0 },
+    sentNormalThisHour: { hour: hourKey(), count: 0 },
     consecutiveFailures: 0,
     pausedUntil: null, // ISO: disjuntor aberto após falhas seguidas
     bannedSuspected: false, // true = conta deslogada/bloqueada: NÃO reconecta sozinho
@@ -163,11 +169,19 @@ function countThisHour(now = new Date()) {
   if (state.sentThisHour.hour !== hourKey(now)) state.sentThisHour = { hour: hourKey(now), count: 0 };
   return state.sentThisHour.count;
 }
-function bumpCounters(now = new Date()) {
+function countNormalThisHour(now = new Date()) {
+  if (!state.sentNormalThisHour || state.sentNormalThisHour.hour !== hourKey(now)) {
+    state.sentNormalThisHour = { hour: hourKey(now), count: 0 };
+  }
+  return state.sentNormalThisHour.count;
+}
+function bumpCounters(now = new Date(), item = null) {
   countToday(now);
   countThisHour(now);
+  countNormalThisHour(now);
   state.sentToday.count += 1;
   state.sentThisHour.count += 1;
+  if (item && priorityOf(item) === 2) state.sentNormalThisHour.count += 1;
   state.consecutiveFailures = 0;
   saveState();
 }
@@ -226,13 +240,19 @@ async function processOutbox() {
     return; // caixa de saída ainda não existe: o bot do Telegram ainda não escreveu
   }
   const now = new Date();
+  const items = [];
   for (const line of raw.split('\n')) {
-    if (shuttingDown) return;
     const item = parseOutboxLine(line);
     if (!item) {
       if (line.trim()) log('linha malformada ignorada na caixa de saída:', line.slice(0, 80));
       continue;
     }
+    items.push(item);
+  }
+  // Cupom > bug > produto normal (mesma prioridade do Telegram): com teto
+  // de aquecimento pequeno, produto normal não pode consumir a vaga do cupom.
+  for (const item of sortOutboxItems(items)) {
+    if (shuttingDown) return;
     if (isStale(item, config.maxAgeHours, now)) {
       // Oferta velha: marca como enviada (pula) para não reenviar nunca.
       for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);
@@ -252,10 +272,19 @@ async function processOutbox() {
         log(`teto da hora atingido (${config.maxPerHour}/h) — aguardando próxima hora`);
         return;
       }
+      if (priorityOf(item) === 2) {
+        // Produto normal: respeita a reserva de cupom/bug e o ritmo por hora.
+        // Não retorna: segue procurando cupom/bug pendente na caixa.
+        if (!canSendNormal({
+          sentToday: countToday(now), cap: dailyCap(now), now: new Date(),
+          reserveFraction: config.priorityReserveFraction ?? 0.4,
+        })) continue;
+        if (countNormalThisHour(now) >= (config.maxNormalPerHour ?? 4)) continue;
+      }
       try {
         await sendToRecipient(recipient, item);
         markSent(item.id, recipient.jid);
-        bumpCounters(now);
+        bumpCounters(now, item);
         log(`enviado: ${item.id} → ${recipient.label} (${maskJid(recipient.jid)})`);
       } catch (e) {
         state.consecutiveFailures += 1;
