@@ -4052,6 +4052,8 @@ PRODUTOS = [
     ("dove-beauty-finish-150ml-amazon", "🔥 Desodorante Antitranspirante Aerosol Dove Beauty Finish Edição Limitada 150ml - R$ 13,90\n-De R$ 23,99 (-42%)\n\nhttps://www.amazon.com.br/dp/B07DKLW3ZQ", "https://m.media-amazon.com/images/I/51bDKmMfJdL._AC_SL1500_.jpg"),
     # Novo 20/12/2026 (busca rápida 20:02, prioridade bug) — Nerd Ofertas 160607; verificado na página Amazon via curl UA iPhone: R$ 4,83, de R$ 20,30 (-76%), foto principal conferida visualmente. Demais itens de higiene do lote sem desconto confirmado na página (preço Nerd não bateu) — descartados.
     ("nivea-derma-protect-clinical-150ml-amazon", "🚨 BUG DE PREÇO 🔥 NIVEA Desodorante Antitranspirante Aerossol Derma Protect Clinical 150ml - R$ 4,83\n-De R$ 20,30 (-76%) — pode ser erro de preço e ser cancelado, corre!\n\nhttps://www.amazon.com.br/dp/B0B89LHTP5?smid=AO0DL4XP08QGY", "https://m.media-amazon.com/images/I/31uVoSWrw6L.jpg"),
+    # Novo 20/12/2026 (busca rápida 20:17, prioridade bug) — Nerd Ofertas 160614 (único post novo desde 160613); verificado AO VIVO na página Amazon via curl UA iPhone: R$ 19,90, preço sugerido R$ 113,40 (-82%); foto landingImage da própria página baixada e conferida visualmente (lata AWE Citrus 355ml). Link dp limpo, sem tag de terceiros (etiqueta do Jailson no envio). Sem cupom novo.
+    ("awe-energy-citrus-355ml-amazon", "🚨 BUG DE PREÇO 🔥 AWE Energy Citrus Lata Individual 355ml Bebida Energética Natural Zero Açúcar - R$ 19,90\n-De R$ 113,40 (-82%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0F8JDZ4Z9", "https://m.media-amazon.com/images/I/51wvZ-jACXL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
