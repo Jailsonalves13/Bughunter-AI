@@ -3988,6 +3988,8 @@ PRODUTOS = [
     ("tower-dungeon-vol02-amazon", "🔥 Tower Dungeon Vol. 2 - Tsutomu Nihei - R$ 25,57\n-De R$ 44,90 (-43%)\n\nhttps://www.amazon.com.br/dp/6525942586", "https://m.media-amazon.com/images/I/61uRFyOf3BL._AC_UF1000,1000_QL80_.jpg"),
     # Novo 20/12/2026 (busca rápida 07:22, prioridade cupom/bug) — Nerd Ofertas lido primeiro ao vivo até post 160574 (07:15): nenhum cupom/bug novo (CAVSHCJ já no bot; Shopee resgate 00:01 repetição diária já no bot como SHOPEE90-899; Boticário/Nubank sem código digitável; Cúrcuma Plus Life Boost R$ 8 não confirma na página dp/B0F1Z265Y9 via curl iPhone ~07:35 — preços R$ 34,90/R$ 59,70, fora). Produto normal Amazon (jogo em loja que paga comissão, regra 40%+) conferido via curl iPhone na página dp/B07XHBFNVP ~07:35 (navegador deu bot wall): displayPrice R$ 59,89, De R$ 169,90 (-65%). Foto principal da própria página baixada e conferida visualmente (capa PS4 Concrete Genie, modo PS VR incluído — produto certo, ASIN nunca enviado; URL responde 206 image/jpeg em ranged GET). Link dp/ limpo, etiqueta Amazon do Jailson no envio por corrigir_link_amazon.
     ("concrete-genie-ps4-amazon", "🔥 Concrete Genie - PlayStation 4 - R$ 59,89\n-De R$ 169,90 (-65%)\n\nhttps://www.amazon.com.br/dp/B07XHBFNVP", "https://m.media-amazon.com/images/I/81G1fIIAP-L.jpg"),
+    # Novo 20/12/2026 (busca rápida 08:07) — Nerd Ofertas lido primeiro até post 160574: nenhum cupom/bug novo (ML R$40/199 e CAVSHCJ já no bot; Boticário/Nubank sem código). Produto normal Amazon conferido via curl iPhone dp/6559812510: R$ 34,72, -42% (de R$ 59,90). Foto da capa da própria página baixada e conferida visualmente; URL 206 em ranged GET.
+    ("nunca-vi-a-chuva-amazon", "🔥 Nunca vi a chuva - Stefano Volp - R$ 34,72\n-De R$ 59,90 (-42%)\n\nhttps://www.amazon.com.br/dp/6559812510", "https://m.media-amazon.com/images/I/816jlkYJutL._AC_SL1500_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -4935,7 +4937,7 @@ def auto_poster(tg):
                     codigo_cupom or pid_produto,
                     texto,
                     foto_url=foto_produto if pid_produto else None,
-                    kind="cupom" if codigo_cupom else "produto",
+                    kind="cupom" if codigo_cupom else ("bug" if "BUG DE PREÇO" in texto else "produto"),
                 )
                 for user_id in inscritos:
                     try:
