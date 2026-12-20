@@ -46,6 +46,7 @@ import {
   canSendNormal,
   isGameItem,
   isBookItem,
+  sendNoticeWithImageFallback,
 } from './helpers.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -214,31 +215,19 @@ function canSend() {
 
 async function sendToRecipient(recipient, item) {
   const text = toWhatsAppText(item.texto);
-  const jid = recipient.jid;
-  if (item.foto) {
-    try {
-      if (text.length <= 1024) {
-        await sock.sendMessage(jid, { image: { url: item.foto }, caption: text });
-      } else {
-        // Legenda do WhatsApp: no máximo 1024 caracteres.
-        await sock.sendMessage(jid, { image: { url: item.foto } });
-        await sock.sendMessage(jid, { text });
-      }
-    } catch (e) {
-      // Foto que o CDN da loja não entrega (ex.: Magalu anti-hotlink em
-      // 20/12/2026) não pode travar a fila nem disparar o disjuntor:
-      // manda o aviso em texto, igual ao fallback do Telegram.
-      log(`foto não carregou (${item.id}: ${e.message}) — enviando em texto`);
-      await sock.sendMessage(jid, { text });
-    }
-  } else {
-    const logo = item.kind === 'cupom' ? logoFor(item.texto) : null;
-    if (logo && text.length <= 1024) {
-      await sock.sendMessage(jid, { image: { url: logo }, caption: text });
-    } else {
-      await sock.sendMessage(jid, { text });
-    }
-  }
+  // Foto do produto, ou logo da loja quando é cupom sem foto. Os dois passam
+  // pelo mesmo fallback: imagem que não baixa (CDN anti-hotlink da Magalu,
+  // Wikimedia fora do ar — pausas de 20/12/2026) vira texto e NÃO conta
+  // para o disjuntor; só falha real de envio no WhatsApp propaga daqui.
+  const logo = !item.foto && item.kind === 'cupom' ? logoFor(item.texto) : null;
+  const imageUrl = item.foto || (logo && text.length <= 1024 ? logo : null);
+  await sendNoticeWithImageFallback({
+    sendMessage: (jid, conteudo) => sock.sendMessage(jid, conteudo),
+    jid: recipient.jid,
+    text,
+    imageUrl,
+    onImageError: (e) => log(`imagem não carregou (${item.id}: ${e.message}) — enviando em texto`),
+  });
 }
 
 async function processOutbox() {

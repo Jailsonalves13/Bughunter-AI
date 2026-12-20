@@ -238,3 +238,38 @@ export function isBookItem(item) {
   if (!item || item.kind === 'cupom') return false;
   return BOOK_RE.test(item.texto ?? '');
 }
+
+// Envio com imagem (foto do produto OU logo da loja no cupom) com fallback
+// para texto. Regra (20/12/2026, duas pausas no mesmo dia): falha ao baixar
+// a imagem — CDN anti-hotlink da Magalu na foto, Wikimedia na logo do
+// Mercado Livre — NUNCA pode travar a fila nem contar para o disjuntor:
+// manda o aviso em texto e segue. O disjuntor é só para falha real de envio
+// no WhatsApp, ou seja, quando nem o texto sai — aí o erro propaga.
+// sendMessage: (jid, conteudo) => Promise, igual ao sock.sendMessage do Baileys.
+// Retorna 'image' | 'image+text' | 'text' (como o aviso saiu).
+export async function sendNoticeWithImageFallback({ sendMessage, jid, text, imageUrl, onImageError }) {
+  if (!imageUrl) {
+    await sendMessage(jid, { text });
+    return 'text';
+  }
+  if (text.length <= 1024) {
+    // Legenda do WhatsApp: no máximo 1024 caracteres.
+    try {
+      await sendMessage(jid, { image: { url: imageUrl }, caption: text });
+      return 'image';
+    } catch (e) {
+      onImageError?.(e);
+      await sendMessage(jid, { text }); // se o texto também falhar, propaga
+      return 'text';
+    }
+  }
+  try {
+    await sendMessage(jid, { image: { url: imageUrl } });
+  } catch (e) {
+    onImageError?.(e);
+    await sendMessage(jid, { text });
+    return 'text';
+  }
+  await sendMessage(jid, { text }); // imagem já saiu: falha aqui é real, propaga
+  return 'image+text';
+}

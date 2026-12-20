@@ -14,6 +14,7 @@ import {
   sortOutboxItems,
   normalDailyLimit,
   canSendNormal,
+  sendNoticeWithImageFallback,
 } from './helpers.mjs';
 
 test('toWhatsAppText converte o HTML do Telegram para o formato do WhatsApp', () => {
@@ -116,4 +117,96 @@ test('reserva: produto normal não consome o teto todo de manhã', () => {
   const noite = new Date('2026-12-20T22:00:00Z'); // 19h em São Paulo: libera
   assert.equal(canSendNormal({ sentToday: 20, cap: 25, now: noite }), true);
   assert.equal(canSendNormal({ sentToday: 25, cap: 25, now: noite }), false);
+});
+
+// Regressão 20/12/2026: cupom AJMELI sem foto usa a logo do Mercado Livre
+// (Wikimedia); a logo falhou 5x, cada falha contou para o disjuntor e o
+// relay pausou 60 min. Imagem que não baixa tem que virar texto, sem erro.
+test('logo/foto que não baixa vira texto e nunca abre o disjuntor', async () => {
+  const jid = '120363012345678901@newsletter';
+  for (const erroImagem of ['403 Forbidden', '404 Not Found', 'timeout']) {
+    const chamadas = [];
+    const sendMessage = async (_jid, conteudo) => {
+      chamadas.push(conteudo);
+      if (conteudo.image) throw new Error(erroImagem);
+    };
+    let avisou = null;
+    const como = await sendNoticeWithImageFallback({
+      sendMessage, jid, text: 'Cupom Mercado Livre `AJMELI`',
+      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/MercadoLibre%20logo.PNG?width=512',
+      onImageError: (e) => { avisou = e.message; },
+    });
+    assert.equal(como, 'text');
+    assert.equal(avisou, erroImagem);
+    assert.equal(chamadas.length, 2);
+    assert.equal(chamadas[1].text, 'Cupom Mercado Livre `AJMELI`');
+  }
+  // Cinco cupons seguidos com a logo fora do ar: nenhum erro propaga,
+  // logo consecutiveFailures fica em 0 e o disjuntor não abre.
+  let falhasSeguidas = 0;
+  for (let i = 0; i < 5; i++) {
+    try {
+      await sendNoticeWithImageFallback({
+        sendMessage: async (_jid, conteudo) => {
+          if (conteudo.image) throw new Error('403 Forbidden');
+        },
+        jid, text: `Cupom ${i}`, imageUrl: 'https://exemplo/logo.png',
+      });
+      falhasSeguidas = 0;
+    } catch {
+      falhasSeguidas += 1;
+    }
+  }
+  assert.equal(falhasSeguidas, 0);
+});
+
+test('falha real de envio no WhatsApp propaga (é essa que conta p/ o disjuntor)', async () => {
+  const jid = '120363012345678901@newsletter';
+  // Imagem e texto falham: erro sobe.
+  await assert.rejects(
+    sendNoticeWithImageFallback({
+      sendMessage: async () => { throw new Error('Connection Closed'); },
+      jid, text: 'Cupom', imageUrl: 'https://exemplo/logo.png',
+    }),
+    /Connection Closed/,
+  );
+  // Sem imagem e o texto falha: erro sobe.
+  await assert.rejects(
+    sendNoticeWithImageFallback({
+      sendMessage: async () => { throw new Error('Connection Closed'); },
+      jid, text: 'Produto', imageUrl: null,
+    }),
+    /Connection Closed/,
+  );
+});
+
+test('imagem ok sai com legenda; texto longo sai imagem + texto', async () => {
+  const jid = '120363012345678901@newsletter';
+  const chamadas = [];
+  const sendMessage = async (_jid, conteudo) => { chamadas.push(conteudo); };
+  assert.equal(await sendNoticeWithImageFallback({
+    sendMessage, jid, text: 'curto', imageUrl: 'https://exemplo/foto.jpg',
+  }), 'image');
+  assert.equal(chamadas.length, 1);
+  assert.equal(chamadas[0].caption, 'curto');
+
+  chamadas.length = 0;
+  const longo = 'x'.repeat(2000);
+  assert.equal(await sendNoticeWithImageFallback({
+    sendMessage, jid, text: longo, imageUrl: 'https://exemplo/foto.jpg',
+  }), 'image+text');
+  assert.equal(chamadas.length, 2);
+  assert.equal(chamadas[1].text, longo);
+
+  // Texto longo com imagem quebrada: só o texto, uma vez.
+  chamadas.length = 0;
+  assert.equal(await sendNoticeWithImageFallback({
+    sendMessage: async (_jid, conteudo) => {
+      chamadas.push(conteudo);
+      if (conteudo.image) throw new Error('404 Not Found');
+    },
+    jid, text: longo, imageUrl: 'https://exemplo/foto.jpg',
+  }), 'text');
+  assert.equal(chamadas.length, 2);
+  assert.equal(chamadas[1].text, longo);
 });
