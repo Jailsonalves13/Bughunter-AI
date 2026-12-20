@@ -4006,6 +4006,8 @@ PRODUTOS = [
 # Só volta a mandar se o código for novo / reativado (código que ainda não foi enviado).
 # Formato Wolf: 🔥 Cupom Loja + desconto OFF em R$ mínimo, Limite de R$ limite OFF: CÓDIGO + Resgate aqui link
 CUPONS = [
+    # Novo 20/12/2026 (busca rápida 10:38, prioridade cupom/bug) — Nerd Ofertas lido primeiro até post 160579 já processado (próximo cupom ML R$40/R$199 já liberado como CAVSHCJ no bot; Boticário/Nubank sem código digitável, fora como nas rodadas anteriores); nenhum bug novo. Cupom de resgate Shopee Adega verificado AO VIVO na própria página da Shopee às 10:41-10:42: R$15 OFF acima de R$89 em Bebidas Alcoólicas, válido até 31/12, 59% utilizado, botão "Eu quero" ativo. Link de terceiro resolvido até a página limpa e gravado com marcador de afiliado do Jailson.
+    ("SHOPEE-ADEGA-15-89-2012", "🔥 Cupom Shopee em Adega / Bebidas Alcoólicas\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 89,00\n\nCupom novo de hoje (20/12), válido até 31/12 — sem código: resgate pelo link (botão \"Eu quero\") antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/adega-shopee}}"),
     ("DEZESPORTE15OFF", "Cupom Shopee em Esportes e Lazer\n\n🏷️ R$ 15,00 OFF em R$ 89,00 em Vendedores nacionais\n🏷️ Cupom: `DEZESPORTE15OFF`\n\n🔗 Lista: https://s.shopee.com.br/8pnxyPmVKl\n\nResgate aqui:\nhttps://s.shopee.com.br/5q0DxVuTin\n\n🛒 Link do Carrinho:\nhttps://s.shopee.com.br/5fgnlCv73k"),
     ("DEZEMBROSH0AF", "🔥 Cupom Shopee\n\n🏷️ R$ 15 OFF em R$ 89\n\nCupom para copiar:\n`DEZEMBROSH0AF`\n\nResgate aqui\nhttps://s.shopee.com.br/8VB7MDkie5"),
     ("CASANATAL40", "🔥 Cupom Amazon\n\n🏷️ 40% OFF Casa/Natal\n\nCupom para copiar:\n`CASANATAL40`\n\nResgate aqui\nhttps://www.amazon.com.br/gp/goldbox"),
