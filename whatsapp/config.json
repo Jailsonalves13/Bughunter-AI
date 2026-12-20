@@ -1,0 +1,1 @@
+{"maxAgeHours": 48, "maxPerHour": 15, "maxSentMemory": 5000, "pollMs": 5000, "sendDelayMaxMs": 150000, "sendDelayMinMs": 60000, "warmup": {"dailyCaps": [10, 20, 35, 50, 80, 120, 200], "enabled": true, "startDate": "2026-12-20"}}

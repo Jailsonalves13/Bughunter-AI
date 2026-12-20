@@ -1,0 +1,172 @@
+// helpers.mjs — funções puras do serviço WhatsApp do Bughunter AI.
+// Não importam o Baileys: dá para testar sem conectar em nada.
+
+export function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
+
+// Intervalo com variação (jitter): envios nunca saem em ritmo de robô.
+export function jitter(minMs, maxMs) {
+  const lo = Math.max(0, Math.floor(minMs));
+  const hi = Math.max(lo, Math.floor(maxMs));
+  return lo + Math.floor(Math.random() * (hi - lo + 1));
+}
+
+const HTML_ENTITIES = { '&amp;': '&', '&lt;': '<', '&gt;': '>', '&quot;': '"', '&#39;': "'", '&apos;': "'" };
+
+// Converte o texto do aviso (formato do bot do Telegram) para texto do WhatsApp.
+// O outbox grava o texto CRU (antes do md_para_html), então isto aqui é só
+// rede de segurança caso algum HTML escape. WhatsApp usa *negrito* e `código`
+// igual ao Markdown simples do bot — por isso a conversão é quase 1:1.
+export function toWhatsAppText(text) {
+  if (text === null || text === undefined) return '';
+  let out = String(text);
+  out = out.replace(/<code>([\s\S]*?)<\/code>/gi, '`$1`');
+  out = out.replace(/<b>([\s\S]*?)<\/b>/gi, '*$1*');
+  out = out.replace(/<strong>([\s\S]*?)<\/strong>/gi, '*$1*');
+  out = out.replace(/<i>([\s\S]*?)<\/i>/gi, '_$1_');
+  out = out.replace(/<a\s+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi, '$2 ($1)');
+  out = out.replace(/<[^>]+>/g, '');
+  out = out.replace(/&(?:amp|lt|gt|quot|#39|apos);/g, (m) => HTML_ENTITIES[m] ?? m);
+  return out.trim();
+}
+
+// Normaliza um destinatário para JID do WhatsApp.
+// Grupo: "120363012345678901@g.us" (ou só os dígitos + type "group").
+// Canal: "120363012345678901@newsletter" (ou só os dígitos + type "channel").
+// Pessoa: "5511999999999@s.whatsapp.net" (ou só os dígitos + type "person").
+// No Baileys v7, JIDs de pessoa por número de telefone continuam aceitos —
+// a biblioteca resolve o LID internamente.
+export function normalizeJid(raw, type = 'person') {
+  const value = String(raw ?? '').trim();
+  if (!value) return null;
+  if (value.includes('@')) return value;
+  const digits = value.replace(/\D/g, '');
+  if (!digits) return null;
+  if (type === 'group') return `${digits}@g.us`;
+  if (type === 'channel') return `${digits}@newsletter`;
+  return `${digits}@s.whatsapp.net`;
+}
+
+export function isGroupJid(jid) {
+  return typeof jid === 'string' && jid.endsWith('@g.us');
+}
+
+export function isChannelJid(jid) {
+  return typeof jid === 'string' && jid.endsWith('@newsletter');
+}
+
+export function isPersonJid(jid) {
+  return typeof jid === 'string' && (jid.endsWith('@s.whatsapp.net') || jid.endsWith('@lid'));
+}
+
+// Valida a lista de destinatários. Não deixa subir sem destinatário válido
+// e não deixa dois registros apontarem para o mesmo JID.
+export function validateRecipients(recipients) {
+  const errors = [];
+  const clean = [];
+  if (!Array.isArray(recipients) || recipients.length === 0) {
+    return { ok: false, errors: ['recipients vazio: informe ao menos um destinatário (o canal)'], clean };
+  }
+  const seen = new Set();
+  for (const [i, r] of recipients.entries()) {
+    if (!r || typeof r !== 'object') {
+      errors.push(`recipients[${i}]: registro inválido`);
+      continue;
+    }
+    const label = String(r.label ?? '').trim() || `destinatário ${i + 1}`;
+    const jid = normalizeJid(r.jid, r.type);
+    // Canal pode vir só com o código do convite (inviteCode, do link
+    // whatsapp.com/channel/<código>): o JID @newsletter é resolvido depois
+    // de conectar, via newsletterMetadata('invite', código).
+    const inviteCode = typeof r.inviteCode === 'string' && /^[A-Za-z0-9]+$/.test(r.inviteCode.trim())
+      ? r.inviteCode.trim()
+      : null;
+    if (r.type === 'channel' && inviteCode && !jid) {
+      const key = `invite:${inviteCode}`;
+      if (seen.has(key)) {
+        errors.push(`recipients[${i}] (${label}): canal duplicado: ${inviteCode}`);
+        continue;
+      }
+      seen.add(key);
+      clean.push({ label, type: 'channel', jid: null, inviteCode });
+      continue;
+    }
+    if (!jid || !(isGroupJid(jid) || isChannelJid(jid) || isPersonJid(jid))) {
+      errors.push(`recipients[${i}] (${label}): jid inválido: ${String(r.jid ?? '')}`);
+      continue;
+    }
+    if (seen.has(jid)) {
+      errors.push(`recipients[${i}] (${label}): jid duplicado: ${jid}`);
+      continue;
+    }
+    seen.add(jid);
+    const type = isChannelJid(jid) ? 'channel' : isGroupJid(jid) ? 'group' : 'person';
+    clean.push({ label, type, jid, inviteCode });
+  }
+  return { ok: errors.length === 0 && clean.length > 0, errors, clean };
+}
+
+// Aquecimento gradual do número: teto de mensagens por dia, crescendo.
+// startDate: "AAAA-MM-DD" (dia em que o número Business foi vinculado).
+// dailyCaps: [dia1, dia2, dia3, ...] — depois do último valor, o teto fica nele.
+export function warmupDailyCap(warmup, today = new Date()) {
+  if (!warmup || warmup.enabled === false) return Infinity;
+  const caps = Array.isArray(warmup.dailyCaps) && warmup.dailyCaps.length > 0
+    ? warmup.dailyCaps
+    : [10, 20, 35, 50, 80, 120, 200];
+  if (!warmup.startDate) return caps[0];
+  const start = new Date(`${warmup.startDate}T00:00:00Z`);
+  if (Number.isNaN(start.getTime())) return caps[0];
+  const dayIndex = Math.floor((today.getTime() - start.getTime()) / 86400000);
+  if (dayIndex < 0) return caps[0];
+  return caps[Math.min(dayIndex, caps.length - 1)];
+}
+
+// Uma linha da caixa de saída: {"id","kind","texto","foto","ts"}
+// Retorna o item validado ou null (linha malformada é ignorada com log).
+export function parseOutboxLine(line) {
+  if (!line || !line.trim()) return null;
+  let obj;
+  try {
+    obj = JSON.parse(line);
+  } catch {
+    return null;
+  }
+  if (!obj || typeof obj !== 'object') return null;
+  if (typeof obj.id !== 'string' || !obj.id.trim()) return null;
+  if (typeof obj.texto !== 'string' || !obj.texto.trim()) return null;
+  return {
+    id: obj.id.trim(),
+    kind: obj.kind === 'cupom' ? 'cupom' : 'produto',
+    texto: obj.texto,
+    foto: typeof obj.foto === 'string' && obj.foto.trim() ? obj.foto.trim() : null,
+    ts: typeof obj.ts === 'string' ? obj.ts : null,
+  };
+}
+
+// Oferta velha não serve: bug de preço de 2 dias atrás já acabou.
+// Itens acima de maxAgeHours são marcados como enviados (pulados), não reenviados.
+export function isStale(item, maxAgeHours, now = new Date()) {
+  if (!item || !item.ts || !maxAgeHours) return false;
+  const ts = new Date(item.ts).getTime();
+  if (Number.isNaN(ts)) return false;
+  return now.getTime() - ts > maxAgeHours * 3600000;
+}
+
+export function dayKey(date = new Date()) {
+  return date.toISOString().slice(0, 10);
+}
+
+export function hourKey(date = new Date()) {
+  return date.toISOString().slice(0, 13);
+}
+
+// Mascara um JID para log: nunca registre número de telefone inteiro.
+export function maskJid(jid) {
+  if (typeof jid !== 'string') return '?';
+  const [user, domain] = jid.split('@');
+  if (!domain) return '***';
+  if (user.length <= 4) return `***@${domain}`;
+  return `${user.slice(0, 2)}***${user.slice(-2)}@${domain}`;
+}

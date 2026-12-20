@@ -1,0 +1,19 @@
+{
+  "name": "bughunter-whatsapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Envio das ofertas do Bughunter AI para o WhatsApp via Baileys (protocolo WhatsApp Web), a partir de uma conta WhatsApp Business com chip separado. Nao oficial, sem custo por mensagem.",
+  "type": "module",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test test.mjs"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.2.0",
+    "qrcode": "1.5.4"
+  }
+}
