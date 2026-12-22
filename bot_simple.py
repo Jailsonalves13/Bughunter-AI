@@ -4910,6 +4910,8 @@ CUPONS = [
     ('AMAZON-COMPRE2-50-2212', '🔥 Cupom Amazon em Selecionados\n\n🏷️ Compre 2 e ganhe 50% OFF em 1 item da seleção\n\nSem código: adicione 2 itens da lista ao carrinho — a oferta é aplicada automaticamente ao finalizar a compra, se elegível; o desconto só aparece na finalização.\n\nCupom ativo hoje (22/12), válido até 27/12/2026.\n\nResgate aqui\nhttps://www.amazon.com.br/promotion/psp/AOQPNBNYLXABK'),
     # 22/12/2026 busca rápida 11:32: MAGALU5OFF-2212
     ('MAGALU5OFF-2212', '🔥 Cupom KaBuM! em Nintendo Switch 2\n\n🏷️ 5% OFF no Nintendo Switch 2 vendido pelo Magalu no KaBuM!, sem valor mínimo informado\n\nCupom para copiar:\n`MAGALU5OFF`\n\nCupom novo de hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 22/12/2026 busca rápida 11:59 (Nerd 160713): 41MELI
+    ('41MELI', '🔥 Cupom Mercado Livre em Projeto Verão\n\n🏷️ 10% OFF em compras acima de R$ 299,00 (limite R$ 80,00 OFF)\n\nCupom para copiar:\n`41MELI`\n\nCupom novo de hoje (22/12) em itens selecionados do Projeto Verão — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
