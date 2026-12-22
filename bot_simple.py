@@ -4162,6 +4162,8 @@ PRODUTOS = [
     ("garrafa-termica-wolff-nordica-1l-branca-amazon", "🔥 Garrafa Térmica Wolff de Plástico com Cabo de Madeira Nórdica 1L Branca - R$ 38,87\n-De R$ 91,60 (-58% com cupom)\n-Cupom: `WOLFF20OFF`\n-O valor de R$ 38,87 só aparece aplicando o cupom `WOLFF20OFF` (20% OFF) na finalização da compra; sem o cupom sai R$ 48,59 (-46%)\n\nhttps://www.amazon.com.br/dp/B09CC39PR1", "https://m.media-amazon.com/images/I/31fW+EILeRL.jpg"),
     # 22/12/2026 cupons_do_dia/40358 sabonete-liquido-protex-baby-lavanda-400ml-amazon
     ("sabonete-liquido-protex-baby-lavanda-400ml-amazon", "🔥 Sabonete Líquido Protex Baby Lavanda 400ml - R$ 19,99\n-De R$ 34,17 (-41%)\n\nhttps://www.amazon.com.br/dp/B0CLHGKHV8", "https://m.media-amazon.com/images/I/51swgAmRFHL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 nerdofertas/160718 combo-gamer-brx-cb-g059-amazon
+    ("combo-gamer-brx-cb-g059-amazon", "🚨 BUG DE PREÇO\n🔥 Combo Gamer BRX 4 em 1 CB-G059 (Teclado + Mouse + Headset + Mousepad) - R$ 41,32\n-Preço normal em torno de R$ 161,49 (-74%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0D8476CNW", "https://m.media-amazon.com/images/I/71UWE0++g+L._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
