@@ -4901,6 +4901,9 @@ CUPONS = [
     ('GOOGLE20', '🔥 Cupom Americanas em Gift Card Google Play\n\n🏷️ 20% OFF no Gift Card Google Play — o de R$ 300,00 sai por R$ 240,00\n\nCupom para copiar:\n`GOOGLE20`\n\nCupom ativo hoje (22/12) na página do produto — aplique o código na finalização antes que esgote, o desconto só aparece depois de aplicar (na página aparece R$ 300,00).\n\nResgate aqui\nhttps://www.americanas.com.br/google-play-online-pod-variable30-300-8763233/p'),
     # 22/12/2026 busca rápida 10:21 (Nerd post 160704): T3RRYN0ST34M4M0S
     ('T3RRYN0ST34M4M0S', '🔥 Cupom Shopee em Selecionados\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 60,00\n\nCupom para copiar:\n`T3RRYN0ST34M4M0S`\n\nCupom reativado hoje (22/12) às 10h — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}'),
+    # 22/12/2026 busca rápida 11:05 (Nerd até post 160708): AMDNATALINO-2212, MAGA5OFF-2212
+    ('AMDNATALINO-2212', '🔁 Voltou! Cupom KaBuM! em Processadores AMD Selecionados\n\n🏷️ 12% OFF em processadores selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`AMDNATALINO`\n\nCupom reativado hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — 1 por CPF, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    ('MAGA5OFF-2212', '🔁 Voltou! Cupom KaBuM! em Smartphones Selecionados\n\n🏷️ 5% OFF em smartphones selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`MAGA5OFF`\n\nCupom reativado hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — 1 por CPF, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
