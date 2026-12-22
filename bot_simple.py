@@ -5096,8 +5096,13 @@ def eh_livro_ou_jogo(texto):
 def eh_cupom_livro_jogo(texto):
     """True se o cupom é específico de livro/jogo (categoria no título).
     Cupom geral, de acessório ou de notebook gamer continua podendo."""
-    primeira = _texto_normalizado(str(texto or "")).split("\n")[0]
-    return bool(re.search(r"\b(livros?|jogos?|games|hqs?|mangas?)\b", primeira))
+    # Primeiros 300 caracteres: no post do leitor a categoria pode vir
+    # depois do titulo (ex.: MELI11 Livros e Jogos escapou em 22/12/2026
+    # porque so a 1a linha era olhada). "Jogo de panelas/cama/lencol" nao
+    # e jogo.
+    inicio = _texto_normalizado(str(texto or ""))[:300]
+    inicio = re.sub(r"\bjogo de (panelas?|cama|lencol|lencois)\b", "", inicio)
+    return bool(re.search(r"\b(livros?|jogos?|games|hqs?|mangas?)\b", inicio))
 
 _filtro_livro_jogo_aplicado = False
 
