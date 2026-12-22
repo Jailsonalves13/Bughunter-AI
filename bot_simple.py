@@ -4924,6 +4924,10 @@ CUPONS = [
     ('MAGALU5OFF-2212', '🔥 Cupom KaBuM! em Nintendo Switch 2\n\n🏷️ 5% OFF no Nintendo Switch 2 vendido pelo Magalu no KaBuM!, sem valor mínimo informado\n\nCupom para copiar:\n`MAGALU5OFF`\n\nCupom novo de hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     # 22/12/2026 busca rápida 11:59 (Nerd 160713): 41MELI
     ('41MELI', '🔥 Cupom Mercado Livre em Projeto Verão\n\n🏷️ 10% OFF em compras acima de R$ 299,00 (limite R$ 80,00 OFF)\n\nCupom para copiar:\n`41MELI`\n\nCupom novo de hoje (22/12) em itens selecionados do Projeto Verão — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 22/12/2026 busca rápida 15:00 (Nerd 160719): 1MELIW, MELIJFT, LVMELI
+    ('1MELIW', '🔥 Cupom Mercado Livre em Beleza\n\n🏷️ 15% OFF em compras acima de R$ 159,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`1MELIW`\n\nCupom novo de hoje (22/12) em itens selecionados de Beleza — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('MELIJFT', '🔥 Cupom Mercado Livre em Supermercado\n\n🏷️ 20% OFF em compras acima de R$ 149,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIJFT`\n\nCupom novo de hoje (22/12) em itens selecionados de Supermercado — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('LVMELI', '🔥 Cupom Mercado Livre em Lojas Oficiais\n\n🏷️ 10% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`LVMELI`\n\nCupom novo de hoje (22/12) em itens selecionados de Lojas Oficiais — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
