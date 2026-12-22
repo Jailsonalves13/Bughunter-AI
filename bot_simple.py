@@ -4884,6 +4884,8 @@ CUPONS = [
     ("SHOPEE-PNEUS15-2212", "🔥 Cupom Shopee em Pneus Selecionados\n\n🏷️ 15% OFF em compras acima de R$ 149,00 (limite R$ 70,00 OFF)\n\nCupom reativado hoje (22/12), válido hoje até 23h59 em produtos selecionados — sem código: resgate pelo link (botão \"Eu quero\") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}"),
     # Novos 22/12/2026 (busca rápida 00:40, Nerd até post 160693): SHOPEE-TECH-100-999-2212
     ("SHOPEE-TECH-100-999-2212", "🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom reativado hoje (22/12) — sem código: resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/espaco-tecnologia}}"),
+    # 22/12/2026 busca rápida: SHOPEE-XBRI-10-349-2212
+    ("SHOPEE-XBRI-10-349-2212", "🔥 Cupom Shopee Exclusivo XBRI\n\n🏷️ 10% OFF em compras acima de R$ 349,00 (limite R$ 35,00 OFF)\n\nCupom ativo hoje (22/12), válido até 31/12/2026 às 23h59 em produtos selecionados — sem código: resgate pelo link (botão \"Eu quero\") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}"),
 ]
 
 
