@@ -4183,6 +4183,8 @@ PRODUTOS = [
     ("projetor-vankyo-leisure-e30-kabum", "🚨 BUG DE PREÇO\n🔥 Projetor Portátil Vankyo Leisure E30 Native Full HD 5G 220 ANSI Lumens Wi-Fi Branco - R$ 299,00 no Pix\n-De R$ 1.399,99 (-79%)\n-Cupom: `PRESENTE` (5% OFF extra neste item, válido até 24/12 — aplique no carrinho, o desconto extra só aparece depois de aplicar)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.kabum.com.br/produto/358107/projetor-portatil-vankyo-leisure-e30-native-full-hd-5g-220-ansi-lumens-wifi-branco-leisure-e30t", "https://images.kabum.com.br/produtos/fotos/358107/projetor-portatil-vankyo-leisure-e30-native-full-hd-5g-wifi-ios-android-branco-leisure-e30t_1666380153_gg.jpg"),
     # 22/12/2026 cupons_do_dia/40387 locao-johnsons-baby-200ml-amazon
     ("locao-johnsons-baby-200ml-amazon", "🔥 Loção Hidratante Corporal Johnson's Baby 200ml - R$ 25,49\n-De R$ 48,99 (-48%)\n\nhttps://www.amazon.com.br/dp/B07DHRL34V", "https://m.media-amazon.com/images/I/41JShnIUmZL.jpg"),
+    # 22/12/2026 nerdofertas/160722 pack-bonecos-marvel-hasbro-ml
+    ("pack-bonecos-marvel-hasbro-ml", "🔥 Pack Bonecos Marvel Articulados: Homem Aranha, Homem de Ferro e Capitão América da Hasbro - R$ 46,95 no Pix\n-De R$ 119,99 (-61% no Pix; R$ 48,40 em outros meios)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/pack-bonecos-marvel-articulados-homem-aranha-homem-de-ferro-e-capitao-america-da-hasbro/p/MLB63018115?pdp_filters=item_id:MLB6920836188&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_Q_NP_2X_622288-MLA100951557841_122025-B.jpeg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
