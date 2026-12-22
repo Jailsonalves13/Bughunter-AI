@@ -4139,6 +4139,8 @@ PRODUTOS = [
     ("veja-gotas-perfume-quartzo-rosa-jasmim-100ml-amazon", "🔥 Veja Gotas de Perfume Quartzo Rosa Jasmim Limpador Perfumado Concentrado 100ml - R$ 9,99\n-De R$ 22,35 (-55%)\n-Compra mínima de 3 unidades (R$ 29,97 o trio)\n-Cupom: `LIMPA15` (15% OFF extra em Ofertas Reckitt até 31/12 — salve/aplique o cupom na página, o desconto só aparece na finalização)\n\nhttps://www.amazon.com.br/dp/B0FJSCVHSK", "https://m.media-amazon.com/images/I/71vEDa6DqnL._AC_UF1000,1000_QL80_.jpg"),
     # 21/12/2026 nerdofertas/160675 salton-espumante-moscatel-750ml-amazon
     ("salton-espumante-moscatel-750ml-amazon", "🔥 Salton Espumante Moscatel 750ml - R$ 29,99\n-De R$ 54,00 (-44%)\n\nhttps://www.amazon.com.br/dp/B07XLMJBWQ", "https://m.media-amazon.com/images/I/710dBqJ6SqL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 nerdofertas/160683 vestido-longo-preto-decote-v-amazon
+    ("vestido-longo-preto-decote-v-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Preto Decote V Manga Curta com Fenda Lateral - R$ 18,99\n-De R$ 69,99 (-73%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH6QP11R", "https://m.media-amazon.com/images/I/61n363TF49L._AC_SL1500_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
