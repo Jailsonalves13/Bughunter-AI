@@ -4166,6 +4166,8 @@ PRODUTOS = [
     ("combo-gamer-brx-cb-g059-amazon", "🚨 BUG DE PREÇO\n🔥 Combo Gamer BRX 4 em 1 CB-G059 (Teclado + Mouse + Headset + Mousepad) - R$ 41,32\n-Preço normal em torno de R$ 161,49 (-74%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0D8476CNW", "https://m.media-amazon.com/images/I/71UWE0++g+L._AC_UF1000,1000_QL80_.jpg"),
     # 22/12/2026 cupons_do_dia/40354 bozzano-extreme-sport-2un-amazon
     ("bozzano-extreme-sport-2un-amazon", "🔥 [2 UNIDADES] Bozzano Desodorante Extreme Sport Aerossol Masculino 200ml - R$ 14,68 (R$ 7,34 cada)\n-De R$ 27,98 nas 2 unidades (-48%)\n-Compre 2 e ganhe 50% OFF em 1 — o valor de R$ 14,68 só aparece adicionando 2 unidades ao carrinho\n\nhttps://www.amazon.com.br/dp/B0DJMYRFVW", "https://m.media-amazon.com/images/I/31XlcR0dFcL.jpg"),
+    # 22/12/2026 nerdofertas/160717 parafusa-epsilon-eps8579-ml
+    ("parafusa-epsilon-eps8579-ml", "🔥 Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador - R$ 59,96\n-De R$ 149,90 (-60%)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879?pdp_filters=item_id:MLB5668650827&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-F.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
