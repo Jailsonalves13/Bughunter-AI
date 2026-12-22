@@ -4185,6 +4185,8 @@ PRODUTOS = [
     ("locao-johnsons-baby-200ml-amazon", "🔥 Loção Hidratante Corporal Johnson's Baby 200ml - R$ 25,49\n-De R$ 48,99 (-48%)\n\nhttps://www.amazon.com.br/dp/B07DHRL34V", "https://m.media-amazon.com/images/I/41JShnIUmZL.jpg"),
     # 22/12/2026 nerdofertas/160722 pack-bonecos-marvel-hasbro-ml
     ("pack-bonecos-marvel-hasbro-ml", "🔥 Pack Bonecos Marvel Articulados: Homem Aranha, Homem de Ferro e Capitão América da Hasbro - R$ 46,95 no Pix\n-De R$ 119,99 (-61% no Pix; R$ 48,40 em outros meios)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/pack-bonecos-marvel-articulados-homem-aranha-homem-de-ferro-e-capitao-america-da-hasbro/p/MLB63018115?pdp_filters=item_id:MLB6920836188&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_Q_NP_2X_622288-MLA100951557841_122025-B.jpeg"),
+    # 22/12/2026 nerdofertas creme-dental-boni-natural-carvao-3un-amazon
+    ("creme-dental-boni-natural-carvao-3un-amazon", "🔥 Creme Dental Boni Natural Carvão Ativado Branqueador Sem Flúor 90g - 3 unidades - R$ 25,22 (R$ 8,41 cada)\n-De R$ 49,90 (-49%)\n\nhttps://www.amazon.com.br/dp/B0FCJDHML8", "https://m.media-amazon.com/images/I/61qbw4hpngL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
