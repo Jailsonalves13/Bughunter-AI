@@ -4897,6 +4897,8 @@ CUPONS = [
     ('ASROCK100', '🔥 Cupom KaBuM! em Produtos ASRock\n\n🏷️ R$ 100,00 OFF em produtos ASRock, sem valor mínimo informado\n\nCupom para copiar:\n`ASROCK100`\n\nCupom ativo hoje (22/12), válido até 23/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     # 22/12/2026 busca rápida 09:16 (Nerd post 160696): MELI5L
     ('MELI5L', '🔥 Cupom Mercado Livre em Todo o Site\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`MELI5L`\n\nCupom novo de hoje (22/12), válido hoje até 12h ou enquanto durar o estoque — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 22/12/2026 busca rápida 10:04 (Nerd post 160701): GOOGLE20
+    ('GOOGLE20', '🔥 Cupom Americanas em Gift Card Google Play\n\n🏷️ 20% OFF no Gift Card Google Play — o de R$ 300,00 sai por R$ 240,00\n\nCupom para copiar:\n`GOOGLE20`\n\nCupom ativo hoje (22/12) na página do produto — aplique o código na finalização antes que esgote, o desconto só aparece depois de aplicar (na página aparece R$ 300,00).\n\nResgate aqui\nhttps://www.americanas.com.br/google-play-online-pod-variable30-300-8763233/p'),
 ]
 
 
