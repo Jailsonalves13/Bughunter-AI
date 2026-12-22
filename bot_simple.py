@@ -4171,6 +4171,8 @@ PRODUTOS = [
     ("loreal-gel-limpeza-glycolic-bright-150g-amazon", "🔥 Gel de Limpeza L'Oréal Paris Anti-Marcas Glycolic-Bright 150g - R$ 22,99\n-De R$ 54,89 (-58%)\n\nhttps://www.amazon.com.br/dp/B0D43M99PS", "https://m.media-amazon.com/images/I/71IBK3e8tQL.jpg"),
     # 22/12/2026 cupons_do_dia/40374 kit-eudora-siage-liso-intenso-amazon
     ("kit-eudora-siage-liso-intenso-amazon", "🔥 Kit Eudora Siàge Liso Intenso Shampoo 250ml + Condicionador 125ml - R$ 49,90\n-De R$ 89,99 (-45%)\n\nhttps://www.amazon.com.br/dp/B0CBDGMHPD", "https://m.media-amazon.com/images/I/61b+oBGWGRL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 cupons_do_dia/40368 cafeina-absolut-200mg-30doses-amazon
+    ("cafeina-absolut-200mg-30doses-amazon", "🔥 Cafeína Absolut Nutrition 200mg 30 doses - R$ 25,75\n-De R$ 44,74 (-42%)\n\nhttps://www.amazon.com.br/dp/B0FMCBT6VB", "https://m.media-amazon.com/images/I/51O5NNGGEgL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
