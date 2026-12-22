@@ -4143,6 +4143,8 @@ PRODUTOS = [
     ("vestido-longo-preto-decote-v-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Preto Decote V Manga Curta com Fenda Lateral - R$ 18,99\n-De R$ 69,99 (-73%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH6QP11R", "https://m.media-amazon.com/images/I/61n363TF49L._AC_SL1500_.jpg"),
     # 22/12/2026 nerdofertas/160682 vestido-curto-preto-gola-polo-amazon
     ("vestido-curto-preto-gola-polo-amazon", "🔥 Vestido Curto Preto Gola Polo com Zíper Frontal e Corte Bodycon - R$ 19,99\n-De R$ 54,99 (-64%)\n\nhttps://www.amazon.com.br/dp/B0GH1SRZZ7", "https://m.media-amazon.com/images/I/71ts5ANNnYL._AC_UY1000_.jpg"),
+    # 22/12/2026 nerdofertas/160680 vestido-longo-vermelho-um-ombro-amazon
+    ("vestido-longo-vermelho-um-ombro-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Vermelho Um Ombro Corte Bodycon para Festas e Eventos - R$ 19,99\n-De R$ 79,99 (-75%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH1GJBCS", "https://m.media-amazon.com/images/I/31sXQXFrfcL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
