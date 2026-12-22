@@ -4149,6 +4149,8 @@ PRODUTOS = [
     ("camisa-manga-longa-preta-microfibra-amazon", "🔥 Camisa Manga Longa Preta de Microfibra Anti-Amarolamento e Rápido Seco - R$ 19,99\n-De R$ 49,99 (-60%)\n\nhttps://www.amazon.com.br/dp/B0GH7M138H", "https://m.media-amazon.com/images/I/61cMyUNaQfL._AC_UY1000_.jpg"),
     # 22/12/2026 nerdofertas/160679 vestido-longo-offwhite-um-ombro-amazon
     ("vestido-longo-offwhite-um-ombro-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Off-White Um Ombro com Saia Sereia Estilo Minimalista Luxuoso - R$ 19,99\n-De R$ 74,99 (-73%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH1798WT", "https://m.media-amazon.com/images/I/51xOFALUWtL._AC_UY1000_.jpg"),
+    # 22/12/2026 cupons_do_dia/40312 whisky-old-parr-12-anos-750ml-amazon
+    ("whisky-old-parr-12-anos-750ml-amazon", "🔥 Whisky Old Parr 12 anos 750ml - R$ 69,99\n-De R$ 126,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B00E0EUP66", "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
