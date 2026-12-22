@@ -4151,6 +4151,8 @@ PRODUTOS = [
     ("vestido-longo-offwhite-um-ombro-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Off-White Um Ombro com Saia Sereia Estilo Minimalista Luxuoso - R$ 19,99\n-De R$ 74,99 (-73%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH1798WT", "https://m.media-amazon.com/images/I/51xOFALUWtL._AC_UY1000_.jpg"),
     # 22/12/2026 cupons_do_dia/40312 whisky-old-parr-12-anos-750ml-amazon
     ("whisky-old-parr-12-anos-750ml-amazon", "🔥 Whisky Old Parr 12 anos 750ml - R$ 69,99\n-De R$ 126,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B00E0EUP66", "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 cupons_do_dia/40319 whisky-buchanans-deluxe-12-anos-750ml-amazon
+    ("whisky-buchanans-deluxe-12-anos-750ml-amazon", "🔥 Whisky Buchanan's Deluxe 12 anos 750ml - R$ 104,45\n-De R$ 189,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B001QZ5GUW", "https://m.media-amazon.com/images/I/41FsIQ2bzmL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
