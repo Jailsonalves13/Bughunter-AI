@@ -4904,6 +4904,8 @@ CUPONS = [
     # 22/12/2026 busca rápida 11:05 (Nerd até post 160708): AMDNATALINO-2212, MAGA5OFF-2212
     ('AMDNATALINO-2212', '🔁 Voltou! Cupom KaBuM! em Processadores AMD Selecionados\n\n🏷️ 12% OFF em processadores selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`AMDNATALINO`\n\nCupom reativado hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — 1 por CPF, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     ('MAGA5OFF-2212', '🔁 Voltou! Cupom KaBuM! em Smartphones Selecionados\n\n🏷️ 5% OFF em smartphones selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`MAGA5OFF`\n\nCupom reativado hoje (22/12), válido hoje até 23h59 ou enquanto durarem os cupons — 1 por CPF, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 22/12/2026 busca rápida 11:15 (Nerd post 160710): AMAZON-COMPRE2-50-2212
+    ('AMAZON-COMPRE2-50-2212', '🔥 Cupom Amazon em Selecionados\n\n🏷️ Compre 2 e ganhe 50% OFF em 1 item da seleção\n\nSem código: adicione 2 itens da lista ao carrinho — a oferta é aplicada automaticamente ao finalizar a compra, se elegível; o desconto só aparece na finalização.\n\nCupom ativo hoje (22/12), válido até 27/12/2026.\n\nResgate aqui\nhttps://www.amazon.com.br/promotion/psp/AOQPNBNYLXABK'),
 ]
 
 
