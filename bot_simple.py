@@ -4147,6 +4147,8 @@ PRODUTOS = [
     ("vestido-longo-vermelho-um-ombro-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Vermelho Um Ombro Corte Bodycon para Festas e Eventos - R$ 19,99\n-De R$ 79,99 (-75%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH1GJBCS", "https://m.media-amazon.com/images/I/31sXQXFrfcL.jpg"),
     # 22/12/2026 nerdofertas/160681 camisa-manga-longa-preta-microfibra-amazon
     ("camisa-manga-longa-preta-microfibra-amazon", "🔥 Camisa Manga Longa Preta de Microfibra Anti-Amarolamento e Rápido Seco - R$ 19,99\n-De R$ 49,99 (-60%)\n\nhttps://www.amazon.com.br/dp/B0GH7M138H", "https://m.media-amazon.com/images/I/61cMyUNaQfL._AC_UY1000_.jpg"),
+    # 22/12/2026 nerdofertas/160679 vestido-longo-offwhite-um-ombro-amazon
+    ("vestido-longo-offwhite-um-ombro-amazon", "🚨 BUG DE PREÇO 🔥 Vestido Longo Off-White Um Ombro com Saia Sereia Estilo Minimalista Luxuoso - R$ 19,99\n-De R$ 74,99 (-73%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0GH1798WT", "https://m.media-amazon.com/images/I/51xOFALUWtL._AC_UY1000_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
