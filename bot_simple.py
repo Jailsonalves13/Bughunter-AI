@@ -4155,6 +4155,8 @@ PRODUTOS = [
     ("whisky-buchanans-deluxe-12-anos-750ml-amazon", "🔥 Whisky Buchanan's Deluxe 12 anos 750ml - R$ 104,45\n-De R$ 189,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B001QZ5GUW", "https://m.media-amazon.com/images/I/41FsIQ2bzmL.jpg"),
     # 22/12/2026 cupons_do_dia/40328 bic-comfort3-advance-4un-amazon
     ("bic-comfort3-advance-4un-amazon", "🔥 BIC Aparelho de Barbear Comfort 3 Advance Pele Sensível 4 unidades - R$ 12,99\n-De R$ 22,90 (-43%)\n\nhttps://www.amazon.com.br/dp/B07CVVMMVG", "https://m.media-amazon.com/images/I/61XK5R8mPGL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 cupons_do_dia/40344 dove-shampoo-reconstrucao-aminoacido-600ml-amazon
+    ("dove-shampoo-reconstrucao-aminoacido-600ml-amazon", "🔥 Dove Shampoo Reconstrução + Aminoácido 600ml Pump - R$ 23,80\n-De R$ 50,91 (-53%)\n-Resgate o cupom de R$ 3,10 no anúncio — o valor de R$ 23,80 só aparece depois de resgatar o cupom (preço sem cupom: R$ 26,90)\n\nhttps://www.amazon.com.br/dp/B0FG1QYL12", "https://m.media-amazon.com/images/I/61lce9rTH7L._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
