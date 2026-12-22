@@ -5779,6 +5779,11 @@ def feed_shopee(tg):
                 con.commit()
                 con.close()
                 nomes_existentes.add(_normalizar_nome(nome))
+                # WhatsApp (permanente): o feed Shopee tambem repassa ao
+                # canal, uma vez; o link ja e o offerLink de afiliado dele.
+                registrar_outbox_whatsapp(
+                    f"shopee-feed-{item_id}", texto, foto_url=foto,
+                    kind="bug" if desconto >= 70 else "produto")
                 for user_id in inscritos:
                     try:
                         try:
@@ -6002,6 +6007,11 @@ def feed_ml(tg):
                 con.commit()
                 con.close()
                 nomes_existentes.add(_normalizar_nome(nome))
+                # WhatsApp (permanente): o feed ML tambem repassa ao canal,
+                # uma vez; o link ja sai com a etiqueta de afiliado dele.
+                registrar_outbox_whatsapp(
+                    f"ml-feed-{item_id}", texto, foto_url=foto,
+                    kind="bug" if desconto >= 70 else "produto")
                 for user_id in inscritos:
                     try:
                         try:
@@ -6265,6 +6275,12 @@ def leitor_cupons(tg):
                         corpo = corrigir_link_amazon(corpo)
                         corpo = corrigir_link_kabum(corpo)
                         foto = FOTOS_LOJA.get(loja or "")
+                        # WhatsApp (permanente): cupom do leitor tambem
+                        # repassa ao canal, uma vez, como cupom (fura a
+                        # fila); links ja corrigidos acima.
+                        registrar_outbox_whatsapp(
+                            f"leitor-{chave_codigo}", corpo,
+                            foto_url=None, kind="cupom")
                         for user_id in inscritos:
                             try:
                                 if foto:
