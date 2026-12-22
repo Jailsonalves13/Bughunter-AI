@@ -4862,6 +4862,9 @@ CUPONS = [
     ("VOLUME30", "🔥 Cupom KaBuM! em Fone Sony Pulse Explore\n\n🏷️ 30% OFF no fone sem fio Sony Pulse Explore, sem valor mínimo informado\n\nCupom para copiar:\n`VOLUME30`\n\nCupom novo de hoje (21/12), válido até 21/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/"),
     # Novo 21/12/2026 (busca rápida 22:09, Nerd até post 160674): NATALZAF12
     ("NATALZAF12", "🔥 Cupom KaBuM! em Placas de Vídeo Selecionadas\n\n🏷️ 12% OFF em placas de vídeo selecionadas, sem valor mínimo informado\n\nCupom para copiar:\n`NATALZAF12`\n\nCupom novo de hoje (21/12), válido até 22/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/"),
+    # Novos 21/12/2026 (busca rápida 22:25, Nerd até post 160674): DESCONTOEXTRA30, CUPOMNAHORA25
+    ("DESCONTOEXTRA30", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\nCupom para copiar:\n`DESCONTOEXTRA30`\n\nCupom novo de hoje (21/12), válido até 04/01/2027 em produtos elegíveis — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
+    ("CUPOMNAHORA25", "🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\nCupom para copiar:\n`CUPOMNAHORA25`\n\nCupom novo de hoje (21/12), válido até 04/01/2027 em produtos elegíveis — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons"),
 ]
 
 
