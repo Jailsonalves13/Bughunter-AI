@@ -5917,6 +5917,15 @@ def feed_ml(tg):
                         token = ""
                     time.sleep(90)
                     continue
+                if com_preco == 0:
+                    # Catálogo abre (200) mas não entrega preço de terceiro
+                    # (confirmado nos logs em 22/12/2026): sem preço não há
+                    # desconto verificável, então não posta nada e espaça
+                    # a tentativa para não martelar a API (429 já visto).
+                    print("ML feed: catalogo sem preco de terceiro, "
+                          "nova tentativa em 30min", flush=True)
+                    time.sleep(1800)
+                    continue
 
             con = sqlite3.connect(DB_PATH)
             ja_postados = {r[0] for r in con.execute(
@@ -6012,7 +6021,7 @@ def feed_ml(tg):
 # canal (resgate sai pela página oficial da loja ou com o link do Jailson),
 # código sempre entre crases. Na primeira vez que roda, só marca os posts
 # atuais como vistos — não posta nada antigo. Código permanente: NÃO remover.
-LEITOR_CANAIS = ["nerdofertas"]
+LEITOR_CANAIS = ["nerdofertas", "cupons_do_dia"]
 
 LEITOR_LOJAS = [
     ("mercado livre", "Mercado Livre", "https://www.mercadolivre.com.br/cupons"),
