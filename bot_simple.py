@@ -4175,6 +4175,8 @@ PRODUTOS = [
     ("cafeina-absolut-200mg-30doses-amazon", "🔥 Cafeína Absolut Nutrition 200mg 30 doses - R$ 25,75\n-De R$ 44,74 (-42%)\n\nhttps://www.amazon.com.br/dp/B0FMCBT6VB", "https://m.media-amazon.com/images/I/51O5NNGGEgL._AC_UF1000,1000_QL80_.jpg"),
     # 22/12/2026 nerdofertas/160721 mouse-vxe-dragonfly-r1-se-aliexpress
     ("mouse-vxe-dragonfly-r1-se-aliexpress", "🔥 Mouse Sem Fio VXE Dragonfly R1 SE (ATK Gear) PAW3395 SE, Bluetooth, Leve, cor Branca - R$ 127,59\n-De R$ 265,81 (-52%)\n-Frete R$ 24,00 + imposto estimado R$ 26,19 (compra internacional)\n-2% de desconto extra com moedas na página\n\nhttps://pt.aliexpress.com/item/1005008248133489.html", "https://ae-pic-a1.aliexpress-media.com/kf/S3642f55608d54702ae333fa2249f7586r.jpg"),
+    # 22/12/2026 cupons_do_dia/40383 espumante-casa-perini-brut-750ml-amazon
+    ("espumante-casa-perini-brut-750ml-amazon", "🔥 Espumante Casa Perini Brut 750ml - R$ 45,90\n-De R$ 76,90 (-40%)\n\nhttps://www.amazon.com.br/dp/B07XTRQ14Z", "https://m.media-amazon.com/images/I/61VFkLad6rL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
