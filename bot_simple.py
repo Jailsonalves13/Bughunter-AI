@@ -4153,6 +4153,8 @@ PRODUTOS = [
     ("whisky-old-parr-12-anos-750ml-amazon", "🔥 Whisky Old Parr 12 anos 750ml - R$ 69,99\n-De R$ 126,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B00E0EUP66", "https://m.media-amazon.com/images/I/51IQlv4pAdL._AC_UF1000,1000_QL80_.jpg"),
     # 22/12/2026 cupons_do_dia/40319 whisky-buchanans-deluxe-12-anos-750ml-amazon
     ("whisky-buchanans-deluxe-12-anos-750ml-amazon", "🔥 Whisky Buchanan's Deluxe 12 anos 750ml - R$ 104,45\n-De R$ 189,90 (-45%)\n\nhttps://www.amazon.com.br/dp/B001QZ5GUW", "https://m.media-amazon.com/images/I/41FsIQ2bzmL.jpg"),
+    # 22/12/2026 cupons_do_dia/40328 bic-comfort3-advance-4un-amazon
+    ("bic-comfort3-advance-4un-amazon", "🔥 BIC Aparelho de Barbear Comfort 3 Advance Pele Sensível 4 unidades - R$ 12,99\n-De R$ 22,90 (-43%)\n\nhttps://www.amazon.com.br/dp/B07CVVMMVG", "https://m.media-amazon.com/images/I/61XK5R8mPGL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
