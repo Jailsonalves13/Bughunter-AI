@@ -4886,6 +4886,9 @@ CUPONS = [
     ("SHOPEE-TECH-100-999-2212", "🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom reativado hoje (22/12) — sem código: resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/espaco-tecnologia}}"),
     # 22/12/2026 busca rápida: SHOPEE-XBRI-10-349-2212
     ("SHOPEE-XBRI-10-349-2212", "🔥 Cupom Shopee Exclusivo XBRI\n\n🏷️ 10% OFF em compras acima de R$ 349,00 (limite R$ 35,00 OFF)\n\nCupom ativo hoje (22/12), válido até 31/12/2026 às 23h59 em produtos selecionados — sem código: resgate pelo link (botão \"Eu quero\") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}"),
+    # 22/12/2026 busca rápida 07:10: 50YOTEI, ASROCK100
+    ('50YOTEI', '🔥 Cupom KaBuM! em Produtos Selecionados\n\n🏷️ R$ 50,00 OFF em produtos selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`50YOTEI`\n\nCupom ativo hoje (22/12), válido até 23/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    ('ASROCK100', '🔥 Cupom KaBuM! em Produtos ASRock\n\n🏷️ R$ 100,00 OFF em produtos ASRock, sem valor mínimo informado\n\nCupom para copiar:\n`ASROCK100`\n\nCupom ativo hoje (22/12), válido até 23/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
