@@ -4169,6 +4169,8 @@ PRODUTOS = [
     # 22/12/2026 nerdofertas/160717 parafusa-epsilon-eps8579-ml
     ("parafusa-epsilon-eps8579-ml", "🔥 Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador - R$ 59,96\n-De R$ 149,90 (-60%)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879?pdp_filters=item_id:MLB5668650827&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-F.jpg"),
     ("loreal-gel-limpeza-glycolic-bright-150g-amazon", "🔥 Gel de Limpeza L'Oréal Paris Anti-Marcas Glycolic-Bright 150g - R$ 22,99\n-De R$ 54,89 (-58%)\n\nhttps://www.amazon.com.br/dp/B0D43M99PS", "https://m.media-amazon.com/images/I/71IBK3e8tQL.jpg"),
+    # 22/12/2026 cupons_do_dia/40374 kit-eudora-siage-liso-intenso-amazon
+    ("kit-eudora-siage-liso-intenso-amazon", "🔥 Kit Eudora Siàge Liso Intenso Shampoo 250ml + Condicionador 125ml - R$ 49,90\n-De R$ 89,99 (-45%)\n\nhttps://www.amazon.com.br/dp/B0CBDGMHPD", "https://m.media-amazon.com/images/I/61b+oBGWGRL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
