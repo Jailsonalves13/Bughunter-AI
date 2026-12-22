@@ -4177,6 +4177,8 @@ PRODUTOS = [
     ("mouse-vxe-dragonfly-r1-se-aliexpress", "🔥 Mouse Sem Fio VXE Dragonfly R1 SE (ATK Gear) PAW3395 SE, Bluetooth, Leve, cor Branca - R$ 127,59\n-De R$ 265,81 (-52%)\n-Frete R$ 24,00 + imposto estimado R$ 26,19 (compra internacional)\n-2% de desconto extra com moedas na página\n\nhttps://pt.aliexpress.com/item/1005008248133489.html", "https://ae-pic-a1.aliexpress-media.com/kf/S3642f55608d54702ae333fa2249f7586r.jpg"),
     # 22/12/2026 cupons_do_dia/40383 espumante-casa-perini-brut-750ml-amazon
     ("espumante-casa-perini-brut-750ml-amazon", "🔥 Espumante Casa Perini Brut 750ml - R$ 45,90\n-De R$ 76,90 (-40%)\n\nhttps://www.amazon.com.br/dp/B07XTRQ14Z", "https://m.media-amazon.com/images/I/61VFkLad6rL._AC_UF1000,1000_QL80_.jpg"),
+    # 22/12/2026 nerdofertas/160706 jogo-tacas-haus-concept-lotus-6pecas-magalu
+    ("jogo-tacas-haus-concept-lotus-6pecas-magalu", "🔥 Jogo de Taças de Vidro para Sobremesa Transparente 150ml 6 Peças Haus Concept Lótus - R$ 17,98 no Pix\n-De R$ 34,00 (-47% com cupom)\n-Cupom: `CUPOMDIADOCE`\n-O valor de R$ 17,98 só aparece aplicando o cupom no app Magalu e pagando no Pix — sem o cupom sai por R$ 34,00\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/jogo-de-tacas-de-vidro-para-sobremesa-transparente-150ml-6-pecas-haus-concept-lotus/p/238303600/ud/tcsb/", "https://a-static.mlcdn.com.br/600x600/jogo-de-tacas-de-vidro-para-sobremesa-transparente-150ml-6-pecas-haus-concept-lotus/magazineluiza/238303600/bdb4c9583348c98fc83a63a6bdf99559.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
