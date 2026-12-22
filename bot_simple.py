@@ -5851,26 +5851,72 @@ def feed_ml(tg):
                 print("ML feed: token da aplicação obtido", flush=True)
             keyword = ML_KEYWORDS[ciclo % len(ML_KEYWORDS)]
             ciclo += 1
+
+            def ml_get(caminho):
+                req = urllib.request.Request(
+                    f"https://api.mercadolibre.com{caminho}",
+                    headers={"Authorization": f"Bearer {token}",
+                             "Accept": "application/json"},
+                )
+                try:
+                    with urllib.request.urlopen(req, timeout=30) as resp:
+                        return resp.status, json.loads(
+                            resp.read().decode("utf-8", "replace"))
+                except urllib.error.HTTPError as e:
+                    corpo = e.read().decode("utf-8", "replace")[:200]
+                    return e.code, {"_corpo": corpo}
+
+            # Busca de anúncios de terceiros: o ML responde 403 para app
+            # comum (confirmado nos logs em 22/12/2026). Caminho oficial
+            # alternativo: catálogo (/products/search + buy_box_winner).
             qs = urllib.parse.urlencode({
                 "q": keyword, "limit": 50, "sort": "sold_quantity_desc",
             })
-            req = urllib.request.Request(
-                f"https://api.mercadolibre.com/sites/MLB/search?{qs}",
-                headers={"Authorization": f"Bearer {token}",
-                         "Accept": "application/json"},
-            )
-            try:
-                with urllib.request.urlopen(req, timeout=30) as resp:
-                    dados = json.loads(resp.read().decode("utf-8", "replace"))
-            except urllib.error.HTTPError as e:
-                corpo = e.read().decode("utf-8", "replace")[:200]
-                print(f"ML feed ERRO API HTTP {e.code}: {limpar(corpo)}",
-                      flush=True)
-                if e.code in (401, 403):
-                    token = ""
-                time.sleep(90)
-                continue
-            results = dados.get("results") or []
+            status, dados = ml_get(f"/sites/MLB/search?{qs}")
+            if status == 200:
+                results = dados.get("results") or []
+            else:
+                qs_cat = urllib.parse.urlencode({
+                    "status": "active", "site_id": "MLB", "q": keyword,
+                    "limit": 20,
+                })
+                status_cat, dados_cat = ml_get(f"/products/search?{qs_cat}")
+                brutos = (dados_cat.get("results") or []) \
+                    if status_cat == 200 else []
+                results = []
+                com_preco = 0
+                for prod in brutos[:20]:
+                    vencedor = prod.get("buy_box_winner") or {}
+                    if not vencedor.get("price") and prod.get("id"):
+                        st_det, det = ml_get(f"/products/{prod['id']}")
+                        if st_det == 200:
+                            vencedor = det.get("buy_box_winner") or {}
+                            prod = {**prod, **{k: det[k] for k in
+                                    ("name", "pictures", "permalink")
+                                    if det.get(k)}}
+                    if vencedor.get("price"):
+                        com_preco += 1
+                    fotos = prod.get("pictures") or []
+                    results.append({
+                        "id": vencedor.get("item_id") or prod.get("id"),
+                        "title": prod.get("name") or "",
+                        "thumbnail": (fotos[0].get("url") if fotos else ""),
+                        "permalink": vencedor.get("permalink")
+                        or prod.get("permalink") or "",
+                        "price": vencedor.get("price"),
+                        "original_price": vencedor.get("original_price"),
+                        "sold_quantity": 0,
+                    })
+                print(f"ML feed catalogo: '{keyword}' busca HTTP {status}, "
+                      f"catalogo HTTP {status_cat}, {len(brutos)} produtos, "
+                      f"{com_preco} com preco", flush=True)
+                if status_cat != 200:
+                    print("ML feed ERRO catalogo: "
+                          f"{limpar(dados_cat.get('_corpo', ''))}", flush=True)
+                    if status_cat in (401, 403):
+                        token = ""
+                    time.sleep(90)
+                    continue
 
             con = sqlite3.connect(DB_PATH)
             ja_postados = {r[0] for r in con.execute(
