@@ -4168,6 +4168,7 @@ PRODUTOS = [
     ("bozzano-extreme-sport-2un-amazon", "🔥 [2 UNIDADES] Bozzano Desodorante Extreme Sport Aerossol Masculino 200ml - R$ 14,68 (R$ 7,34 cada)\n-De R$ 27,98 nas 2 unidades (-48%)\n-Compre 2 e ganhe 50% OFF em 1 — o valor de R$ 14,68 só aparece adicionando 2 unidades ao carrinho\n\nhttps://www.amazon.com.br/dp/B0DJMYRFVW", "https://m.media-amazon.com/images/I/31XlcR0dFcL.jpg"),
     # 22/12/2026 nerdofertas/160717 parafusa-epsilon-eps8579-ml
     ("parafusa-epsilon-eps8579-ml", "🔥 Parafusadeira Furadeira De Impacto 12V Sem Fio Epsilon EPS-8579 com Bateria Carregador - R$ 59,96\n-De R$ 149,90 (-60%)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/parafusadeira-furadeira-de-impacto-12v-sem-fio-epsilon-eps-8579-com-bateria-carregador/p/MLB79105879?pdp_filters=item_id:MLB5668650827&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-F.jpg"),
+    ("loreal-gel-limpeza-glycolic-bright-150g-amazon", "🔥 Gel de Limpeza L'Oréal Paris Anti-Marcas Glycolic-Bright 150g - R$ 22,99\n-De R$ 54,89 (-58%)\n\nhttps://www.amazon.com.br/dp/B0D43M99PS", "https://m.media-amazon.com/images/I/71IBK3e8tQL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
