@@ -4996,6 +4996,8 @@ CUPONS = [
     # 23/12/2026 busca rápida 15:02 (Nerd 160852): IDMELI356, MELIJS
     ('IDMELI356', '🔥 Cupom Mercado Livre em Supermercado\n\n🏷️ 10% OFF em compras acima de R$ 149,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`IDMELI356`\n\nCupom novo de hoje (23/12) às 15h em itens selecionados de Supermercado — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     ('MELIJS', '🔥 Cupom Mercado Livre em Auto e Ferramentas\n\n🏷️ 15% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIJS`\n\nCupom novo de hoje (23/12) às 15h, válido na lista de Auto e Ferramentas (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 23/12/2026 busca rápida 17:37 (cupons_do_dia 40603): KORUJAO12
+    ('KORUJAO12', '🔥 Cupom KaBuM! em Placas de Vídeo Selecionadas\n\n🏷️ 12% OFF em placas de vídeo selecionadas, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO12`\n\nCupom novo de hoje (23/12), Korujão KaBuM! — use a partir das 20h de hoje até as 8h de 24/12/2026 em itens selecionados da lista, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\n🔗 Lista:\nhttps://www.kabum.com.br/lojas/korujao-kabum'),
 ]
 
 
