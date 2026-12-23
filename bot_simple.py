@@ -4956,6 +4956,8 @@ CUPONS = [
     # 22/12/2026 busca rápida 17:18: OFERTASELECIONADA30, OFERTASELECIONADA25
     ('OFERTASELECIONADA30', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\nCupom para copiar:\n`OFERTASELECIONADA30`\n\nCupom novo de hoje (22/12) em produtos elegíveis — ative na página de cupons antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     ('OFERTASELECIONADA25', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\nCupom para copiar:\n`OFERTASELECIONADA25`\n\nCupom novo de hoje (22/12) em produtos elegíveis — ative na página de cupons antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 23/12/2026 busca rápida 00:06 (Nerd 160737): F1N4LD04N0SH0
+    ('F1N4LD04N0SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 70,00 OFF em compras acima de R$ 350,00\n\nCupom para copiar:\n`F1N4LD04N0SH0`\n\nCupom novo de hoje (23/12), Esquenta 1.1 — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
 ]
 
 
