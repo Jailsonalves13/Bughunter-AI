@@ -4194,6 +4194,8 @@ PRODUTOS = [
     # 22/12/2026 nerdofertas/160728-160729 jogo-panelas-neuhaus-5-pecas-balanca-amazon secador-storm-titanium-2150w-amazon
     ("jogo-panelas-neuhaus-5-pecas-balanca-amazon", "🚨 BUG DE PREÇO\n🔥 NEUHAUS Jogo de Panelas 5 Peças com Revestimento Cerâmico + Balança Digital Marble Life Vanilla - R$ 141,55 no Pix\n-De R$ 649,00 (-78%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0DJ9YZ7GF", "https://m.media-amazon.com/images/I/71eDoz0bWJL._AC_SL1000_.jpg"),
     ("secador-storm-titanium-2150w-amazon", "🔥 Secador Storm Titanium Profissional 2150W 127V - R$ 94,05 no Pix\n-De R$ 289,90 (-68%)\n\nhttps://www.amazon.com.br/dp/B09S7VZLVL", "https://m.media-amazon.com/images/I/41Cjd9wjFFL._AC_SL1000_.jpg"),
+    # 23/12/2026 cupons_do_dia/40493 listerine-cool-mint-250ml-amazon
+    ("listerine-cool-mint-250ml-amazon", "🔥 Enxaguante Bucal Listerine Cool Mint, Sem Álcool, 250ml - R$ 9,78\n-De R$ 17,99 (-46%)\n\nhttps://www.amazon.com.br/dp/B07DFT28NS", "https://m.media-amazon.com/images/I/61Vr6y18PvL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
