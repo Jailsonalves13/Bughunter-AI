@@ -4203,6 +4203,8 @@ PRODUTOS = [
     ("estojo-reval-goodie-462-preto-amazon", "🔥 Estojo Reval Goodie 462, Pop Laminado Plástico, Preto - R$ 5,91\n-De R$ 15,36 (-61%)\n\nhttps://www.amazon.com.br/dp/B01KHM5J6A", "https://m.media-amazon.com/images/I/51Iw7qIlpkL.jpg"),
     # 23/12/2026 cupons_do_dia/40529 whisky-jack-daniels-tennessee-fire-700ml-amazon
     ("whisky-jack-daniels-tennessee-fire-700ml-amazon", "🔥 Whisky Jack Daniel's Tennessee Fire 700mL - R$ 79,90 no Pix\n-De R$ 144,90 (-45% no Pix; R$ 88,78 no cartão)\n\nhttps://www.amazon.com.br/dp/B07F8JQYLL", "https://m.media-amazon.com/images/I/71G+x+hUYuL._AC_UF1000,1000_QL80_.jpg"),
+    # 23/12/2026 nerdofertas/160817 papel-higienico-neve-toque-das-ondas-12-rolos-amazon
+    ("papel-higienico-neve-toque-das-ondas-12-rolos-amazon", "🔥 Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M - R$ 17,01 na recorrência\n-De R$ 32,49 (-48% na recorrência; compra única R$ 18,90)\n-Marque a recorrência (Programe e Poupe) para chegar nesse valor — dá para cancelar depois\n\nhttps://www.amazon.com.br/dp/B0FHGDL31P", "https://m.media-amazon.com/images/I/61iC47nPfOL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
