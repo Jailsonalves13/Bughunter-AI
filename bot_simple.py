@@ -5002,6 +5002,8 @@ CUPONS = [
     ('KORUJAO12', '🔥 Cupom KaBuM! em Placas de Vídeo Selecionadas\n\n🏷️ 12% OFF em placas de vídeo selecionadas, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO12`\n\nCupom novo de hoje (23/12), Korujão KaBuM! — use a partir das 20h de hoje até as 8h de 24/12/2026 em itens selecionados da lista, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\n🔗 Lista:\nhttps://www.kabum.com.br/lojas/korujao-kabum'),
     # 23/12/2026 busca rápida 18:07: PLAYNOSOM
     ('PLAYNOSOM', '🔥 Cupom KaBuM! no Fone Sony Pulse Explore\n\n🏷️ 40% OFF no Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, sem valor mínimo informado\n\nCupom para copiar:\n`PLAYNOSOM`\n\nCupom novo de hoje (23/12), válido até hoje às 23h59 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 23/12/2026 busca rápida 18:14 (nerdofertas 160860): 20D3Z99UP
+    ('20D3Z99UP', '🔥 Cupom Shopee\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 99,00\n\nCupom para copiar:\n`20D3Z99UP`\n\nCupom novo de hoje (23/12) às 18h — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
 ]
 
 
