@@ -4211,6 +4211,8 @@ PRODUTOS = [
     ("perfume-adidas-vibes-chill-zone-30ml-amazon", "🔥 Perfume Vibes Chill Zone Adidas 30 ml - R$ 47,76\n-De R$ 103,35 (-54%)\n\nhttps://www.amazon.com.br/dp/B0D7MK8SC7", "https://m.media-amazon.com/images/I/41AKrP+VyIL._AC_UF1000,1000_QL80_.jpg"),
     # 23/12/2026 cupons_do_dia/40593 shampoo-johnsons-baby-glicerina-750ml-amazon
     ("shampoo-johnsons-baby-glicerina-750ml-amazon", "🔥 Shampoo de Glicerina Johnson's Baby, 750ml - R$ 29,49\n-De R$ 62,99 (-53%; R$ 28,02 na recorrência Programe e Poupe)\n\nhttps://www.amazon.com.br/dp/B07DHSCLPR", "https://m.media-amazon.com/images/I/41r01KSc5DL._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-23 cupons_do_dia 40597
+    ("desodorante-creme-rexona-all-body-ocean-rush-75g-amazon", "🔥 Desodorante Creme Rexona All Body Ocean Rush 75g - R$ 13,90\n-De R$ 26,90 (-48%)\n\nhttps://www.amazon.com.br/dp/B0F1HF6NM8", "https://m.media-amazon.com/images/I/51Q0nvYESnL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
