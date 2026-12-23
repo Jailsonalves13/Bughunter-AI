@@ -4198,6 +4198,9 @@ PRODUTOS = [
     ("listerine-cool-mint-250ml-amazon", "🔥 Enxaguante Bucal Listerine Cool Mint, Sem Álcool, 250ml - R$ 9,78\n-De R$ 17,99 (-46%)\n\nhttps://www.amazon.com.br/dp/B07DFT28NS", "https://m.media-amazon.com/images/I/61Vr6y18PvL._AC_UF1000,1000_QL80_.jpg"),
     # 23/12/2026 cupons_do_dia/40514 protetor-solar-neutrogena-sun-fresh-fps70-40g-amazon
     ("protetor-solar-neutrogena-sun-fresh-fps70-40g-amazon", "🔥 Protetor Solar Facial Neutrogena Sun Fresh Derm Care Sem Cor FPS 70, 40g - R$ 36,38 na recorrência\n-De R$ 83,99 (-57% na recorrência; compra única R$ 38,30)\n-Resgate o cupom de R$ 7,26 no anúncio (somente pedidos do Programe e Poupe) — o desconto extra só aparece depois de resgatar o cupom\n\nhttps://www.amazon.com.br/dp/B08NVMP2YZ", "https://m.media-amazon.com/images/I/4172WubM1kL._AC_UF1000,1000_QL80_.jpg"),
+    # 23/12/2026 cupons_do_dia/40515-40516 comedouro-pet-games-gatos-azul-amazon estojo-reval-goodie-462-preto-amazon
+    ("comedouro-pet-games-gatos-azul-amazon", "🔥 Pet Games Comedouro Funcional Gatos, Azul - R$ 18,95\n-De R$ 49,79 (-61%)\n\nhttps://www.amazon.com.br/dp/B07Y5K6X8C", "https://m.media-amazon.com/images/I/31tZka0UkIL.jpg"),
+    ("estojo-reval-goodie-462-preto-amazon", "🔥 Estojo Reval Goodie 462, Pop Laminado Plástico, Preto - R$ 5,91\n-De R$ 15,36 (-61%)\n\nhttps://www.amazon.com.br/dp/B01KHM5J6A", "https://m.media-amazon.com/images/I/51Iw7qIlpkL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
