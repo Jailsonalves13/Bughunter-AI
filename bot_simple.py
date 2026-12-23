@@ -5010,6 +5010,8 @@ CUPONS = [
     ('20D3Z99UP', '🔥 Cupom Shopee\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 99,00\n\nCupom para copiar:\n`20D3Z99UP`\n\nCupom novo de hoje (23/12) às 18h — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
     # 23/12/2026 busca rápida 18:46 (nerdofertas 160859): AFILIADOSVW10
     ('AFILIADOSVW10', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 10% OFF em compras acima de R$ 100,00 (limite R$ 30,00 OFF)\n\nCupom para copiar:\n`AFILIADOSVW10`\n\nCupom novo de hoje (23/12), válido na lista de selecionados (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 23/12/2026 busca rápida 19:27 (nerdofertas 160863): ML-PROXIMO-40-199-2312
+    ('ML-PROXIMO-40-199-2312', '🔥 Próximo Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\n⏰ Resgate agora (até 23h59 de hoje, 23/12) para usar após a meia-noite (24/12) — depois das 23h59 não dá mais para resgatar.\n\nSem código: resgate no app do Mercado Livre\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em "Mais" no rodapé do app\n3️⃣ Clique em "Cupons de Natal"\n4️⃣ Resgate o cupom\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
