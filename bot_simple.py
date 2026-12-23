@@ -4986,6 +4986,9 @@ CUPONS = [
     # 23/12/2026 busca rápida 14:53 (Nerd 160848): IPHONE8OFF, TVCOMGTA
     ('IPHONE8OFF', '🔥 Cupom KaBuM! em iPhones Selecionados\n\n🏷️ 8% OFF em iPhones selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`IPHONE8OFF`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     ('TVCOMGTA', '🔥 Cupom KaBuM! em Smart TV 55" Crystal UHD\n\n🏷️ 7% OFF na Smart TV 55 polegadas Crystal UHD, sem valor mínimo informado\n\nCupom para copiar:\n`TVCOMGTA`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 23/12/2026 busca rápida 14:57 (Nerd 160848): PLAY150, GTANATV
+    ('PLAY150', '🔥 Cupom KaBuM! em Itens Selecionados\n\n🏷️ R$ 150,00 OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`PLAY150`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    ('GTANATV', '🔥 Cupom KaBuM! em Itens Selecionados\n\n🏷️ 5% OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`GTANATV`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
