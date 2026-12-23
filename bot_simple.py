@@ -4196,6 +4196,8 @@ PRODUTOS = [
     ("secador-storm-titanium-2150w-amazon", "🔥 Secador Storm Titanium Profissional 2150W 127V - R$ 94,05 no Pix\n-De R$ 289,90 (-68%)\n\nhttps://www.amazon.com.br/dp/B09S7VZLVL", "https://m.media-amazon.com/images/I/41Cjd9wjFFL._AC_SL1000_.jpg"),
     # 23/12/2026 cupons_do_dia/40493 listerine-cool-mint-250ml-amazon
     ("listerine-cool-mint-250ml-amazon", "🔥 Enxaguante Bucal Listerine Cool Mint, Sem Álcool, 250ml - R$ 9,78\n-De R$ 17,99 (-46%)\n\nhttps://www.amazon.com.br/dp/B07DFT28NS", "https://m.media-amazon.com/images/I/61Vr6y18PvL._AC_UF1000,1000_QL80_.jpg"),
+    # 23/12/2026 cupons_do_dia/40514 protetor-solar-neutrogena-sun-fresh-fps70-40g-amazon
+    ("protetor-solar-neutrogena-sun-fresh-fps70-40g-amazon", "🔥 Protetor Solar Facial Neutrogena Sun Fresh Derm Care Sem Cor FPS 70, 40g - R$ 36,38 na recorrência\n-De R$ 83,99 (-57% na recorrência; compra única R$ 38,30)\n-Resgate o cupom de R$ 7,26 no anúncio (somente pedidos do Programe e Poupe) — o desconto extra só aparece depois de resgatar o cupom\n\nhttps://www.amazon.com.br/dp/B08NVMP2YZ", "https://m.media-amazon.com/images/I/4172WubM1kL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
