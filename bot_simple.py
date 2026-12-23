@@ -4187,6 +4187,8 @@ PRODUTOS = [
     ("pack-bonecos-marvel-hasbro-ml", "🔥 Pack Bonecos Marvel Articulados: Homem Aranha, Homem de Ferro e Capitão América da Hasbro - R$ 46,95 no Pix\n-De R$ 119,99 (-61% no Pix; R$ 48,40 em outros meios)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/pack-bonecos-marvel-articulados-homem-aranha-homem-de-ferro-e-capitao-america-da-hasbro/p/MLB63018115?pdp_filters=item_id:MLB6920836188&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_Q_NP_2X_622288-MLA100951557841_122025-B.jpeg"),
     # 22/12/2026 nerdofertas creme-dental-boni-natural-carvao-3un-amazon
     ("creme-dental-boni-natural-carvao-3un-amazon", "🔥 Creme Dental Boni Natural Carvão Ativado Branqueador Sem Flúor 90g - 3 unidades - R$ 25,22 (R$ 8,41 cada)\n-De R$ 49,90 (-49%)\n\nhttps://www.amazon.com.br/dp/B0FCJDHML8", "https://m.media-amazon.com/images/I/61qbw4hpngL.jpg"),
+    # 22/12/2026 nerdofertas/160727 bio-oil-gel-pele-seca-50ml-amazon
+    ("bio-oil-gel-pele-seca-50ml-amazon", "🔥 Gel para Pele Seca Bio-Oil Incolor 50ml - R$ 13,12 na recorrência\n-De R$ 35,99 (-64% na recorrência; compra única R$ 14,58)\n-Marque a recorrência (Programe e Poupe) para chegar nos R$ 13,12 — pode cancelar depois\n\nhttps://www.amazon.com.br/dp/B07VVB5NGC", "https://m.media-amazon.com/images/I/51QIPhSnePL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
