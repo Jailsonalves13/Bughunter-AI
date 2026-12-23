@@ -5000,6 +5000,8 @@ CUPONS = [
     ('MELIJS', '🔥 Cupom Mercado Livre em Auto e Ferramentas\n\n🏷️ 15% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIJS`\n\nCupom novo de hoje (23/12) às 15h, válido na lista de Auto e Ferramentas (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     # 23/12/2026 busca rápida 17:37 (cupons_do_dia 40603): KORUJAO12
     ('KORUJAO12', '🔥 Cupom KaBuM! em Placas de Vídeo Selecionadas\n\n🏷️ 12% OFF em placas de vídeo selecionadas, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO12`\n\nCupom novo de hoje (23/12), Korujão KaBuM! — use a partir das 20h de hoje até as 8h de 24/12/2026 em itens selecionados da lista, aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\n🔗 Lista:\nhttps://www.kabum.com.br/lojas/korujao-kabum'),
+    # 23/12/2026 busca rápida 18:07: PLAYNOSOM
+    ('PLAYNOSOM', '🔥 Cupom KaBuM! no Fone Sony Pulse Explore\n\n🏷️ 40% OFF no Fone de Ouvido Sem Fio Gamer Sony Pulse Explore, sem valor mínimo informado\n\nCupom para copiar:\n`PLAYNOSOM`\n\nCupom novo de hoje (23/12), válido até hoje às 23h59 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
