@@ -4189,6 +4189,8 @@ PRODUTOS = [
     ("creme-dental-boni-natural-carvao-3un-amazon", "🔥 Creme Dental Boni Natural Carvão Ativado Branqueador Sem Flúor 90g - 3 unidades - R$ 25,22 (R$ 8,41 cada)\n-De R$ 49,90 (-49%)\n\nhttps://www.amazon.com.br/dp/B0FCJDHML8", "https://m.media-amazon.com/images/I/61qbw4hpngL.jpg"),
     # 22/12/2026 nerdofertas/160727 bio-oil-gel-pele-seca-50ml-amazon
     ("bio-oil-gel-pele-seca-50ml-amazon", "🔥 Gel para Pele Seca Bio-Oil Incolor 50ml - R$ 13,12 na recorrência\n-De R$ 35,99 (-64% na recorrência; compra única R$ 14,58)\n-Marque a recorrência (Programe e Poupe) para chegar nos R$ 13,12 — pode cancelar depois\n\nhttps://www.amazon.com.br/dp/B07VVB5NGC", "https://m.media-amazon.com/images/I/51QIPhSnePL.jpg"),
+    # 22/12/2026 cupons_do_dia/40406 vanish-oxi-action-pink-450g-amazon
+    ("vanish-oxi-action-pink-450g-amazon", "🔥 Tira Manchas em Pó Vanish Oxi Action Pink 450g para Roupas Coloridas - R$ 28,40\n-De R$ 50,99 (-44%)\n\nhttps://www.amazon.com.br/dp/B01HDQB2Y6", "https://m.media-amazon.com/images/I/81uNnGm87ML.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
