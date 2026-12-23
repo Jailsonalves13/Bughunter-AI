@@ -4989,6 +4989,9 @@ CUPONS = [
     # 23/12/2026 busca rápida 14:57 (Nerd 160848): PLAY150, GTANATV
     ('PLAY150', '🔥 Cupom KaBuM! em Itens Selecionados\n\n🏷️ R$ 150,00 OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`PLAY150`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     ('GTANATV', '🔥 Cupom KaBuM! em Itens Selecionados\n\n🏷️ 5% OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`GTANATV`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 23/12/2026 busca rápida 15:02 (Nerd 160852): IDMELI356, MELIJS
+    ('IDMELI356', '🔥 Cupom Mercado Livre em Supermercado\n\n🏷️ 10% OFF em compras acima de R$ 149,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`IDMELI356`\n\nCupom novo de hoje (23/12) às 15h em itens selecionados de Supermercado — ative em um produto da lista (clique em "mostrar mais") antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('MELIJS', '🔥 Cupom Mercado Livre em Auto e Ferramentas\n\n🏷️ 15% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIJS`\n\nCupom novo de hoje (23/12) às 15h, válido na lista de Auto e Ferramentas (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
