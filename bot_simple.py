@@ -4217,6 +4217,8 @@ PRODUTOS = [
     ("perfume-romantic-night-paris-elysees-100ml-amazon", "🚨 BUG DE PREÇO\n🔥 Perfume Romantic Night Paris Elysees 100ml - R$ 10,46\n-De R$ 69,00 (-84%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B07MXF6LSV", "https://m.media-amazon.com/images/I/81oS8PLgfOL.jpg"),
     # 2026-12-23 tarde controle-gamesir-g7-se-azul-amazon
     ("controle-gamesir-g7-se-azul-amazon", "🔥 Controle GameSir G7 SE com Fio para PC, Xbox One e Xbox Series X|S (Azul) - R$ 239,18\n-De R$ 399,00 (-40%)\n\nhttps://www.amazon.com.br/dp/B0D8KXR131", "https://m.media-amazon.com/images/I/61L7REgitEL.jpg"),
+    # 2026-12-23 cupons_do_dia 40608 creme-dental-colgate-luminous-white-carvao-3x70g-amazon
+    ("creme-dental-colgate-luminous-white-carvao-3x70g-amazon", "🔥 Creme Dental Clareador Colgate Luminous White Carvão Ativado 3x70g - R$ 15,00\n-De R$ 30,19 (-50%)\n\nhttps://www.amazon.com.br/dp/B09ZLTRJWN", "https://m.media-amazon.com/images/I/81nyYn4xYfL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
