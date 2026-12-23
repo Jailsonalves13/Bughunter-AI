@@ -4983,6 +4983,9 @@ CUPONS = [
     ('OXMELI', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`OXMELI`\n\nCupom novo de hoje (23/12) às 12h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     # 23/12/2026 busca rápida 13:00 (Nerd 160843): F3L1ZN4T4LSH0
     ('F3L1ZN4T4LSH0', '🔥 Cupom Shopee\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 99,00\n\nCupom para copiar:\n`F3L1ZN4T4LSH0`\n\nCupom novo de hoje (23/12) às 13h — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 23/12/2026 busca rápida 14:53 (Nerd 160848): IPHONE8OFF, TVCOMGTA
+    ('IPHONE8OFF', '🔥 Cupom KaBuM! em iPhones Selecionados\n\n🏷️ 8% OFF em iPhones selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`IPHONE8OFF`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    ('TVCOMGTA', '🔥 Cupom KaBuM! em Smart TV 55" Crystal UHD\n\n🏷️ 7% OFF na Smart TV 55 polegadas Crystal UHD, sem valor mínimo informado\n\nCupom para copiar:\n`TVCOMGTA`\n\nCupom novo de hoje (23/12), válido até 24/12/2026 — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
