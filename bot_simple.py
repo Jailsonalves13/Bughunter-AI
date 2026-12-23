@@ -4207,6 +4207,8 @@ PRODUTOS = [
     ("papel-higienico-neve-toque-das-ondas-12-rolos-amazon", "🔥 Papel Higiênico Neve Toque das Ondas Folha Tripla 12 rolos 20M - R$ 17,01 na recorrência\n-De R$ 32,49 (-48% na recorrência; compra única R$ 18,90)\n-Marque a recorrência (Programe e Poupe) para chegar nesse valor — dá para cancelar depois\n\nhttps://www.amazon.com.br/dp/B0FHGDL31P", "https://m.media-amazon.com/images/I/61iC47nPfOL.jpg"),
     # 23/12/2026 cupons_do_dia/40562 shampoo-eudora-siage-pro-cronology-250ml-amazon
     ("shampoo-eudora-siage-pro-cronology-250ml-amazon", "🔥 Shampoo Eudora Siàge Pro Cronology, 250ml - R$ 17,99 na recorrência\n-De R$ 45,99 (-61% na recorrência; compra única R$ 19,99)\n-Marque a recorrência (Programe e Poupe) para chegar nesse valor — dá para cancelar depois\n\nhttps://www.amazon.com.br/dp/B0CGML9S24", "https://m.media-amazon.com/images/I/71nBjDJ7bVL._AC_UF1000,1000_QL80_.jpg"),
+    # 23/12/2026 cupons_do_dia/40581 perfume-adidas-vibes-chill-zone-30ml-amazon
+    ("perfume-adidas-vibes-chill-zone-30ml-amazon", "🔥 Perfume Vibes Chill Zone Adidas 30 ml - R$ 47,76\n-De R$ 103,35 (-54%)\n\nhttps://www.amazon.com.br/dp/B0D7MK8SC7", "https://m.media-amazon.com/images/I/41AKrP+VyIL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
