@@ -4975,6 +4975,8 @@ CUPONS = [
     ('4FFD3Z3MBR0', '🔥 Cupom Shopee\n\n🏷️ R$ 5,00 OFF em compras acima de R$ 25,00\n\nCupom para copiar:\n`4FFD3Z3MBR0`\n\nCupom novo de hoje (23/12), válido até 30/12/2026 — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
     # 23/12/2026 busca rápida 10:23 (cupons_do_dia 40532): T0PTR3NDYS
     ('T0PTR3NDYS', '🔥 Cupom Shopee em Selecionados\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 60,00\n\nCupom para copiar:\n`T0PTR3NDYS`\n\nCupom novo de hoje (23/12) às 10h — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 23/12/2026 busca rápida 12:04 (Nerd 160835): OXMELI
+    ('OXMELI', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`OXMELI`\n\nCupom novo de hoje (23/12) às 12h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
