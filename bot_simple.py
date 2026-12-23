@@ -4191,6 +4191,9 @@ PRODUTOS = [
     ("bio-oil-gel-pele-seca-50ml-amazon", "🔥 Gel para Pele Seca Bio-Oil Incolor 50ml - R$ 13,12 na recorrência\n-De R$ 35,99 (-64% na recorrência; compra única R$ 14,58)\n-Marque a recorrência (Programe e Poupe) para chegar nos R$ 13,12 — pode cancelar depois\n\nhttps://www.amazon.com.br/dp/B07VVB5NGC", "https://m.media-amazon.com/images/I/51QIPhSnePL.jpg"),
     # 22/12/2026 cupons_do_dia/40406 vanish-oxi-action-pink-450g-amazon
     ("vanish-oxi-action-pink-450g-amazon", "🔥 Tira Manchas em Pó Vanish Oxi Action Pink 450g para Roupas Coloridas - R$ 28,40\n-De R$ 50,99 (-44%)\n\nhttps://www.amazon.com.br/dp/B01HDQB2Y6", "https://m.media-amazon.com/images/I/81uNnGm87ML.jpg"),
+    # 22/12/2026 nerdofertas/160728-160729 jogo-panelas-neuhaus-5-pecas-balanca-amazon secador-storm-titanium-2150w-amazon
+    ("jogo-panelas-neuhaus-5-pecas-balanca-amazon", "🚨 BUG DE PREÇO\n🔥 NEUHAUS Jogo de Panelas 5 Peças com Revestimento Cerâmico + Balança Digital Marble Life Vanilla - R$ 141,55 no Pix\n-De R$ 649,00 (-78%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0DJ9YZ7GF", "https://m.media-amazon.com/images/I/71eDoz0bWJL._AC_SL1000_.jpg"),
+    ("secador-storm-titanium-2150w-amazon", "🔥 Secador Storm Titanium Profissional 2150W 127V - R$ 94,05 no Pix\n-De R$ 289,90 (-68%)\n\nhttps://www.amazon.com.br/dp/B09S7VZLVL", "https://m.media-amazon.com/images/I/41Cjd9wjFFL._AC_SL1000_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
