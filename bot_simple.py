@@ -4213,6 +4213,8 @@ PRODUTOS = [
     ("shampoo-johnsons-baby-glicerina-750ml-amazon", "🔥 Shampoo de Glicerina Johnson's Baby, 750ml - R$ 29,49\n-De R$ 62,99 (-53%; R$ 28,02 na recorrência Programe e Poupe)\n\nhttps://www.amazon.com.br/dp/B07DHSCLPR", "https://m.media-amazon.com/images/I/41r01KSc5DL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-23 cupons_do_dia 40597
     ("desodorante-creme-rexona-all-body-ocean-rush-75g-amazon", "🔥 Desodorante Creme Rexona All Body Ocean Rush 75g - R$ 13,90\n-De R$ 26,90 (-48%)\n\nhttps://www.amazon.com.br/dp/B0F1HF6NM8", "https://m.media-amazon.com/images/I/51Q0nvYESnL.jpg"),
+    # 2026-12-23 cupons_do_dia 40605
+    ("perfume-romantic-night-paris-elysees-100ml-amazon", "🚨 BUG DE PREÇO\n🔥 Perfume Romantic Night Paris Elysees 100ml - R$ 10,46\n-De R$ 69,00 (-84%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B07MXF6LSV", "https://m.media-amazon.com/images/I/81oS8PLgfOL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
