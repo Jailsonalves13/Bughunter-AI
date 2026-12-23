@@ -4201,6 +4201,8 @@ PRODUTOS = [
     # 23/12/2026 cupons_do_dia/40515-40516 comedouro-pet-games-gatos-azul-amazon estojo-reval-goodie-462-preto-amazon
     ("comedouro-pet-games-gatos-azul-amazon", "🔥 Pet Games Comedouro Funcional Gatos, Azul - R$ 18,95\n-De R$ 49,79 (-61%)\n\nhttps://www.amazon.com.br/dp/B07Y5K6X8C", "https://m.media-amazon.com/images/I/31tZka0UkIL.jpg"),
     ("estojo-reval-goodie-462-preto-amazon", "🔥 Estojo Reval Goodie 462, Pop Laminado Plástico, Preto - R$ 5,91\n-De R$ 15,36 (-61%)\n\nhttps://www.amazon.com.br/dp/B01KHM5J6A", "https://m.media-amazon.com/images/I/51Iw7qIlpkL.jpg"),
+    # 23/12/2026 cupons_do_dia/40529 whisky-jack-daniels-tennessee-fire-700ml-amazon
+    ("whisky-jack-daniels-tennessee-fire-700ml-amazon", "🔥 Whisky Jack Daniel's Tennessee Fire 700mL - R$ 79,90 no Pix\n-De R$ 144,90 (-45% no Pix; R$ 88,78 no cartão)\n\nhttps://www.amazon.com.br/dp/B07F8JQYLL", "https://m.media-amazon.com/images/I/71G+x+hUYuL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
