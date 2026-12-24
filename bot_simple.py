@@ -4221,6 +4221,8 @@ PRODUTOS = [
     ("creme-dental-colgate-luminous-white-carvao-3x70g-amazon", "🔥 Creme Dental Clareador Colgate Luminous White Carvão Ativado 3x70g - R$ 15,00\n-De R$ 30,19 (-50%)\n\nhttps://www.amazon.com.br/dp/B09ZLTRJWN", "https://m.media-amazon.com/images/I/81nyYn4xYfL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-23 cupons_do_dia 40643 aquecedor-kian-aq100-1800w-220v-amazon
     ("aquecedor-kian-aq100-1800w-220v-amazon", "🔥 Aquecedor Elétrico Kian AQ-100 1800W 220V Preto com 2 Níveis de Aquecimento e Termostato - R$ 37,05 no Pix\n-De R$ 84,00 (-56% no Pix; R$ 39,00 no cartão)\n\nhttps://www.amazon.com.br/dp/B0H46N7MCT", "https://m.media-amazon.com/images/I/41TX7oqUFRL.jpg"),
+    # 2026-12-24 cupons_do_dia 40656 kit-lapis-cor-colorpeps-infinity-15-cores-maped-amazon
+    ("kit-lapis-cor-colorpeps-infinity-15-cores-maped-amazon", "🔥 Kit Lápis de Cor ColorPeps Infinity, 15 Cores Hidrocor Jungle, Maped - R$ 21,45\n-De R$ 49,90 (-57%; R$ 19,30 na recorrência Programe e Poupe)\n\nhttps://www.amazon.com.br/dp/B0DGHMW1HH", "https://m.media-amazon.com/images/I/81JEA8t3xSL._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
