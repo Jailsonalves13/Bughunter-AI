@@ -4226,6 +4226,8 @@ PRODUTOS = [
     # 2026-12-24 cupons_do_dia 40657-40658 ar-condicionado-haier-9000-btu-inverter-wifi-amazon vult-blush-compacto-malva-matte-amazon
     ("ar-condicionado-haier-9000-btu-inverter-wifi-amazon", "🔥 Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Branco 220v - R$ 1.245,86 no Pix\n-De R$ 2.166,00 (-42% no Pix; R$ 1.384,28 no cartão)\n\nhttps://www.amazon.com.br/dp/B0HCWX9FZX", "https://m.media-amazon.com/images/I/61WEmg4XpBL.jpg"),
     ("vult-blush-compacto-malva-matte-amazon", "🔥 Vult Blush Compacto Malva Matte - R$ 13,60\n-De R$ 35,99 (-62%)\n\nhttps://www.amazon.com.br/dp/B0C2ZBXYKK", "https://m.media-amazon.com/images/I/61dnhPSvKPL.jpg"),
+    # 2026-12-24 cupons_do_dia 40702 tenis-puma-darter-pro-2-preto-34-amazon
+    ("tenis-puma-darter-pro-2-preto-34-amazon", "🔥 Tênis Puma Darter Pro 2 Unissex, Preto, 34 - R$ 278,92\n-De R$ 549,99 (-49%)\n-Resgate o cupom de R$ 30,98 do anúncio — o valor anunciado só aparece depois de resgatar o cupom (R$ 309,90 sem o cupom)\n\nhttps://www.amazon.com.br/dp/B0F638YLMX", "https://m.media-amazon.com/images/I/71zj9iQ-VSL._AC_UY900_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
