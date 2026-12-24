@@ -5022,6 +5022,8 @@ CUPONS = [
     # 24/12/2026 busca rápida 00:03 (nerdofertas 160897, cupons_do_dia 40655): MELIGE, SHOPEE-30-299-90-899-2412
     ('MELIGE', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\nCupom para copiar:\n`MELIGE`\n\nCupom novo de hoje (24/12) à meia-noite — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     ('SHOPEE-30-299-90-899-2412', '🔥 Cupons Shopee em Todas as Lojas\n\n🏷️ R$ 30,00 OFF em compras acima de R$ 299,00\n🏷️ R$ 90,00 OFF em compras acima de R$ 899,00\n\nCupons reativados hoje (24/12) à meia-noite — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
+    # 24/12/2026 busca manhã 09:53 (nerdofertas 160914): NATALZF12
+    ('NATALZF12', '🔥 Cupom KaBuM! em Placas de Vídeo Selecionadas\n\n🏷️ 12% OFF em placas de vídeo selecionadas, sem valor mínimo informado\n\nCupom para copiar:\n`NATALZF12`\n\nCupom novo de hoje (24/12) — aplique no carrinho em itens selecionados antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
