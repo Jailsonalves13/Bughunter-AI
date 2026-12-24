@@ -5014,6 +5014,9 @@ CUPONS = [
     ('AFILIADOSVW10', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 10% OFF em compras acima de R$ 100,00 (limite R$ 30,00 OFF)\n\nCupom para copiar:\n`AFILIADOSVW10`\n\nCupom novo de hoje (23/12), válido na lista de selecionados (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     # 23/12/2026 busca rápida 19:27 (nerdofertas 160863): ML-PROXIMO-40-199-2312
     ('ML-PROXIMO-40-199-2312', '🔥 Próximo Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\n⏰ Resgate agora (até 23h59 de hoje, 23/12) para usar após a meia-noite (24/12) — depois das 23h59 não dá mais para resgatar.\n\nSem código: resgate no app do Mercado Livre\n1️⃣ Abra o app do Mercado Livre\n2️⃣ Clique em "Mais" no rodapé do app\n3️⃣ Clique em "Cupons de Natal"\n4️⃣ Resgate o cupom\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 24/12/2026 busca rápida 00:03 (nerdofertas 160897, cupons_do_dia 40655): MELIGE, SHOPEE-30-299-90-899-2412
+    ('MELIGE', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 199,00\n\nCupom para copiar:\n`MELIGE`\n\nCupom novo de hoje (24/12) à meia-noite — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('SHOPEE-30-299-90-899-2412', '🔥 Cupons Shopee em Todas as Lojas\n\n🏷️ R$ 30,00 OFF em compras acima de R$ 299,00\n🏷️ R$ 90,00 OFF em compras acima de R$ 899,00\n\nCupons reativados hoje (24/12) à meia-noite — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
 ]
 
 
