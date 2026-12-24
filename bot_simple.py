@@ -4228,6 +4228,8 @@ PRODUTOS = [
     ("vult-blush-compacto-malva-matte-amazon", "🔥 Vult Blush Compacto Malva Matte - R$ 13,60\n-De R$ 35,99 (-62%)\n\nhttps://www.amazon.com.br/dp/B0C2ZBXYKK", "https://m.media-amazon.com/images/I/61dnhPSvKPL.jpg"),
     # 2026-12-24 cupons_do_dia 40702 tenis-puma-darter-pro-2-preto-34-amazon
     ("tenis-puma-darter-pro-2-preto-34-amazon", "🔥 Tênis Puma Darter Pro 2 Unissex, Preto, 34 - R$ 278,92\n-De R$ 549,99 (-49%)\n-Resgate o cupom de R$ 30,98 do anúncio — o valor anunciado só aparece depois de resgatar o cupom (R$ 309,90 sem o cupom)\n\nhttps://www.amazon.com.br/dp/B0F638YLMX", "https://m.media-amazon.com/images/I/71zj9iQ-VSL._AC_UY900_.jpg"),
+    # 2026-12-24 nerdofertas 160935 tenis-adidas-climacool-laced-night-cargo-125-amazon
+    ("tenis-adidas-climacool-laced-night-cargo-125-amazon", "🚨 BUG DE PREÇO\n🔥 Tênis adidas Unissex CLIMACOOL LACED Night Cargo/Core Branco/Night Cargo 12,5 EUA - R$ 646,59\n-De R$ 2.301,00 (-72%)\n-12x de R$ 53,91 sem juros\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0FY73V31X", "https://m.media-amazon.com/images/I/612QXofe4GL._AC_SL1000_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
