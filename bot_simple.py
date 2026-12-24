@@ -5029,6 +5029,8 @@ CUPONS = [
     ('7WMELI', '🔥 Cupom Mercado Livre em Móveis\n\n🏷️ 15% OFF em compras acima de R$ 299,00 (limite R$ 80,00 OFF)\n\nCupom para copiar:\n`7WMELI`\n\nCupom novo de hoje (24/12) às 12h, válido na lista de Móveis (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     # 24/12/2026 busca rápida 12:30 (cupons_do_dia 40681): 5D3Z25UP
     ('5D3Z25UP', '🔥 Cupom Shopee\n\n🏷️ R$ 5,00 OFF em compras acima de R$ 25,00\n\nCupom para copiar:\n`5D3Z25UP`\n\nCupom reativado hoje (24/12) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 24/12/2026 busca rápida 12:46 (nerdofertas 160902): MELI8W
+    ('MELI8W', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 40,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`MELI8W`\n\nCupom novo de hoje (24/12) às 12h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
