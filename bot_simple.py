@@ -4223,6 +4223,9 @@ PRODUTOS = [
     ("aquecedor-kian-aq100-1800w-220v-amazon", "🔥 Aquecedor Elétrico Kian AQ-100 1800W 220V Preto com 2 Níveis de Aquecimento e Termostato - R$ 37,05 no Pix\n-De R$ 84,00 (-56% no Pix; R$ 39,00 no cartão)\n\nhttps://www.amazon.com.br/dp/B0H46N7MCT", "https://m.media-amazon.com/images/I/41TX7oqUFRL.jpg"),
     # 2026-12-24 cupons_do_dia 40656 kit-lapis-cor-colorpeps-infinity-15-cores-maped-amazon
     ("kit-lapis-cor-colorpeps-infinity-15-cores-maped-amazon", "🔥 Kit Lápis de Cor ColorPeps Infinity, 15 Cores Hidrocor Jungle, Maped - R$ 21,45\n-De R$ 49,90 (-57%; R$ 19,30 na recorrência Programe e Poupe)\n\nhttps://www.amazon.com.br/dp/B0DGHMW1HH", "https://m.media-amazon.com/images/I/81JEA8t3xSL._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-24 cupons_do_dia 40657-40658 ar-condicionado-haier-9000-btu-inverter-wifi-amazon vult-blush-compacto-malva-matte-amazon
+    ("ar-condicionado-haier-9000-btu-inverter-wifi-amazon", "🔥 Ar Condicionado Split Hi Wall Haier 9000 Btu/h Inverter Frio Active Cool Wi-fi Branco 220v - R$ 1.245,86 no Pix\n-De R$ 2.166,00 (-42% no Pix; R$ 1.384,28 no cartão)\n\nhttps://www.amazon.com.br/dp/B0HCWX9FZX", "https://m.media-amazon.com/images/I/61WEmg4XpBL.jpg"),
+    ("vult-blush-compacto-malva-matte-amazon", "🔥 Vult Blush Compacto Malva Matte - R$ 13,60\n-De R$ 35,99 (-62%)\n\nhttps://www.amazon.com.br/dp/B0C2ZBXYKK", "https://m.media-amazon.com/images/I/61dnhPSvKPL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
