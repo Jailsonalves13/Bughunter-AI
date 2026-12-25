@@ -4232,6 +4232,8 @@ PRODUTOS = [
     ("tenis-adidas-climacool-laced-night-cargo-125-amazon", "🚨 BUG DE PREÇO\n🔥 Tênis adidas Unissex CLIMACOOL LACED Night Cargo/Core Branco/Night Cargo 12,5 EUA - R$ 646,59\n-De R$ 2.301,00 (-72%)\n-12x de R$ 53,91 sem juros\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0FY73V31X", "https://m.media-amazon.com/images/I/612QXofe4GL._AC_SL1000_.jpg"),
     # 2026-12-25 cupons_do_dia 40714 kit-hair-remedy-cadiveu-amazon
     ("kit-hair-remedy-cadiveu-amazon", "🔥 Kit Hair Remedy Cadiveu Cuidado completo em kit - R$ 50,91\n-De R$ 89,98 (-43%)\n\nhttps://www.amazon.com.br/dp/B0DKY5W4ZC", "https://m.media-amazon.com/images/I/61PS70+kIfL._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-25 nerdofertas 160950 mala-viagem-soft-carrefour-685cm
+    ("mala-viagem-soft-carrefour-685cm", "🔥 Mala de Viagem Soft Carrefour 68,5cm - R$ 44,98\n-De R$ 117,48 (-62%)\n-No Pix\n\nhttps://www.carrefour.com.br/produto/mala-de-viagem-soft-carrefour-685cm-328645899", "https://carrefourbr.vtexassets.com/arquivos/ids/218625220-848-848/3367037_1.jpg?v=639337186278670000"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
