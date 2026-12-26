@@ -5058,6 +5058,8 @@ CUPONS = [
     ('SHOPEE-15-189-2612', '🔥 Cupom Shopee em Todas as Lojas\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 189,00\n\nCupom reativado hoje (26/12), válido hoje até 23h59 em produtos selecionados — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
     # 26/12/2026 busca rápida 11:03 (cupons_do_dia 40725): SHOPEE-NUBANK-20-69-0101
     ('SHOPEE-NUBANK-20-69-0101', '🔥 Cupom Shopee - Exclusivo Nubank\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 69,00\n\n⚠️ Resgate agora e use no dia 01/01 (1.1), válido a partir de 01/01, pagando com cartão de crédito Nubank — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/shopee-nubank}}'),
+    # 26/12/2026 busca rápida 11:57 (nerdofertas 160960): AMAZON-25-6999-2612
+    ('AMAZON-25-6999-2612', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 25% OFF comprando mais de R$ 69,99 em itens selecionados\n\nCupom ativo hoje (26/12), válido até 04/01/2027 — sem código: toque em "Aplicar promoção" na lista e adicione os itens ao carrinho, o desconto de 25% só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A3MQL0Q25SH4IG'),
 ]
 
 
