@@ -4245,6 +4245,8 @@ PRODUTOS = [
     ("ar-condicionado-portatil-kabum-smart-100-12000-127v", "🔥 Ar-Condicionado Portátil KaBuM! smart 100 12.000 BTUs Frio Wi-Fi 127V - R$ 2.169,99\n-De R$ 2.999,99 (-28%)\n-No Pix (ou 10x de R$ 241,11 no cartão)\n\nhttps://www.kabum.com.br/produto/518294/ar-condicionado-portatil-kabum-smart-100-12000-btus-frio-wi-fi-alexa-google-assistente-127v-branco-ksac100br127", "https://images.kabum.com.br/produtos/fotos/518294/ar-condicionado-portatil-kabum-smart-ac100-branco-12000-btu-127v-frio-controle-via-app-ksac100br127_1767003173_gg.jpg"),
     # 2026-12-26 cupons_do_dia/40726
     ("mascara-gel-medicube-pdrn-pink-collagen-4un-amazon", "🔥 Máscara em Gel medicube PDRN Pink Collagen, 4 Unidades - R$ 101,00\n-De R$ 274,07 (-63%)\n-R$ 25,25 cada\n\nhttps://www.amazon.com.br/dp/B0DGTMR754?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61An0jiJFvL.jpg"),
+    # 2026-12-26 cupons_do_dia/40730
+    ("caixa-som-lg-xboom-go-xg8t-amazon", "🔥 Caixa de Som LG XBOOM GO XG8T Bluetooth 5.3, 40W, IPX7 - R$ 597,65\n-De R$ 1.499,00 (-60%)\n-No Pix (ou 12x de R$ 55,42 sem juros, total R$ 664,05 no cartão)\n\nhttps://www.amazon.com.br/dp/B0CTRXP4VH?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61imzVjM9vL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
