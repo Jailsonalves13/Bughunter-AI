@@ -5052,6 +5052,8 @@ CUPONS = [
     ('MELIWE', '🔥 Cupom Mercado Livre em Lojas Oficiais\n\n🏷️ 10% OFF em compras acima de R$ 89,00 (limite R$ 40,00 OFF)\n\nCupom para copiar:\n`MELIWE`\n\nCupom novo de hoje (24/12), válido na lista de Lojas Oficiais (clique em "mostrar mais") — ative em um produto da lista antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     # 25/12/2026 busca rápida 10:21 (nerdofertas pós-160950): N4T4L3SP3C14L
     ('N4T4L3SP3C14L', '🔥 Cupom Shopee\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 75,00\n\nCupom para copiar:\n`N4T4L3SP3C14L`\n\nCupom novo de hoje (25/12) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 26/12/2026 busca rápida 00:22 (cupons_do_dia 40719): SHOPEE-15-189-2612
+    ('SHOPEE-15-189-2612', '🔥 Cupom Shopee em Todas as Lojas\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 189,00\n\nCupom reativado hoje (26/12), válido hoje até 23h59 em produtos selecionados — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
 ]
 
 
