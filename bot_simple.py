@@ -5073,6 +5073,10 @@ CUPONS = [
     ('AMAZON-25-6999-2612', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 25% OFF comprando mais de R$ 69,99 em itens selecionados\n\nCupom ativo hoje (26/12), válido até 04/01/2027 — sem código: toque em "Aplicar promoção" na lista e adicione os itens ao carrinho, o desconto de 25% só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A3MQL0Q25SH4IG'),
     # 27/12/2026 busca rápida 02:18 (nerdofertas 160967): SHOPEE-15-189-2712
     ('SHOPEE-15-189-2712', '🔥 Cupom Shopee em Todas as Lojas\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 189,00\n\nCupom reativado hoje (27/12), válido hoje até 23h59 em produtos selecionados — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
+    # 27/12/2026 busca rápida 19:01 (cupons_do_dia 40761): MILIKBS, VADSJYE, MELIN27
+    ('MILIKBS', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 119,00\n\nCupom para copiar:\n`MILIKBS`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('VADSJYE', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 45,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`VADSJYE`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    ('MELIN27', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 120,00 OFF em compras acima de R$ 999,00\n\nCupom para copiar:\n`MELIN27`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
 ]
 
 
