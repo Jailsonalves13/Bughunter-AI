@@ -29,6 +29,8 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
+    # 2026-12-26 22:57 nerd=160966 cupons=40734: chinelo-rider-r-power-lite
+    ("chinelo-rider-r-power-lite", "🔥 Chinelo Slide Rider R Power Lite Branco - R$ 64,97\n\nhttps://www.amazon.com.br/dp/B0GV5JX422", "https://m.media-amazon.com/images/I/316x4FEDp8L._AC_SL1024_.jpg"),
     # Links Mercado Livre com a etiqueta de afiliado do Jailson (matt_tool=62475151, matt_word=alvesjailson56) — trocados em 08/12/2026; links meli.la antigos eram de outros afiliados.
     ("laikou-sakura", "🔥 LAIKOU Sakura Skin Care Set 4pcs - R$ 33,99\n\nhttps://shopee.com.br/search?keyword=laikou%20sakura%20skin%20care"),
     ("kit-organizador-banheiro", "🔥 Kit Organizador Banheiro Pia Bandeja Porta Escova - R$ 39,90\n\nhttps://s.shopee.com.br/qlfzqfxga"),
