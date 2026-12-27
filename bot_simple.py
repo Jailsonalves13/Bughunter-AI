@@ -4254,6 +4254,8 @@ PRODUTOS = [
     ("fogao-eletrico-elgin-single-cook-1-boca-110v-amazon", "🔥 Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca 110V - R$ 35,00\n-De R$ 99,90 (-65%)\n\nhttps://www.amazon.com.br/dp/B0DCLKNY2Q?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51w83ZtbHZL._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-27 cupons_do_dia/40750
     ("camisa-santos-umbro-torcedora-iii-2024-feminino-amazon", "🔥 Camisa Santos Umbro Torcedora III 2024 Feminino - R$ 94,90\n-De R$ 299,99 (-68%)\n\nhttps://www.amazon.com.br/dp/B0DGQS72SJ?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51AANGQ64-L.jpg"),
+    # 2026-12-27 nerdofertas/160985
+    ("gin-tanqueray-london-dry-750ml-amazon", "🔥 Gin Tanqueray London Dry, 750ml - R$ 76,92\n-De R$ 142,90 (-46%)\n-Marcando recorrência (Programe e Poupe, cancele depois; sem recorrência R$ 80,97)\n\nhttps://www.amazon.com.br/dp/B006I1M8ZU?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71IsSlovFZL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
