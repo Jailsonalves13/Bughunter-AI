@@ -4250,6 +4250,8 @@ PRODUTOS = [
     # 2026-12-26 cupons_do_dia/40730
     ("caixa-som-lg-xboom-go-xg8t-amazon", "🔥 Caixa de Som LG XBOOM GO XG8T Bluetooth 5.3, 40W, IPX7 - R$ 597,65\n-De R$ 1.499,00 (-60%)\n-No Pix (ou 12x de R$ 55,42 sem juros, total R$ 664,05 no cartão)\n\nhttps://www.amazon.com.br/dp/B0CTRXP4VH?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61imzVjM9vL.jpg"),
     ("fogao-eletrico-elgin-single-cook-1-boca-110v-amazon", "🔥 Fogão Elétrico Portátil Cooktop Elgin Single Cook 1 Boca 110V - R$ 35,00\n-De R$ 99,90 (-65%)\n\nhttps://www.amazon.com.br/dp/B0DCLKNY2Q?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51w83ZtbHZL._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-27 cupons_do_dia/40750
+    ("camisa-santos-umbro-torcedora-iii-2024-feminino-amazon", "🔥 Camisa Santos Umbro Torcedora III 2024 Feminino - R$ 94,90\n-De R$ 299,99 (-68%)\n\nhttps://www.amazon.com.br/dp/B0DGQS72SJ?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51AANGQ64-L.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
