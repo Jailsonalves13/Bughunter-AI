@@ -29,6 +29,8 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
+    # 2026-12-27 15:40 nerd=160981 cupons=40750: caixa-som-waaw-infinite-1000-amazon
+    ("caixa-som-waaw-infinite-1000-amazon", "🔥 WAAW by ALOK Caixa de Som Infinite 1000 Bluetooth 1000W RMS 20h Torre TWS - R$ 2.213,86\n-De R$ 5.299,90 (-58%)\n-10x sem juros\n\nhttps://www.amazon.com.br/dp/B0DQ26W7FK", "https://m.media-amazon.com/images/I/81CnRKrXLNL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-26 22:57 nerd=160966 cupons=40734: chinelo-rider-r-power-lite
     ("chinelo-rider-r-power-lite", "🔥 Chinelo Slide Rider R Power Lite Branco - R$ 64,97\n\nhttps://www.amazon.com.br/dp/B0GV5JX422", "https://m.media-amazon.com/images/I/316x4FEDp8L._AC_SL1024_.jpg"),
     # Links Mercado Livre com a etiqueta de afiliado do Jailson (matt_tool=62475151, matt_word=alvesjailson56) — trocados em 08/12/2026; links meli.la antigos eram de outros afiliados.
