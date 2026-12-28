@@ -4264,6 +4264,8 @@ PRODUTOS = [
     ("camiseta-mizuno-ml-pro-uv-2-feminina-amazon", "🔥 Camiseta Mizuno ML Pro UV 2 Feminina - R$ 55,20\n-De R$ 149,99 (-63%)\n\nhttps://www.amazon.com.br/dp/B0H5MF3C68?tag=bughunterai-20", "https://m.media-amazon.com/images/I/514Y6L4BnlL._AC_SL1000_.jpg"),
     # 2026-12-28 cupons_do_dia/40797
     ("acucar-em-cubos-uniao-250g-amazon", "🔥 Açúcar em Cubos União Premium, 250g - R$ 7,19\n-De R$ 19,90 (-63%)\n\nhttps://www.amazon.com.br/dp/B07YLDZTK7?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51oXqS9I6OL.jpg"),
+    # 2026-12-28 nerdofertas/161007
+    ("perfume-eudora-golden-feminino-75ml-magalu", "🔥 Perfume Eudora Golden Feminino Eau de Parfum 75ml - R$ 94,99\n-De R$ 419,99 (-77%)\n-No Pix (ou 2x de R$ 50,00 sem juros)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/perfume-eudora-golden-feminino-eau-de-parfum-75ml/p/241557200/pf/ppfm/", "https://a-static.mlcdn.com.br/600x600/perfume-eudora-golden-feminino-eau-de-parfum-75ml/magazineluiza/241557200/7cdcd3ee34ed52c0b85caadd13796c18.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
