@@ -4290,6 +4290,8 @@ PRODUTOS = [
     # 2026-12-28 cupons_do_dia/40859,40864
     ("locao-hidratante-ciclo-nah-hello-240ml-amazon", "🔥 Loção Hidratante Ciclo Cosméticos Nah Hello!, 240ml - R$ 23,92\n-De R$ 45,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B085YVHZH3?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41x2+Tth2iL.jpg"),
     ("bolsa-termica-mor-10-litros-amazon", "🔥 Bolsa Térmica 10 Litros Mor - R$ 39,30\n-De R$ 107,90 (-63%)\n\nhttps://www.amazon.com.br/dp/B07C44S9R1?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61E2wM0ZyDL.jpg"),
+    # 2026-12-28 nerdofertas 161024
+    ("kit-15-pares-meias-sport-sandrini-ml", "🔥 Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort Sortidos 39-43 - R$ 58,19\n-De R$ 109,99 (-47%)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/kit-15-pares-meias-sport-algodao-cano-medio-sandrini-confort/up/MLBU1142202325?pdp_filters=item_id:MLB3616720913&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_910476-MLB113033587620_072026-F.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
