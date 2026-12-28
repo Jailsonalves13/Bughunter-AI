@@ -4285,6 +4285,8 @@ PRODUTOS = [
     ("hot-wheels-monster-trucks-mutant-chaos-slime-amazon", "🔥 Hot Wheels Monster Trucks Veículo de Brinquedo Mutant Chaos Slime 4Y+ - R$ 104,00\n-De R$ 299,99 (-65%)\n\nhttps://www.amazon.com.br/dp/B0G1V2HRFR?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51aPY-qpT9L.jpg"),
     # 2026-12-28 cupons_do_dia/40852
     ("mattel-toy-story-5-woody-vintage-12-polegadas-amazon", "🔥 Mattel Disney Pixar Toy Story 5 Figura Woody Vintage de 12 Polegadas 3Y+ - R$ 106,39\n-De R$ 299,99 (-65%)\n-5% off à vista no Pix (ou 3x de R$ 37,33 sem juros)\n\nhttps://www.amazon.com.br/dp/B0GS3PSX8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51dyz6m7c7L._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-28 cupons_do_dia/40857
+    ("panettone-kopenhagen-trufado-chocolate-660g-amazon", "🔥 Panettone Kopenhagen Trufado Chocolate 660g - R$ 83,24\n-De R$ 139,90 (-40%)\n\nhttps://www.amazon.com.br/dp/B0H7T4NDWY?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71yt8HMvzdL._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
