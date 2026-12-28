@@ -5090,6 +5090,10 @@ CUPONS = [
     ('SHOPEE-TECH-50-450-2812', '🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 50,00 OFF em compras acima de R$ 450,00\n\nCupom reativado hoje (28/12) — sem código: resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
     # 28/12/2026 busca rápida 00:24 (nerdofertas 160994): SHOPEE-CASHBACK30-LOJAS-2812
     ('SHOPEE-CASHBACK30-LOJAS-2812', '🔥 Cupom Shopee em Lojas Oficiais\n\n🏷️ 30% de cashback em Moedas Shopee, sem valor mínimo, limitado a R$ 30,00 em moedas de volta, em produtos selecionados de Lojas Oficiais\n\nCupom reativado hoje (28/12) — sem código: resgate pelo link antes que esgote, o cashback só vale depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
+    # 28/12/2026 manhã 09:53: TECHTUDO05PB, VENTILAR10, CUPOMNOAPP
+    ('TECHTUDO05PB', '🔥 Cupom Shopee\n\n🏷️ 20% OFF em compras acima de R$ 25,00, limitado a R$ 5,00 OFF\n\nCupom para copiar:\n`TECHTUDO05PB`\n\nCupom ativo hoje (28/12), válido até 30/12/2026 ou enquanto houver cupons — aplique o código no carrinho e confirme o desconto antes de pagar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
+    ('VENTILAR10', '🔥 Cupom Amazon em Ventilação\n\n🏷️ 10% OFF em ventiladores selecionados, limitado a R$ 100,00 OFF por pedido\n\nCupom para copiar:\n`VENTILAR10`\n\nCupom ativo hoje (28/12), válido até 30/12/2026 ou enquanto durar o estoque dos itens participantes — exclusivo no aplicativo Amazon, aplique o código na finalização da compra.\n\nResgate aqui\nhttps://www.amazon.com.br/?tag=bughunterai-20'),
+    ('CUPOMNOAPP', '🔥 Cupom Amazon em Primeira Compra no App\n\n🏷️ R$ 10,00 OFF na primeira compra pelo aplicativo Amazon\n\nCupom para copiar:\n`CUPOMNOAPP`\n\nCupom ativo hoje (28/12), válido até 11/01/2027 — só na primeira compra feita pelo aplicativo Amazon, informe o código na finalização da compra.\n\nResgate aqui\nhttps://www.amazon.com.br/?tag=bughunterai-20'),
 ]
 
 
