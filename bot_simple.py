@@ -4283,6 +4283,8 @@ PRODUTOS = [
     ("copo-termico-stanley-flip-straw-887ml-amazon", "🔥 Copo Térmico Stanley Flip Straw 887ml - R$ 177,44\n-De R$ 319,00 (-44%)\n\nhttps://www.amazon.com.br/dp/B0DMV2VL35?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41vo3fG88cL._AC_SL1500_.jpg"),
     # 2026-12-28 nerdofertas/161021
     ("hot-wheels-monster-trucks-mutant-chaos-slime-amazon", "🔥 Hot Wheels Monster Trucks Veículo de Brinquedo Mutant Chaos Slime 4Y+ - R$ 104,00\n-De R$ 299,99 (-65%)\n\nhttps://www.amazon.com.br/dp/B0G1V2HRFR?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51aPY-qpT9L.jpg"),
+    # 2026-12-28 cupons_do_dia/40852
+    ("mattel-toy-story-5-woody-vintage-12-polegadas-amazon", "🔥 Mattel Disney Pixar Toy Story 5 Figura Woody Vintage de 12 Polegadas 3Y+ - R$ 106,39\n-De R$ 299,99 (-65%)\n-5% off à vista no Pix (ou 3x de R$ 37,33 sem juros)\n\nhttps://www.amazon.com.br/dp/B0GS3PSX8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51dyz6m7c7L._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
