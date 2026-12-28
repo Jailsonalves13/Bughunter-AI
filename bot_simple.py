@@ -4262,6 +4262,8 @@ PRODUTOS = [
     # 2026-12-28 manha nerdofertas/160992-160993
     ("bermuda-mizuno-run-easy-6-masculina-amazon", "🔥 Bermuda Mizuno Run Easy 6 Masculina - R$ 65,00\n-De R$ 179,99 (-64%)\n\nhttps://www.amazon.com.br/dp/B0H5MQXPKM?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51UvJPOJNBL._AC_SL1000_.jpg"),
     ("camiseta-mizuno-ml-pro-uv-2-feminina-amazon", "🔥 Camiseta Mizuno ML Pro UV 2 Feminina - R$ 55,20\n-De R$ 149,99 (-63%)\n\nhttps://www.amazon.com.br/dp/B0H5MF3C68?tag=bughunterai-20", "https://m.media-amazon.com/images/I/514Y6L4BnlL._AC_SL1000_.jpg"),
+    # 2026-12-28 cupons_do_dia/40797
+    ("acucar-em-cubos-uniao-250g-amazon", "🔥 Açúcar em Cubos União Premium, 250g - R$ 7,19\n-De R$ 19,90 (-63%)\n\nhttps://www.amazon.com.br/dp/B07YLDZTK7?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51oXqS9I6OL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
