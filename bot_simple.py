@@ -4275,6 +4275,8 @@ PRODUTOS = [
     # 2026-12-28 cupons_do_dia/40834-40836
     ("water-cooler-montech-lightflow-argb-360mm-preto-kabum", "🔥 Water Cooler Montech LightFlow, ARGB, 360mm, AMD e Intel, Preto - LGTF360BK - R$ 249,99\n-De R$ 455,54 (-45%)\n-à vista no Pix\n\nhttps://www.kabum.com.br/produto/911706/water-cooler-montech-lightflow-argb-360mm-amd-e-intel-preto-lgtf360bk", "https://images.kabum.com.br/produtos/fotos/911706/water-cooler-montech-lightflow-argb-360mm-amd-e-intel-preto-lgtf360bk_1770376910_gg.jpg"),
     ("water-cooler-mach1-logic-rgb-360mm-branco-kabum", "🔥 Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Branco - GK360W - R$ 199,99\n-De R$ 333,32 (-40%)\n-à vista no Pix\n\nhttps://www.kabum.com.br/produto/921296/water-cooler-mach1-logic-rgb-360mm-amd-e-intel-branco-gk360w", "https://images.kabum.com.br/produtos/fotos/921296/water-cooler-mach1-logic-rgb-360mm-amd-e-intel-branco-gk360w_1774375066_gg.jpg"),
+    # 2026-12-28 cupons_do_dia/40841
+    ("copo-termico-stanley-flip-straw-887ml-amazon", "🔥 Copo Térmico Stanley Flip Straw 887ml - R$ 177,44\n-De R$ 319,00 (-44%)\n\nhttps://www.amazon.com.br/dp/B0DMV2VL35?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41vo3fG88cL._AC_SL1500_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
