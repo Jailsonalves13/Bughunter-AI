@@ -4281,6 +4281,8 @@ PRODUTOS = [
     ("water-cooler-mach1-logic-rgb-360mm-branco-kabum", "🔥 Water Cooler MACH1 Logic, RGB, 360mm, AMD e Intel, Branco - GK360W - R$ 199,99\n-De R$ 333,32 (-40%)\n-à vista no Pix\n\nhttps://www.kabum.com.br/produto/921296/water-cooler-mach1-logic-rgb-360mm-amd-e-intel-branco-gk360w", "https://images.kabum.com.br/produtos/fotos/921296/water-cooler-mach1-logic-rgb-360mm-amd-e-intel-branco-gk360w_1774375066_gg.jpg"),
     # 2026-12-28 cupons_do_dia/40841
     ("copo-termico-stanley-flip-straw-887ml-amazon", "🔥 Copo Térmico Stanley Flip Straw 887ml - R$ 177,44\n-De R$ 319,00 (-44%)\n\nhttps://www.amazon.com.br/dp/B0DMV2VL35?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41vo3fG88cL._AC_SL1500_.jpg"),
+    # 2026-12-28 nerdofertas/161021
+    ("hot-wheels-monster-trucks-mutant-chaos-slime-amazon", "🔥 Hot Wheels Monster Trucks Veículo de Brinquedo Mutant Chaos Slime 4Y+ - R$ 104,00\n-De R$ 299,99 (-65%)\n\nhttps://www.amazon.com.br/dp/B0G1V2HRFR?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51aPY-qpT9L.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
