@@ -4256,6 +4256,8 @@ PRODUTOS = [
     ("camisa-santos-umbro-torcedora-iii-2024-feminino-amazon", "🔥 Camisa Santos Umbro Torcedora III 2024 Feminino - R$ 94,90\n-De R$ 299,99 (-68%)\n\nhttps://www.amazon.com.br/dp/B0DGQS72SJ?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51AANGQ64-L.jpg"),
     # 2026-12-27 nerdofertas/160985
     ("gin-tanqueray-london-dry-750ml-amazon", "🔥 Gin Tanqueray London Dry, 750ml - R$ 76,92\n-De R$ 142,90 (-46%)\n-Marcando recorrência (Programe e Poupe, cancele depois; sem recorrência R$ 80,97)\n\nhttps://www.amazon.com.br/dp/B006I1M8ZU?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71IsSlovFZL._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-27 nerdofertas/160991
+    ("brastoy-blocos-magneticos-67-pecas-amazon", "🔥 Brastoy Blocos de Montar Magnéticos Infantil Construção STEM Brinquedo (67 Peças) - R$ 71,29\n-De R$ 199,00 (-64%)\n\nhttps://www.amazon.com.br/dp/B0HLKC48VY?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51QdP6CvBzL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
