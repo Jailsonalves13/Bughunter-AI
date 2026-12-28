@@ -1,1 +1,1 @@
-{"maxAgeHours":48,"maxNormalPerHour":20,"maxPerHour":40,"maxSentMemory":5000,"pollMs":5000,"priorityReserveFraction":0.3,"sendDelayMaxMs":30000,"sendDelayMinMs":15000,"warmup":{"dailyCaps":[120,160,200,250,300,300],"enabled":true,"startDate":"2026-12-20"}}
+{"maxAgeHours":48,"maxNormalPerHour":30,"maxPerHour":60,"maxSentMemory":5000,"pollMs":5000,"priorityReserveFraction":0.3,"sendDelayMaxMs":20000,"sendDelayMinMs":10000,"warmup":{"dailyCaps":[120,160,200,250,300,350,400,450],"enabled":true,"startDate":"2026-12-20"}}
