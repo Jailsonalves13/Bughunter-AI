@@ -4292,6 +4292,9 @@ PRODUTOS = [
     ("bolsa-termica-mor-10-litros-amazon", "🔥 Bolsa Térmica 10 Litros Mor - R$ 39,30\n-De R$ 107,90 (-63%)\n\nhttps://www.amazon.com.br/dp/B07C44S9R1?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61E2wM0ZyDL.jpg"),
     # 2026-12-28 nerdofertas 161024
     ("kit-15-pares-meias-sport-sandrini-ml", "🔥 Kit 15 Pares Meias Sport Algodão Cano Médio Sandrini Confort Sortidos 39-43 - R$ 58,19\n-De R$ 109,99 (-47%)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/kit-15-pares-meias-sport-algodao-cano-medio-sandrini-confort/up/MLBU1142202325?pdp_filters=item_id:MLB3616720913&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_910476-MLB113033587620_072026-F.jpg"),
+    # 2026-12-28 tarde
+    ("power-bank-elg-essential-8100mah-magalu", "🔥 Carregador Portátil/Power Bank ELG Essential 8.100mAh - R$ 35,91\n-De R$ 92,00 (-61%)\n-No Pix (ou 1x de R$ 39,90 no cartão)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/carregador-portatil-power-bank-elg-essential-8-100mah/p/241107600/te/accp/", "https://a-static.mlcdn.com.br/600x600/carregador-portatil-power-bank-elg-essential-8-100mah/magazineluiza/241107600/59c7921d3f4e7e03e80c2d182bdb6ee1.jpg"),
+    ("kit-teclado-mouse-wb-keypoint-duo-magalu", "🔥 Kit Teclado e Mouse Sem Fio WB KeyPoint Duo RF 2.4Ghz Preto - R$ 35,91\n-De R$ 109,00 (-67%)\n-No Pix (ou 1x de R$ 39,90 no cartão)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/p/242092300/in/kitm/", "https://a-static.mlcdn.com.br/600x600/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/magazineluiza/242092300/bc570f20238609457dc5268e96961764.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
