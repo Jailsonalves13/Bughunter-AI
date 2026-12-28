@@ -4287,6 +4287,9 @@ PRODUTOS = [
     ("mattel-toy-story-5-woody-vintage-12-polegadas-amazon", "🔥 Mattel Disney Pixar Toy Story 5 Figura Woody Vintage de 12 Polegadas 3Y+ - R$ 106,39\n-De R$ 299,99 (-65%)\n-5% off à vista no Pix (ou 3x de R$ 37,33 sem juros)\n\nhttps://www.amazon.com.br/dp/B0GS3PSX8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51dyz6m7c7L._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-28 cupons_do_dia/40857
     ("panettone-kopenhagen-trufado-chocolate-660g-amazon", "🔥 Panettone Kopenhagen Trufado Chocolate 660g - R$ 83,24\n-De R$ 139,90 (-40%)\n\nhttps://www.amazon.com.br/dp/B0H7T4NDWY?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71yt8HMvzdL._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-28 cupons_do_dia/40859,40864
+    ("locao-hidratante-ciclo-nah-hello-240ml-amazon", "🔥 Loção Hidratante Ciclo Cosméticos Nah Hello!, 240ml - R$ 23,92\n-De R$ 45,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B085YVHZH3?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41x2+Tth2iL.jpg"),
+    ("bolsa-termica-mor-10-litros-amazon", "🔥 Bolsa Térmica 10 Litros Mor - R$ 39,30\n-De R$ 107,90 (-63%)\n\nhttps://www.amazon.com.br/dp/B07C44S9R1?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61E2wM0ZyDL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
