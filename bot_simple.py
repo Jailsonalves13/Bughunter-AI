@@ -5079,6 +5079,9 @@ CUPONS = [
     ('MILIKBS', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 119,00\n\nCupom para copiar:\n`MILIKBS`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     ('VADSJYE', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 45,00 OFF em compras acima de R$ 399,00\n\nCupom para copiar:\n`VADSJYE`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
     ('MELIN27', '🔥 Cupom Mercado Livre\n\n🏷️ R$ 120,00 OFF em compras acima de R$ 999,00\n\nCupom para copiar:\n`MELIN27`\n\nCupom novo de hoje (27/12) às 19h — ative em um produto elegível antes que esgote, o desconto só aparece depois de ativar.\n\nResgate aqui\nhttps://www.mercadolivre.com.br/cupons'),
+    # 28/12/2026 busca rápida 00:08 (cupons_do_dia 40778, 40780): SHOPEE-TECH-100-999-2812, SHOPEE-TECH-50-450-2812
+    ('SHOPEE-TECH-100-999-2812', '🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom reativado hoje (28/12) — sem código: resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/espaco-tecnologia}}'),
+    ('SHOPEE-TECH-50-450-2812', '🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 50,00 OFF em compras acima de R$ 450,00\n\nCupom reativado hoje (28/12) — sem código: resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
 ]
 
 
