@@ -29,6 +29,8 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
+    # 2026-12-28 14:12 nerd=161020 cupons=40842: smart-interruptor-positivo-3-modulos-amazon
+    ("smart-interruptor-positivo-3-modulos-amazon", "🔥 Smart Interruptor Wi-Fi Positivo Casa Inteligente 3 Módulos Touch Branco Compatível com Alexa - R$ 56,05\n-De R$ 104,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B08X4VWJYJ", "https://m.media-amazon.com/images/I/514QCKpbTQL._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-27 15:40 nerd=160981 cupons=40750: caixa-som-waaw-infinite-1000-amazon
     ("caixa-som-waaw-infinite-1000-amazon", "🔥 WAAW by ALOK Caixa de Som Infinite 1000 Bluetooth 1000W RMS 20h Torre TWS - R$ 2.213,86\n-De R$ 5.299,90 (-58%)\n-10x sem juros\n\nhttps://www.amazon.com.br/dp/B0DQ26W7FK", "https://m.media-amazon.com/images/I/81CnRKrXLNL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-26 22:57 nerd=160966 cupons=40734: chinelo-rider-r-power-lite
