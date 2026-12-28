@@ -119,7 +119,8 @@ function logoFor(texto) {
 // ---------------------------------------------------------------------------
 function defaultState() {
   return {
-    sent: [], // ["<itemId>::<jid>", ...] — cada aviso, uma vez por destinatário
+    sent: [],
+    skipped: [], // ids velhos/jogo/livro já pulados: nunca reexaminar nem relogar // ["<itemId>::<jid>", ...] — cada aviso, uma vez por destinatário
     sentToday: { date: dayKey(), count: 0 },
     sentThisHour: { hour: hourKey(), count: 0 },
     sentNormalThisHour: { hour: hourKey(), count: 0 },
@@ -133,6 +134,7 @@ function defaultState() {
 
 let state = { ...defaultState(), ...loadJson(STATE_PATH, {}) };
 if (!Array.isArray(state.sent)) state.sent = [];
+if (!Array.isArray(state.skipped)) state.skipped = [];
 if (!state.resolvedChannels || typeof state.resolvedChannels !== 'object') state.resolvedChannels = {};
 // Canal já resolvido num boot anterior: reaproveita o JID sem nova consulta.
 for (const r of RECIPIENTS) {
@@ -250,19 +252,34 @@ async function processOutbox() {
   }
   // Cupom > bug > produto normal (mesma prioridade do Telegram): com teto
   // de aquecimento pequeno, produto normal não pode consumir a vaga do cupom.
-  for (const item of sortOutboxItems(items)) {
+  // Filtro ANTES do loop de envio (28/12/2026): velho (>48h), jogo ou livro
+  // é marcado UMA vez em state.skipped (persistido em /data e fora do corte
+  // de maxSentMemory de state.sent) e sai da fila. Antes o teste de velho
+  // vinha antes do já-processado e o log era incondicional: os mesmos itens
+  // velhos eram reexaminados e relogados a cada poll, enterrando os novos.
+  const skippedSet = new Set(state.skipped);
+  const sendable = [];
+  let skippedChanged = false;
+  for (const item of items) {
+    if (skippedSet.has(item.id)) continue;
+    const stale = isStale(item, config.maxAgeHours, now);
+    if (stale || isGameItem(item) || isBookItem(item)) {
+      skippedSet.add(item.id);
+      skippedChanged = true;
+      for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);
+      if (stale) log(`pulado (velho, >${config.maxAgeHours}h): ${item.id}`);
+      continue;
+    }
+    sendable.push(item);
+  }
+  const currentIds = new Set(items.map((i) => i.id));
+  const prunedSkipped = [...skippedSet].filter((id) => currentIds.has(id));
+  if (skippedChanged || prunedSkipped.length !== state.skipped.length) {
+    state.skipped = prunedSkipped;
+    saveState();
+  }
+  for (const item of sortOutboxItems(sendable)) {
     if (shuttingDown) return;
-    if (isGameItem(item) || isBookItem(item)) {
-      // Dono: WhatsApp sem jogo e sem livro/mangá. Marca como enviado (pula).
-      for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);
-      continue;
-    }
-    if (isStale(item, config.maxAgeHours, now)) {
-      // Oferta velha: marca como enviada (pula) para não reenviar nunca.
-      for (const r of RECIPIENTS) if (r.jid && !alreadySent(item.id, r.jid)) markSent(item.id, r.jid);
-      log(`pulado (velho, >${config.maxAgeHours}h): ${item.id}`);
-      continue;
-    }
     for (const recipient of RECIPIENTS) {
       if (shuttingDown) return;
       if (!recipient.jid) continue; // canal ainda não resolvido
