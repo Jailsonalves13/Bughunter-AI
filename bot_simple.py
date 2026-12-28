@@ -4259,6 +4259,9 @@ PRODUTOS = [
     # 2026-12-27 nerdofertas/160991
     ("brastoy-blocos-magneticos-67-pecas-amazon", "🔥 Brastoy Blocos de Montar Magnéticos Infantil Construção STEM Brinquedo (67 Peças) - R$ 71,29\n-De R$ 199,00 (-64%)\n\nhttps://www.amazon.com.br/dp/B0HLKC48VY?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51QdP6CvBzL.jpg"),
     ("tenis-glide-masculino-off-white-41-amazon", "🔥 Tênis Glide Masculino Off White 41 - R$ 194,80\n-De R$ 467,00 (-58%)\n-6x sem juros\n\nhttps://www.amazon.com.br/dp/B0H37SQ9SG?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51l9oFNoPML._AC_UY900_.jpg"),
+    # 2026-12-28 manha nerdofertas/160992-160993
+    ("bermuda-mizuno-run-easy-6-masculina-amazon", "🔥 Bermuda Mizuno Run Easy 6 Masculina - R$ 65,00\n-De R$ 179,99 (-64%)\n\nhttps://www.amazon.com.br/dp/B0H5MQXPKM?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51UvJPOJNBL._AC_SL1000_.jpg"),
+    ("camiseta-mizuno-ml-pro-uv-2-feminina-amazon", "🔥 Camiseta Mizuno ML Pro UV 2 Feminina - R$ 55,20\n-De R$ 149,99 (-63%)\n\nhttps://www.amazon.com.br/dp/B0H5MF3C68?tag=bughunterai-20", "https://m.media-amazon.com/images/I/514Y6L4BnlL._AC_SL1000_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
