@@ -29,6 +29,8 @@ DB_PATH = "/data/alertas.db" if os.path.isdir("/data") else os.path.join(os.path
 # Formato Wolf Ofertas, curto: foto (preview do link) + 🔥 Nome - R$ preço + cupom se tiver + link específico
 # Regra: só coloca cupom se o produto tiver desconto com cupom da plataforma; se não tiver, só o valor real. Sem descrição de finalização.
 PRODUTOS = [
+    # 2026-12-28 14:54 nerd=161020 cupons=40850: pritt-cola-bastao-40g-amazon
+    ("pritt-cola-bastao-40g-amazon", "🔥 Pritt Cola Bastão Transparente 40g - R$ 12,47\n-De R$ 21,99 (-43%)\n\nhttps://www.amazon.com.br/dp/B07DJN5QRG", "https://m.media-amazon.com/images/I/61OwPtPKUuL._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-28 14:12 nerd=161020 cupons=40842: smart-interruptor-positivo-3-modulos-amazon
     ("smart-interruptor-positivo-3-modulos-amazon", "🔥 Smart Interruptor Wi-Fi Positivo Casa Inteligente 3 Módulos Touch Branco Compatível com Alexa - R$ 56,05\n-De R$ 104,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B08X4VWJYJ", "https://m.media-amazon.com/images/I/514QCKpbTQL._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-27 15:40 nerd=160981 cupons=40750: caixa-som-waaw-infinite-1000-amazon
