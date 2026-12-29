@@ -4297,6 +4297,8 @@ PRODUTOS = [
     ("kit-teclado-mouse-wb-keypoint-duo-magalu", "🔥 Kit Teclado e Mouse Sem Fio WB KeyPoint Duo RF 2.4Ghz Preto - R$ 35,91\n-De R$ 109,00 (-67%)\n-No Pix (ou 1x de R$ 39,90 no cartão)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/p/242092300/in/kitm/", "https://a-static.mlcdn.com.br/600x600/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/magazineluiza/242092300/bc570f20238609457dc5268e96961764.jpg"),
     # 2026-12-29 busca rapida: limpador-uau-flores-vermelhas-500ml-ml
     ("limpador-uau-flores-vermelhas-500ml-ml", "🔥 Limpador 500ml UAU Flores Vermelhas e Sedução - R$ 2,90\n-De R$ 6,63 (-56%)\n\nhttps://www.mercadolivre.com.br/limpador-500ml-uau-flores-vermelhas-e-seducao/p/MLB21892861?pdp_filters=item_id%3AMLB4626752228&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_603491-MLA89635932457_082025-O.webp"),
+    # 2026-12-29 cupons_do_dia/40908
+    ("raspador-lingua-aco-inoxidavel-amazon", "🚨 BUG DE PREÇO\n🔥 Raspador de Língua Profissional em Aço Inoxidável - R$ 2,90\n-De R$ 9,90 (-71%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0H2G5DV8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61OW7J4CozL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
