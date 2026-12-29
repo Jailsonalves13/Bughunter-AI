@@ -4299,6 +4299,8 @@ PRODUTOS = [
     ("limpador-uau-flores-vermelhas-500ml-ml", "🔥 Limpador 500ml UAU Flores Vermelhas e Sedução - R$ 2,90\n-De R$ 6,63 (-56%)\n\nhttps://www.mercadolivre.com.br/limpador-500ml-uau-flores-vermelhas-e-seducao/p/MLB21892861?pdp_filters=item_id%3AMLB4626752228&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_603491-MLA89635932457_082025-O.webp"),
     # 2026-12-29 cupons_do_dia/40908
     ("raspador-lingua-aco-inoxidavel-amazon", "🚨 BUG DE PREÇO\n🔥 Raspador de Língua Profissional em Aço Inoxidável - R$ 2,90\n-De R$ 9,90 (-71%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0H2G5DV8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61OW7J4CozL.jpg"),
+    # 2026-12-29 cupons_do_dia/40914
+    ("kit-6-navalhas-faciais-dermaplaning-amazon", "🔥 Kit 6 Navalhas Faciais Dermaplaning para Sobrancelha Buço e Rosto - R$ 7,90\n-De R$ 14,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B0H8TMVJB2?tag=bughunterai-20", "https://m.media-amazon.com/images/I/614SL44kTtL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
