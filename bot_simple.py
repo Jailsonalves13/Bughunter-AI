@@ -4295,6 +4295,8 @@ PRODUTOS = [
     # 2026-12-28 tarde
     ("power-bank-elg-essential-8100mah-magalu", "🔥 Carregador Portátil/Power Bank ELG Essential 8.100mAh - R$ 35,91\n-De R$ 92,00 (-61%)\n-No Pix (ou 1x de R$ 39,90 no cartão)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/carregador-portatil-power-bank-elg-essential-8-100mah/p/241107600/te/accp/", "https://a-static.mlcdn.com.br/600x600/carregador-portatil-power-bank-elg-essential-8-100mah/magazineluiza/241107600/59c7921d3f4e7e03e80c2d182bdb6ee1.jpg"),
     ("kit-teclado-mouse-wb-keypoint-duo-magalu", "🔥 Kit Teclado e Mouse Sem Fio WB KeyPoint Duo RF 2.4Ghz Preto - R$ 35,91\n-De R$ 109,00 (-67%)\n-No Pix (ou 1x de R$ 39,90 no cartão)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/p/242092300/in/kitm/", "https://a-static.mlcdn.com.br/600x600/kit-teclado-e-mouse-sem-fio-wb-keypoint-duo-rf-2-4ghz-preto/magazineluiza/242092300/bc570f20238609457dc5268e96961764.jpg"),
+    # 2026-12-29 busca rapida: limpador-uau-flores-vermelhas-500ml-ml
+    ("limpador-uau-flores-vermelhas-500ml-ml", "🔥 Limpador 500ml UAU Flores Vermelhas e Sedução - R$ 2,90\n-De R$ 6,63 (-56%)\n\nhttps://www.mercadolivre.com.br/limpador-500ml-uau-flores-vermelhas-e-seducao/p/MLB21892861?pdp_filters=item_id%3AMLB4626752228&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_603491-MLA89635932457_082025-O.webp"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
