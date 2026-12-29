@@ -5141,6 +5141,8 @@ CUPONS = [
     ('SHOPEE-TECH-100-999-2912', '🔥 Cupom Shopee em Tecnologia\n\n🏷️ R$ 100,00 OFF em compras acima de R$ 999,00\n\nCupom reativado hoje (29/12), válido até 31/12 — sem código: resgate pelo link antes que esgote (98% utilizado), o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/espaco-tecnologia}}'),
     # 29/12/2026 rodada da manhã: JBL25OFF
     ('JBL25OFF', '🔥 Cupom KaBuM! em Produtos JBL\n\n🏷️ 25% OFF em produtos JBL selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`JBL25OFF`\n\nCupom reativado, ativo hoje (29/12), válido até 31/12/2026 — aplique no carrinho em itens selecionados antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 29/12/2026 busca rápida 11:03 (nerdofertas 161042, cupons_do_dia 40921): LIQUIDACEA
+    ('LIQUIDACEA', '🔥 Cupom C&A em Liquida de Verão\n\n🏷️ Até 50% OFF + 20% OFF extra sem valor mínimo\n\n🏷️ Cupom: `LIQUIDACEA`\n\nCupom novo, ativo hoje (29/12), válido até 05/01/2027 às 12h em itens selecionados da Liquida de Verão — aplique na sacola antes que esgote, o desconto só aparece depois de aplicar o cupom.\n\nResgate aqui\nhttps://www.cea.com.br/cupons-de-desconto'),
 ]
 
 
