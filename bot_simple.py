@@ -4305,6 +4305,8 @@ PRODUTOS = [
     ("kit-6-navalhas-faciais-dermaplaning-amazon", "🔥 Kit 6 Navalhas Faciais Dermaplaning para Sobrancelha Buço e Rosto - R$ 7,90\n-De R$ 14,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B0H8TMVJB2?tag=bughunterai-20", "https://m.media-amazon.com/images/I/614SL44kTtL.jpg"),
     # 2026-12-29 cupons_do_dia/40930
     ("suporte-papel-higienico-dupla-face-amazon", "🔥 Suporte para Papel Higiênico com Dupla Face, Instalação Sem Furos (Preto) - R$ 9,90\n-De R$ 19,90 (-50%)\n\nhttps://www.amazon.com.br/dp/B0H8HH475L?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41VbBVYTT0L.jpg"),
+    # 2026-12-29 cupons_do_dia 40979
+    ("vanish-oxi-action-pink-refil-500ml-amazon", "🔥 Tira Manchas Líquido Vanish Oxi Action Pink Refil 500ml para Roupas Coloridas - R$ 10,99\n-De R$ 18,63 (-41%)\n-Cupom: `LIMPA15` (salve o cupom de 15% na página do produto — o desconto extra aparece na finalização)\n\nhttps://www.amazon.com.br/dp/B00DX0FJXW?tag=bughunterai-20", "https://m.media-amazon.com/images/I/81GieV5vpeL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
