@@ -4301,6 +4301,8 @@ PRODUTOS = [
     ("raspador-lingua-aco-inoxidavel-amazon", "🚨 BUG DE PREÇO\n🔥 Raspador de Língua Profissional em Aço Inoxidável - R$ 2,90\n-De R$ 9,90 (-71%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B0H2G5DV8Y?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61OW7J4CozL.jpg"),
     # 2026-12-29 cupons_do_dia/40914
     ("kit-6-navalhas-faciais-dermaplaning-amazon", "🔥 Kit 6 Navalhas Faciais Dermaplaning para Sobrancelha Buço e Rosto - R$ 7,90\n-De R$ 14,90 (-47%)\n\nhttps://www.amazon.com.br/dp/B0H8TMVJB2?tag=bughunterai-20", "https://m.media-amazon.com/images/I/614SL44kTtL.jpg"),
+    # 2026-12-29 cupons_do_dia/40930
+    ("suporte-papel-higienico-dupla-face-amazon", "🔥 Suporte para Papel Higiênico com Dupla Face, Instalação Sem Furos (Preto) - R$ 9,90\n-De R$ 19,90 (-50%)\n\nhttps://www.amazon.com.br/dp/B0H8HH475L?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41VbBVYTT0L.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
