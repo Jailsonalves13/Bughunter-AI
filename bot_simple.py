@@ -4317,6 +4317,8 @@ PRODUTOS = [
     ("harman-kardon-go-play-3-amazon", "🔥 Harman Kardon Go + Play 3 Caixa de Som Bluetooth Preta - R$ 1.269,00\n-De R$ 2.499,00 (-49%)\n-12x sem juros\n\nhttps://www.amazon.com.br/dp/B0CSZ1VZ9H?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61ECs0AH71L._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-30 nerdofertas/161090
     ("perfume-sabah-al-ward-100ml-amazon", "🔥 Sabah Al Ward Al Wataniah Perfume Feminino Eau de Parfum 100ml - R$ 123,00\n-De R$ 343,59 (-64%)\n-4x sem juros\n\nhttps://www.amazon.com.br/dp/B093ZM679D?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71VMBcm8aqL._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-30 cupons_do_dia/41003
+    ("bombom-garoto-sortido-220g-amazon", "🔥 Bombom GAROTO Sortido Caixa 220g - R$ 10,79\n-De R$ 18,19 (-41%)\n-Preço na recorrência (compra única: R$ 11,99)\n\nhttps://www.amazon.com.br/dp/B0GFG8BP9G?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51Ux5i-+VwL._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
