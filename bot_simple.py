@@ -4326,6 +4326,8 @@ PRODUTOS = [
     ("racao-golden-special-gatos-castrados-10-1kg-amazon", "🔥 Ração Golden Special para Gatos Castrados Sabor Frango e Carne 10,1kg - R$ 119,55\n-De R$ 204,30 (-41%)\n\nhttps://www.amazon.com.br/dp/B0CHR2NCKQ?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51kbDmM3FuL.jpg"),
     # 2026-12-30 cupons_do_dia/41051
     ("geleia-linea-morango-230g-amazon", "🔥 Geleia Linea de Morango 230g Sem Adição de Açúcar - R$ 15,98\n-De R$ 28,47 (-44%)\n\nhttps://www.amazon.com.br/dp/B07Y4XP8FR?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61H9KCFxY3L._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-30 cupons_do_dia/41063
+    ("fio-dental-reach-expansion-plus-50m-amazon", "🔥 Fio Dental Reach Expansion Plus 50m Extra Fino Menta - R$ 10,44\n-De R$ 17,59 (-41%)\n-Preço na recorrência (compra única: R$ 10,99)\n\nhttps://www.amazon.com.br/dp/B00EIR7XJ2?tag=bughunterai-20", "https://m.media-amazon.com/images/I/81iGuWxTk2L._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
