@@ -4319,6 +4319,8 @@ PRODUTOS = [
     ("perfume-sabah-al-ward-100ml-amazon", "🔥 Sabah Al Ward Al Wataniah Perfume Feminino Eau de Parfum 100ml - R$ 123,00\n-De R$ 343,59 (-64%)\n-4x sem juros\n\nhttps://www.amazon.com.br/dp/B093ZM679D?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71VMBcm8aqL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-30 cupons_do_dia/41003
     ("bombom-garoto-sortido-220g-amazon", "🔥 Bombom GAROTO Sortido Caixa 220g - R$ 10,79\n-De R$ 18,19 (-41%)\n-Preço na recorrência (compra única: R$ 11,99)\n\nhttps://www.amazon.com.br/dp/B0GFG8BP9G?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51Ux5i-+VwL._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-30 cupons_do_dia/41011
+    ("cafeteira-philco-pcf20a-720ml-amazon", "🔥 Cafeteira Philco PCF20A 720ml 20 Cafezinhos 650W 127V - R$ 89,20\n-De R$ 169,00 (-47%)\n\nhttps://www.amazon.com.br/dp/B0CZ4C88VD?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51TGmMpjezL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
