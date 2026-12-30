@@ -5190,6 +5190,8 @@ CUPONS = [
     ('15OFFPROMOBR', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 15% OFF em itens selecionados (limite R$ 60,00 OFF)\n\n🏷️ Cupom: `15OFFPROMOBR`\n\nCupom ativo hoje (30/12), válido até 07/01/2027 ou enquanto durarem os estoques — resgate/salve o cupom na lista e aplique na finalização da compra, o desconto só aparece depois de resgatar.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A3VV7WE5N8BOOV?tag=bughunterai-20'),
     # 2026-12-30 cupons_do_dia/41069: KORUJAO-3012
     ('KORUJAO-3012', '🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 10% OFF em produtos selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO`\n\nCupom reativado hoje (30/12), válido de 30/12 a 31/12/2026 — 1.000 cupons, 1 por CPF, limite de 1 unidade, vendido e entregue por KaBuM! (exceto OpenBox); aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 2026-12-30 busca rapida 20:32 (nerdofertas 161117, cupons_do_dia 41078): TELINHA
+    ('TELINHA', '🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 5% OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`TELINHA`\n\nCupom ativo hoje (30/12), válido até 02/01/2027 ou enquanto durarem os cupons — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
