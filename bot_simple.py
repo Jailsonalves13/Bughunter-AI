@@ -4321,6 +4321,8 @@ PRODUTOS = [
     ("bombom-garoto-sortido-220g-amazon", "🔥 Bombom GAROTO Sortido Caixa 220g - R$ 10,79\n-De R$ 18,19 (-41%)\n-Preço na recorrência (compra única: R$ 11,99)\n\nhttps://www.amazon.com.br/dp/B0GFG8BP9G?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51Ux5i-+VwL._AC_UF894,1000_QL80_.jpg"),
     # 2026-12-30 cupons_do_dia/41011
     ("cafeteira-philco-pcf20a-720ml-amazon", "🔥 Cafeteira Philco PCF20A 720ml 20 Cafezinhos 650W 127V - R$ 89,20\n-De R$ 169,00 (-47%)\n\nhttps://www.amazon.com.br/dp/B0CZ4C88VD?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51TGmMpjezL.jpg"),
+    # 2026-12-30 nerdofertas/161094
+    ("tenis-new-balance-1080v15-cinza-claro-amazon", "🔥 Tênis New Balance 1080v15 Masculino Cinza Claro/Prata - R$ 438,89\n-De R$ 1.199,99 (-61%)\n-5% off à vista no Pix (ou R$ 461,99 em até 9x sem juros)\n-Tamanhos 38, 39 e 40 nesse preço\n\n38: https://www.amazon.com.br/dp/B0GCND6BF9?tag=bughunterai-20\n39: https://www.amazon.com.br/dp/B0GCM3LZHR?tag=bughunterai-20\n40: https://www.amazon.com.br/dp/B0GCM37ZZT?tag=bughunterai-20", "https://m.media-amazon.com/images/I/312uZ-M85+L._AC_SL400_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
