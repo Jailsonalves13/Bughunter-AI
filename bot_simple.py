@@ -4309,6 +4309,8 @@ PRODUTOS = [
     ("vanish-oxi-action-pink-refil-500ml-amazon", "🔥 Tira Manchas Líquido Vanish Oxi Action Pink Refil 500ml para Roupas Coloridas - R$ 10,99\n-De R$ 18,63 (-41%)\n-Cupom: `LIMPA15` (salve o cupom de 15% na página do produto — o desconto extra aparece na finalização)\n\nhttps://www.amazon.com.br/dp/B00DX0FJXW?tag=bughunterai-20", "https://m.media-amazon.com/images/I/81GieV5vpeL.jpg"),
     # 2026-12-29 cupons_do_dia/40983
     ("fone-soundcore-p30i-anker-amazon", "🔥 Fone de Ouvido Bluetooth soundcore P30i da Anker ANC Sem Fio 45H IP54 - R$ 198,55\n-De R$ 369,00 (-46%)\n-Cupom: `PRIMEELETRO` (15% OFF extra, exclusivo Prime — salve o cupom na página do produto, o desconto extra aparece na finalização da compra)\n\nhttps://www.amazon.com.br/dp/B0CRTR3PMF?tag=bughunterai-20", "https://m.media-amazon.com/images/I/518zpITOCHL.jpg"),
+    # 2026-12-29 nerdofertas/161070
+    ("kitkat-algodao-doce-41-5g-americanas", "🔥 Chocolate Wafer Algodão Doce Kit Kat Nestlé 41,5g Edição Especial - R$ 1,59\n-De R$ 4,49 (-65%)\n\nhttps://www.americanas.com.br/choc-kit-kat-algodao-doce-415g-nestle/p", "https://americanas.vtexassets.com/arquivos/ids/37196895-1280-auto/CHOCKITKATALGODAODOCE415GNESTLE.webp?v=639107539542070000&quality=9"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
