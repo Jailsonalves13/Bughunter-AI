@@ -5168,6 +5168,8 @@ CUPONS = [
     ('PRECINHO22', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 22% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\n🏷️ Cupom: `PRECINHO22`\n\nCupom ativo hoje (29/12) em produtos selecionados — ative na lista de selecionados antes que esgote, o desconto só aparece depois de ativar o cupom.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons'),
     ('OFERTACOMDESCONTO25', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 25% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\n🏷️ Cupom: `OFERTACOMDESCONTO25`\n\nCupom ativo hoje (29/12) em produtos selecionados — ative na lista de selecionados antes que esgote, o desconto só aparece depois de ativar o cupom.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons'),
     ('PRECOESPECIAL30', '🔥 Cupom Mercado Livre em Selecionados\n\n🏷️ 30% OFF em compras acima de R$ 1,00 (limite R$ 500,00 OFF)\n\n🏷️ Cupom: `PRECOESPECIAL30`\n\nCupom ativo hoje (29/12) em produtos selecionados — ative na lista de selecionados antes que esgote, o desconto só aparece depois de ativar o cupom.\n\nResgate aqui:\nhttps://www.mercadolivre.com.br/cupons'),
+    # 2026-12-30 busca rapida 10:34 (nerdofertas 161093, cupons_do_dia 41023): 20OFFBRPROMO
+    ('20OFFBRPROMO', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 20% OFF em itens selecionados, a partir de 1 unidade\n\n🏷️ Cupom: `20OFFBRPROMO`\n\nCupom ativo hoje (30/12), válido até 07/01/2027 às 23:59 ou enquanto durarem os estoques — resgate/salve o cupom na lista e aplique na finalização da compra, o desconto só aparece depois de resgatar. Uso único por conta.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A3NRDJE0Y9CIQR?tag=bughunterai-20'),
 ]
 
 
