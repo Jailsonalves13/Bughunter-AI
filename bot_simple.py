@@ -4315,6 +4315,8 @@ PRODUTOS = [
     ("mochila-viagem-expansivel-iceselect-45l-amazon", "🔥 Mochila de Viagem Expansível Grande IceSelect 45L Impermeável com USB e Bolsa de Sapato - R$ 83,78\n-De R$ 139,90 (-40%)\n-5% off à vista no Pix (ou R$ 88,19 em até 2x sem juros)\n\nhttps://www.amazon.com.br/dp/B0FDQHJQWK?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41okJOKtgtL._AC_SL1500_.jpg"),
     # 2026-12-30 nerdofertas/161088
     ("harman-kardon-go-play-3-amazon", "🔥 Harman Kardon Go + Play 3 Caixa de Som Bluetooth Preta - R$ 1.269,00\n-De R$ 2.499,00 (-49%)\n-12x sem juros\n\nhttps://www.amazon.com.br/dp/B0CSZ1VZ9H?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61ECs0AH71L._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-30 nerdofertas/161090
+    ("perfume-sabah-al-ward-100ml-amazon", "🔥 Sabah Al Ward Al Wataniah Perfume Feminino Eau de Parfum 100ml - R$ 123,00\n-De R$ 343,59 (-64%)\n-4x sem juros\n\nhttps://www.amazon.com.br/dp/B093ZM679D?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71VMBcm8aqL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
