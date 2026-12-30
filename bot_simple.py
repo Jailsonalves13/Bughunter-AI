@@ -4324,6 +4324,8 @@ PRODUTOS = [
     # 2026-12-30 nerdofertas/161094
     ("tenis-new-balance-1080v15-cinza-claro-amazon", "🔥 Tênis New Balance 1080v15 Masculino Cinza Claro/Prata - R$ 438,89\n-De R$ 1.199,99 (-61%)\n-5% off à vista no Pix (ou R$ 461,99 em até 9x sem juros)\n-Tamanhos 38, 39 e 40 nesse preço\n\n38: https://www.amazon.com.br/dp/B0GCND6BF9?tag=bughunterai-20\n39: https://www.amazon.com.br/dp/B0GCM3LZHR?tag=bughunterai-20\n40: https://www.amazon.com.br/dp/B0GCM37ZZT?tag=bughunterai-20", "https://m.media-amazon.com/images/I/312uZ-M85+L._AC_SL400_.jpg"),
     ("racao-golden-special-gatos-castrados-10-1kg-amazon", "🔥 Ração Golden Special para Gatos Castrados Sabor Frango e Carne 10,1kg - R$ 119,55\n-De R$ 204,30 (-41%)\n\nhttps://www.amazon.com.br/dp/B0CHR2NCKQ?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51kbDmM3FuL.jpg"),
+    # 2026-12-30 cupons_do_dia/41051
+    ("geleia-linea-morango-230g-amazon", "🔥 Geleia Linea de Morango 230g Sem Adição de Açúcar - R$ 15,98\n-De R$ 28,47 (-44%)\n\nhttps://www.amazon.com.br/dp/B07Y4XP8FR?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61H9KCFxY3L._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
