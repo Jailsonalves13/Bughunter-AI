@@ -4332,6 +4332,8 @@ PRODUTOS = [
     ("potes-hermeticos-electrolux-vidro-quadrados-4un-ml", "🔥 Potes Herméticos Electrolux de Vidro Quadrados 4 Unidades - R$ 34,10\n-De R$ 67,90 (-49%)\n-Preço no Pix (R$ 35,90 em outros meios)\n-Frete grátis\n\nhttps://www.mercadolivre.com.br/potes-hermeticos-electrolux-de-vidro-quadrados-4-unidades/p/MLB31064407?wid=MLB4498505685&matt_tool=62475151&matt_word=alvesjailson56", "https://http2.mlstatic.com/D_NQ_NP_605679-MLB80895851186_122024-O.webp"),
     # 2026-12-30 cupons_do_dia/41066
     ("cafe-3-coracoes-premium-estrada-real-500g-amazon", "🔥 Café Torrado e Moído 3 Corações Premium Estrada Real 500g - R$ 25,98\n-De R$ 61,57 (-57%)\n\nhttps://www.amazon.com.br/dp/B07DRNS8G1?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61njFEwJfLL._AC_UF894,1000_QL80_.jpg"),
+    # 2026-12-30 cupons_do_dia/41068: downy-amaciante-brisa-de-verao-1l-amazon
+    ('downy-amaciante-brisa-de-verao-1l-amazon', '🔥 Downy Amaciante Concentrado Brisa de Verão 1L (Rende 4L) - R$ 17,09\n-De R$ 32,80 (-48%)\n-Preço na recorrência (compra única: R$ 17,99)\n\nhttps://www.amazon.com.br/dp/B07GM8DVLT?tag=bughunterai-20', 'https://m.media-amazon.com/images/I/61cCj3xJiqL._AC_UF1000,1000_QL80_.jpg'),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
@@ -5184,6 +5186,8 @@ CUPONS = [
     # 2026-12-30 busca rapida 11:03 (nerdofertas 161099, cupons_do_dia 41032): 15OFFBRPROMO, 15OFFPROMOBR
     ('15OFFBRPROMO', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 15% OFF em itens selecionados (limite R$ 60,00 OFF)\n\n🏷️ Cupom: `15OFFBRPROMO`\n\nCupom ativo hoje (30/12), válido até 07/01/2027 ou enquanto durarem os estoques — resgate/salve o cupom na lista e aplique na finalização da compra, o desconto só aparece depois de resgatar.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A1S93870F8BI5L?tag=bughunterai-20'),
     ('15OFFPROMOBR', '🔥 Cupom Amazon em Selecionados\n\n🏷️ 15% OFF em itens selecionados (limite R$ 60,00 OFF)\n\n🏷️ Cupom: `15OFFPROMOBR`\n\nCupom ativo hoje (30/12), válido até 07/01/2027 ou enquanto durarem os estoques — resgate/salve o cupom na lista e aplique na finalização da compra, o desconto só aparece depois de resgatar.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A3VV7WE5N8BOOV?tag=bughunterai-20'),
+    # 2026-12-30 cupons_do_dia/41069: KORUJAO-3012
+    ('KORUJAO-3012', '🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 10% OFF em produtos selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO`\n\nCupom reativado hoje (30/12), válido de 30/12 a 31/12/2026 — 1.000 cupons, 1 por CPF, limite de 1 unidade, vendido e entregue por KaBuM! (exceto OpenBox); aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
 ]
 
 
