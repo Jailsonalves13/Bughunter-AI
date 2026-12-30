@@ -4311,6 +4311,8 @@ PRODUTOS = [
     ("fone-soundcore-p30i-anker-amazon", "🔥 Fone de Ouvido Bluetooth soundcore P30i da Anker ANC Sem Fio 45H IP54 - R$ 198,55\n-De R$ 369,00 (-46%)\n-Cupom: `PRIMEELETRO` (15% OFF extra, exclusivo Prime — salve o cupom na página do produto, o desconto extra aparece na finalização da compra)\n\nhttps://www.amazon.com.br/dp/B0CRTR3PMF?tag=bughunterai-20", "https://m.media-amazon.com/images/I/518zpITOCHL.jpg"),
     # 2026-12-29 nerdofertas/161070
     ("kitkat-algodao-doce-41-5g-americanas", "🔥 Chocolate Wafer Algodão Doce Kit Kat Nestlé 41,5g Edição Especial - R$ 1,59\n-De R$ 4,49 (-65%)\n\nhttps://www.americanas.com.br/choc-kit-kat-algodao-doce-415g-nestle/p", "https://americanas.vtexassets.com/arquivos/ids/37196895-1280-auto/CHOCKITKATALGODAODOCE415GNESTLE.webp?v=639107539542070000&quality=9"),
+    # 2026-12-30 nerdofertas/161077
+    ("mochila-viagem-expansivel-iceselect-45l-amazon", "🔥 Mochila de Viagem Expansível Grande IceSelect 45L Impermeável com USB e Bolsa de Sapato - R$ 83,78\n-De R$ 139,90 (-40%)\n-5% off à vista no Pix (ou R$ 88,19 em até 2x sem juros)\n\nhttps://www.amazon.com.br/dp/B0FDQHJQWK?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41okJOKtgtL._AC_SL1500_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
