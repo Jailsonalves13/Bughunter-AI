@@ -4313,6 +4313,8 @@ PRODUTOS = [
     ("kitkat-algodao-doce-41-5g-americanas", "🔥 Chocolate Wafer Algodão Doce Kit Kat Nestlé 41,5g Edição Especial - R$ 1,59\n-De R$ 4,49 (-65%)\n\nhttps://www.americanas.com.br/choc-kit-kat-algodao-doce-415g-nestle/p", "https://americanas.vtexassets.com/arquivos/ids/37196895-1280-auto/CHOCKITKATALGODAODOCE415GNESTLE.webp?v=639107539542070000&quality=9"),
     # 2026-12-30 nerdofertas/161077
     ("mochila-viagem-expansivel-iceselect-45l-amazon", "🔥 Mochila de Viagem Expansível Grande IceSelect 45L Impermeável com USB e Bolsa de Sapato - R$ 83,78\n-De R$ 139,90 (-40%)\n-5% off à vista no Pix (ou R$ 88,19 em até 2x sem juros)\n\nhttps://www.amazon.com.br/dp/B0FDQHJQWK?tag=bughunterai-20", "https://m.media-amazon.com/images/I/41okJOKtgtL._AC_SL1500_.jpg"),
+    # 2026-12-30 nerdofertas/161088
+    ("harman-kardon-go-play-3-amazon", "🔥 Harman Kardon Go + Play 3 Caixa de Som Bluetooth Preta - R$ 1.269,00\n-De R$ 2.499,00 (-49%)\n-12x sem juros\n\nhttps://www.amazon.com.br/dp/B0CSZ1VZ9H?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61ECs0AH71L._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
