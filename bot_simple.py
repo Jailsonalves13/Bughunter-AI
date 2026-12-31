@@ -4342,6 +4342,9 @@ PRODUTOS = [
     ("beats-fit-pro-branco-amazon", "🔥 Beats Fit Pro Fones Sem Fio com Cancelamento de Ruído Branco - R$ 1.074,50\n-De R$ 2.149,00 (-50%)\n\nhttps://www.amazon.com.br/dp/B09Q4N49F8?tag=bughunterai-20", "https://m.media-amazon.com/images/I/519+B9kGfrL._AC_UF1000,1000_QL80_.jpg"),
     # 2026-12-31 watermark nerdofertas=161152 cupons_do_dia=41112
     ("protetor-solar-loreal-solar-expertise-fps70-200ml-amazon", "🔥 Protetor Solar Corporal L'Oréal Paris Solar Expertise FPS 70 200ml - R$ 47,49\n-De R$ 99,69 (-52%)\n-Preço na recorrência (compra única R$ 49,99)\n\nhttps://www.amazon.com.br/dp/B077C3SY25?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61y5OkPKcCL._AC_SL400_.jpg"),
+    # 2026-12-31 watermark nerdofertas=161152 cupons_do_dia=41114
+    ('laminas-oneblade-qp220-2un-amazon', '🔥 Philips OneBlade QP220/51 Lâminas de Reposição Masculinas em Aço Inoxidável – Pacote com 2 Unidades - R$ 89,91\n-De R$ 159,90 (-44%)\n-Preço na recorrência (compra única R$ 94,91)\n\nhttps://www.amazon.com.br/dp/B00T5AVD0C?tag=bughunterai-20', 'https://m.media-amazon.com/images/I/61Nh-2olwUL._AC_UF1000,1000_QL80_.jpg'),
+    ('tangle-teezer-original-mini-amazon', '🔥 Tangle Teezer Escova de Cabelo Desembaraçadora The Original Mini - R$ 46,76\n-De R$ 85,00 (-45%)\n-Preço na recorrência (compra única R$ 51,96)\n\nhttps://www.amazon.com.br/dp/B07XP5DH4S?tag=bughunterai-20', 'https://m.media-amazon.com/images/I/61xI2DbZFVL._AC_UF1000,1000_QL80_.jpg'),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
