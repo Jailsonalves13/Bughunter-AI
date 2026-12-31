@@ -4340,6 +4340,8 @@ PRODUTOS = [
     ("elg-filtro-linha-powercube-pwc-x4u-3m-amazon", "🔥 ELG Filtro de Linha PowerCube PWC-X4U/3M 4 Tomadas 10A 2 USB Cabo 3m Bivolt Cinza - R$ 90,24\n-De R$ 292,90 (-69%)\n\nhttps://www.amazon.com.br/dp/B077FWP5M4?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51gpxbp82PL._AC_UF1000,1000_QL80_.jpg"),
     ("klasme-wear-go-bb-cream-fps50-05-amazon", "🔥 Klasme Wear&Go BB Cream and Concealer FPS 50 05 Base Líquida 20g + Corretivo 5,5g - R$ 48,15\n-De R$ 95,00 (-49%)\n\nhttps://www.amazon.com.br/dp/B08W8P19R7?tag=bughunterai-20", "https://m.media-amazon.com/images/I/418pWzPNdiS._AC_UF1000,1000_QL80_.jpg"),
     ("beats-fit-pro-branco-amazon", "🔥 Beats Fit Pro Fones Sem Fio com Cancelamento de Ruído Branco - R$ 1.074,50\n-De R$ 2.149,00 (-50%)\n\nhttps://www.amazon.com.br/dp/B09Q4N49F8?tag=bughunterai-20", "https://m.media-amazon.com/images/I/519+B9kGfrL._AC_UF1000,1000_QL80_.jpg"),
+    # 2026-12-31 watermark nerdofertas=161152 cupons_do_dia=41112
+    ("protetor-solar-loreal-solar-expertise-fps70-200ml-amazon", "🔥 Protetor Solar Corporal L'Oréal Paris Solar Expertise FPS 70 200ml - R$ 47,49\n-De R$ 99,69 (-52%)\n-Preço na recorrência (compra única R$ 49,99)\n\nhttps://www.amazon.com.br/dp/B077C3SY25?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61y5OkPKcCL._AC_SL400_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
