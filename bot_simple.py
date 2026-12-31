@@ -5192,6 +5192,8 @@ CUPONS = [
     ('KORUJAO-3012', '🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 10% OFF em produtos selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`KORUJAO`\n\nCupom reativado hoje (30/12), válido de 30/12 a 31/12/2026 — 1.000 cupons, 1 por CPF, limite de 1 unidade, vendido e entregue por KaBuM! (exceto OpenBox); aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
     # 2026-12-30 busca rapida 20:32 (nerdofertas 161117, cupons_do_dia 41078): TELINHA
     ('TELINHA', '🔥 Cupom KaBuM! em Selecionados\n\n🏷️ 5% OFF em itens selecionados, sem valor mínimo informado\n\nCupom para copiar:\n`TELINHA`\n\nCupom ativo hoje (30/12), válido até 02/01/2027 ou enquanto durarem os cupons — aplique no carrinho antes que esgote, o desconto só aparece depois de aplicar.\n\nResgate aqui\nhttps://www.kabum.com.br/hotsite/cupons/'),
+    # 2026-12-31 busca rapida 00:22 (nerdofertas 161139, cupons_do_dia 41094): SHOPEE-30-299-90-899-3112
+    ('SHOPEE-30-299-90-899-3112', '🔥 Cupons Shopee em Todas as Lojas\n\n🏷️ R$ 30,00 OFF em compras acima de R$ 299,00\n🏷️ R$ 90,00 OFF em compras acima de R$ 899,00\n\nCupons reativados hoje (31/12) — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
 ]
 
 
