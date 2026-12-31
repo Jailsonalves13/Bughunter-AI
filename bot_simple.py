@@ -5200,6 +5200,8 @@ CUPONS = [
     ('SHOPEE-30-299-90-899-3112', '🔥 Cupons Shopee em Todas as Lojas\n\n🏷️ R$ 30,00 OFF em compras acima de R$ 299,00\n🏷️ R$ 90,00 OFF em compras acima de R$ 899,00\n\nCupons reativados hoje (31/12) — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
     # 2026-12-31 busca rapida 00:58 (nerdofertas 161143, cupons_do_dia 41096): AMAZON-COMPRE2-GANHE1-3112
     ('AMAZON-COMPRE2-GANHE1-3112', '🔥 Cupom Amazon em Selecionados\n\n🏷️ Comprando 2, ganhe 1 grátis em itens selecionados\n\nCupom novo hoje (31/12), válido de 31/12/2026 às 00:01 até 06/01/2027 — sem código: adicione 2 itens da lista ao carrinho usando o botão "Adicionar ao carrinho", o item grátis/desconto só aparece aplicado na finalização da compra.\n\n🔗 Lista:\nhttps://www.amazon.com.br/promotion/psp/A1ZRO8WNIRTULB?tag=bughunterai-20'),
+    # 2026-12-31 busca rapida 10:27 (nerdofertas 161149, cupons_do_dia 41101): 4N0N0V0N4SH0
+    ('4N0N0V0N4SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 75,00\n\nCupom para copiar:\n`4N0N0V0N4SH0`\n\nCupom novo de hoje (31/12) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
 ]
 
 
