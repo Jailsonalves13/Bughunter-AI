@@ -5235,6 +5235,9 @@ CUPONS = [
     ('1D01S0N4SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 70,00 OFF em compras acima de R$ 350,00\n\n🏷️ Cupom: `1D01S0N4SH0`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
     # 2027-01-01 busca rapida 16:05 (cupons_do_dia 41265): SHOPEE-CATEGORIA-0101
     ('SHOPEE-CATEGORIA-0101', '🔥 Cupons Shopee de Categoria\n\n🏷️ Moda: R$ 25,00 OFF em compras acima de R$ 299,00 (vendedores nacionais)\n🏷️ Tecnologia: R$ 50,00 OFF em compras acima de R$ 450,00\n🏷️ Automóveis e Motocicletas: R$ 60,00 OFF em compras acima de R$ 599,00\n\nCupons reativados hoje (01/01) — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
+    # 2027-01-01 busca rapida 18:29 (nerdofertas 161337): ULT1M0D01D01, 4N0N0V02027SH0
+    ('ULT1M0D01D01', '🔥 Cupom Shopee\n\n🏷️ R$ 10,00 OFF em compras acima de R$ 59,00\n\n🏷️ Cupom: `ULT1M0D01D01`\n\nCupom novo de hoje (01/01), válido hoje — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    ('4N0N0V02027SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 15,00 OFF em compras acima de R$ 75,00\n\n🏷️ Cupom: `4N0N0V02027SH0`\n\nCupom novo de hoje (01/01), válido hoje — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
 ]
 
 
