@@ -4348,6 +4348,8 @@ PRODUTOS = [
     # 2027-01-01 watermark nerdofertas=161242 cupons_do_dia=41193
     ("mop-giratorio-cesto-inox-nybc-magalu", "🔥 Mop Giratório com Cesto em Inox - Nybc - R$ 67,07\n-De R$ 149,90 (-55%)\n-Preço no Pix (R$ 78,90 em 1x sem juros)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/mop-giratorio-com-cesto-em-inox-nybc/p/kfd5g46ka4/ud/mopi/", "https://a-static.mlcdn.com.br/800x560/mop-giratorio-com-cesto-em-inox-nybc/nybcloja/7908691203249/ef950fcedb426805299ac96e5968c643.jpeg"),
     ("torneira-gourmet-cozinha-preta-fosca-aromatec-magalu", "🔥 Torneira Gourmet Cozinha Bancada Preta Fosca Bica Flexível Silicone 2 Jatos Chuveirinho ABS - Aromatec - R$ 35,91\n-De R$ 89,89 (-60%)\n-Preço no Pix (R$ 39,90 em 1x sem juros)\n-Cupom: `LEVOU5` (5% OFF adicional exibido na página)\n\nhttps://www.magazinevoce.com.br/magazinebughunterai/torneira-gourmet-cozinha-bancada-preta-fosca-bica-flexivel-silicone-2-jatos-chuveirinho-abs-aromatec/p/khc96b7k2e/cj/togo/", "https://a-static.mlcdn.com.br/800x560/torneira-gourmet-cozinha-bancada-preta-fosca-bica-flexivel-silicone-2-jatos-chuveirinho-abs-aromatec/hopemetaisltda/p-tor-002-12a1-c72-abs/2102db6d0da6b0cfd5312c52049b16d2.jpeg"),
+    # 2027-01-01 watermark nerdofertas=161288 cupons_do_dia=41235
+    ("bloco-iluminacao-intelbras-bla1202-amazon", "🔥 Bloco de Iluminação Autônomo BLA 1202 IP65 Branco Intelbras - R$ 192,64\n-De R$ 382,59 (-50%)\n\nhttps://www.amazon.com.br/dp/B0DBJ9QPN9?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51OjCKsndZL._AC_UF894,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
