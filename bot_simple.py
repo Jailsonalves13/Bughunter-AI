@@ -5218,6 +5218,8 @@ CUPONS = [
     ('3N0N0V0AFF', '🔥 Cupom Shopee\n\n🏷️ R$ 35,00 OFF em compras acima de R$ 170,00\n\n🏷️ Cupom: `3N0N0V0AFF`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
     # 2027-01-01 busca rapida 10:56 (nerdofertas 161266, cupons_do_dia 41220): V3M2027N4SH20
     ('V3M2027N4SH20', '🔥 Cupom Shopee\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 99,00\n\n🏷️ Cupom: `V3M2027N4SH20`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 2027-01-01 busca rapida 12:08 (nerdofertas 161277, cupons_do_dia 41225): AFF2027N4SH0
+    ('AFF2027N4SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 5,00 OFF em compras acima de R$ 25,00\n\n🏷️ Cupom: `AFF2027N4SH0`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
 ]
 
 
