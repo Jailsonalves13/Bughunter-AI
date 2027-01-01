@@ -4353,6 +4353,8 @@ PRODUTOS = [
 # 2027-01-01 nerdofertas 161295 cupons_do_dia 41240
 ('vmol-vonixx-500ml-shopee-0101', '🔥 V-Mol Vonixx 500ml Lava Autos Desincrustante - R$ 19,12\n-De R$ 37,90 (-50%)\n-Resgate o cupom Shopee Lojas Oficiais 20% OFF (sem código, só hoje 01/01) — o valor anunciado só aparece depois de resgatar o cupom; na vitrine está R$ 23,90\n\nResgate aqui: {{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}\n{{SHOPEE_AFILIADO:https://shopee.com.br/product/349667948/23998707731}}', 'https://down-br.img.susercontent.com/file/sg-11134201-8258b-mwsvzqs35c74f8'),
 ('elseve-liso-sonhos-400ml-shopee-0101', "🔥 Shampoo Elseve Liso dos Sonhos L'Oréal Paris 400ml - R$ 18,83\n-De R$ 36,59 (-49%)\n-Resgate o cupom Shopee FULL 30% OFF (sem código, só hoje 01/01) — o valor anunciado só aparece depois de resgatar o cupom; na vitrine está R$ 26,90\n\nResgate aqui: {{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}\n{{SHOPEE_AFILIADO:https://shopee.com.br/product/1855095856/58212781651}}", 'https://down-br.img.susercontent.com/file/br-11134207-820li-mqhqvekns9341e'),
+# 2027-01-01 nerdofertas 161295 cupons_do_dia 41248 harpic-pastilha-adesiva-pinho-5un-amazon
+("harpic-pastilha-adesiva-pinho-5un-amazon", "🔥 Pastilha Adesiva Sanitária Harpic 2 em 1 Pinho 5 Unidades - R$ 7,99\n-De R$ 25,70 (-68%)\n\nhttps://www.amazon.com.br/dp/B0CJ9S377C?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71ySUrkmbXL.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
