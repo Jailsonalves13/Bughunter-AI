@@ -4355,6 +4355,8 @@ PRODUTOS = [
 ('elseve-liso-sonhos-400ml-shopee-0101', "🔥 Shampoo Elseve Liso dos Sonhos L'Oréal Paris 400ml - R$ 18,83\n-De R$ 36,59 (-49%)\n-Resgate o cupom Shopee FULL 30% OFF (sem código, só hoje 01/01) — o valor anunciado só aparece depois de resgatar o cupom; na vitrine está R$ 26,90\n\nResgate aqui: {{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}\n{{SHOPEE_AFILIADO:https://shopee.com.br/product/1855095856/58212781651}}", 'https://down-br.img.susercontent.com/file/br-11134207-820li-mqhqvekns9341e'),
 # 2027-01-01 nerdofertas 161295 cupons_do_dia 41248 harpic-pastilha-adesiva-pinho-5un-amazon
 ("harpic-pastilha-adesiva-pinho-5un-amazon", "🔥 Pastilha Adesiva Sanitária Harpic 2 em 1 Pinho 5 Unidades - R$ 7,99\n-De R$ 25,70 (-68%)\n\nhttps://www.amazon.com.br/dp/B0CJ9S377C?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71ySUrkmbXL.jpg"),
+# 2027-01-01 nerdofertas 161326 cupons_do_dia 41269 kit-cafeina-maca-peruana-selaht-amazon
+("kit-cafeina-maca-peruana-selaht-amazon", "🚨 BUG DE PREÇO\n🔥 Kit Cafeína Ultra Focus 60 Cápsulas e Maca Peruana Negra Dourada 250g Selaht - R$ 19,99\n-De R$ 99,99 (-80%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B07P861TF4?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51+Sqph0CqL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
