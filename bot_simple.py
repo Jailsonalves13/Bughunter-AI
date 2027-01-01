@@ -5222,6 +5222,8 @@ CUPONS = [
     ('V3M2027N4SH20', '🔥 Cupom Shopee\n\n🏷️ R$ 20,00 OFF em compras acima de R$ 99,00\n\n🏷️ Cupom: `V3M2027N4SH20`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
     # 2027-01-01 busca rapida 12:08 (nerdofertas 161277, cupons_do_dia 41225): AFF2027N4SH0
     ('AFF2027N4SH0', '🔥 Cupom Shopee\n\n🏷️ R$ 5,00 OFF em compras acima de R$ 25,00\n\n🏷️ Cupom: `AFF2027N4SH0`\n\nCupom novo de hoje (01/01) — resgate pelo link antes que esgote, o desconto só aparece depois de resgatar/aplicar o código.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/user/voucher-wallet}}\n\n🛒 Link do Carrinho:\n{{SHOPEE_AFILIADO:https://shopee.com.br/cart}}'),
+    # 2027-01-01 busca rapida 13:12 (cupons_do_dia 41237): SHOPEE-11-0101
+    ('SHOPEE-11-0101', '🔥 Cupons Shopee 1.1 em Todas as Lojas\n\n🏷️ R$ 10,00 OFF em compras acima de R$ 89,00\n🏷️ R$ 20,00 OFF em compras acima de R$ 159,00\n🏷️ R$ 30,00 OFF em compras acima de R$ 249,00\n🏷️ R$ 50,00 OFF em compras acima de R$ 389,00\n🏷️ R$ 100,00 OFF em compras acima de R$ 729,00\n🏷️ FULL: 30% OFF sem valor mínimo (limite R$ 15,00 OFF) — Estoque na Shopee\n🏷️ Lojas Oficiais: 20% OFF sem valor mínimo (limite R$ 20,00 OFF), em produtos selecionados\n\nCupons novos de hoje (01/01), só hoje — sem código: resgate pelo link (botão "Eu quero") antes que esgote, o desconto só aparece depois de resgatar. Resgate não garante a utilização.\n\nResgate aqui\n{{SHOPEE_AFILIADO:https://shopee.com.br/m/cupom-de-desconto}}'),
 ]
 
 
