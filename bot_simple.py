@@ -4361,6 +4361,8 @@ PRODUTOS = [
 ("harpic-power-plus-marine-750ml-amazon", "🔥 Harpic Power Plus Desinfetante Sanitário em Gel Marine 750 ml - R$ 12,68\n-De R$ 23,89 (-47%)\n-Preço na recorrência (compra única R$ 14,09)\n\nhttps://www.amazon.com.br/dp/B0FKPP2B8X?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71v3Lp1MyLL._AC_UF1000,1000_QL80_.jpg"),
     # Novo 02/01/2027 (busca rápida 08:32) — cupons_do_dia 41310; preço/De/foto conferidos na página Amazon via curl UA iPhone.
     ("brilhante-limpeza-total-3l-amazon", "🔥 Brilhante Limpeza Total - Lava Roupas Líquido 3L - R$ 23,02\n-De R$ 39,99 (-42%)\n-Preço na recorrência (compra única R$ 24,23)\n\nhttps://www.amazon.com.br/dp/B07DTN9W36?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71jvqKocIgL._AC_UF1000,1000_QL80_.jpg"),
+    # Novo 02/01/2027 (busca rápida 11:39) — cupons_do_dia 41321; preço/De/foto conferidos na página Amazon via curl UA iPhone.
+    ("tio-nacho-engrossador-shampoo-415ml-amazon", "🔥 Tío Nacho Engrossador Shampoo 415ml - R$ 20,69\n-De R$ 42,99 (-52%)\n-Preço na recorrência (compra única R$ 22,99)\n\nhttps://www.amazon.com.br/dp/B07FLKGK54?tag=bughunterai-20", "https://m.media-amazon.com/images/I/61BsSrbW36L._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
