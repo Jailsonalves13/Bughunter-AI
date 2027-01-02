@@ -4357,6 +4357,8 @@ PRODUTOS = [
 ("harpic-pastilha-adesiva-pinho-5un-amazon", "🔥 Pastilha Adesiva Sanitária Harpic 2 em 1 Pinho 5 Unidades - R$ 7,99\n-De R$ 25,70 (-68%)\n\nhttps://www.amazon.com.br/dp/B0CJ9S377C?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71ySUrkmbXL.jpg"),
 # 2027-01-01 nerdofertas 161326 cupons_do_dia 41269 kit-cafeina-maca-peruana-selaht-amazon
 ("kit-cafeina-maca-peruana-selaht-amazon", "🚨 BUG DE PREÇO\n🔥 Kit Cafeína Ultra Focus 60 Cápsulas e Maca Peruana Negra Dourada 250g Selaht - R$ 19,99\n-De R$ 99,99 (-80%)\n-Pode ser erro de preço e ser cancelado — corre!\n\nhttps://www.amazon.com.br/dp/B07P861TF4?tag=bughunterai-20", "https://m.media-amazon.com/images/I/51+Sqph0CqL._AC_UF1000,1000_QL80_.jpg"),
+# 2027-01-02 nerdofertas 161375 cupons_do_dia 41304 harpic-power-plus-marine-750ml-amazon
+("harpic-power-plus-marine-750ml-amazon", "🔥 Harpic Power Plus Desinfetante Sanitário em Gel Marine 750 ml - R$ 12,68\n-De R$ 23,89 (-47%)\n-Preço na recorrência (compra única R$ 14,09)\n\nhttps://www.amazon.com.br/dp/B0FKPP2B8X?tag=bughunterai-20", "https://m.media-amazon.com/images/I/71v3Lp1MyLL._AC_UF1000,1000_QL80_.jpg"),
 ]
 
 # CUPONS: cada cupom é enviado UMA VEZ só. Depois que esgota, não repete.
